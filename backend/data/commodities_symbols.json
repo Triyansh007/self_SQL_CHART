@@ -1,0 +1,608 @@
+{
+  "source": "twelvedata",
+  "type": "commodities",
+  "updatedAt": "2026-02-06T19:49:04.039Z",
+  "count": 60,
+  "symbols": [
+    {
+      "id": 1,
+      "symbol": "C_1",
+      "name": "Corn Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Agricultural Product",
+      "type": "commodity"
+    },
+    {
+      "id": 2,
+      "symbol": "CC1",
+      "name": "Cocoa Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Agricultural Product",
+      "type": "commodity"
+    },
+    {
+      "id": 3,
+      "symbol": "CHE",
+      "name": "Cheese Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Livestock",
+      "type": "commodity"
+    },
+    {
+      "id": 4,
+      "symbol": "CL1",
+      "name": "Crude Oil Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Energy Resource",
+      "type": "commodity"
+    },
+    {
+      "id": 5,
+      "symbol": "CO1",
+      "name": "Brent Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Energy Resource",
+      "type": "commodity"
+    },
+    {
+      "id": 6,
+      "symbol": "CT1",
+      "name": "Cotton Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Agricultural Product",
+      "type": "commodity"
+    },
+    {
+      "id": 7,
+      "symbol": "DA",
+      "name": "Milk Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Livestock",
+      "type": "commodity"
+    },
+    {
+      "id": 8,
+      "symbol": "DL1",
+      "name": "Ethanol Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Energy Resource",
+      "type": "commodity"
+    },
+    {
+      "id": 9,
+      "symbol": "FC1",
+      "name": "Feeder Cattle Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Livestock",
+      "type": "commodity"
+    },
+    {
+      "id": 10,
+      "symbol": "GAU/EUR",
+      "name": "Gold Gram",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 11,
+      "symbol": "GAU/GBP",
+      "name": "Gold Gram",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 12,
+      "symbol": "GAU/IDR",
+      "name": "Gold Gram",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 13,
+      "symbol": "GAU/TRY",
+      "name": "Gold Gram",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 14,
+      "symbol": "GAU/USD",
+      "name": "Gold Gram",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 15,
+      "symbol": "HG1",
+      "name": "Copper Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Industrial Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 16,
+      "symbol": "JBP",
+      "name": "Steel Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Industrial Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 17,
+      "symbol": "JO1",
+      "name": "Orange Juice Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Agricultural Product",
+      "type": "commodity"
+    },
+    {
+      "id": 18,
+      "symbol": "KC1",
+      "name": "Coffee Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Agricultural Product",
+      "type": "commodity"
+    },
+    {
+      "id": 19,
+      "symbol": "LB1",
+      "name": "Lumber Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Agricultural Product",
+      "type": "commodity"
+    },
+    {
+      "id": 20,
+      "symbol": "LC",
+      "name": "Lithium Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Industrial Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 21,
+      "symbol": "LC1",
+      "name": "Live Cattle Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Livestock",
+      "type": "commodity"
+    },
+    {
+      "id": 22,
+      "symbol": "LH1",
+      "name": "Lean Hogs Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Livestock",
+      "type": "commodity"
+    },
+    {
+      "id": 23,
+      "symbol": "LMAHDS03",
+      "name": "Aluminum Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Industrial Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 24,
+      "symbol": "NG/USD",
+      "name": "Natural Gas",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Energy Resource",
+      "type": "commodity"
+    },
+    {
+      "id": 25,
+      "symbol": "NI1",
+      "name": "Nickel Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Industrial Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 26,
+      "symbol": "O_1",
+      "name": "Oat Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Agricultural Product",
+      "type": "commodity"
+    },
+    {
+      "id": 27,
+      "symbol": "RR1",
+      "name": "Rice Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Agricultural Product",
+      "type": "commodity"
+    },
+    {
+      "id": 28,
+      "symbol": "RS1",
+      "name": "Canola Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Agricultural Product",
+      "type": "commodity"
+    },
+    {
+      "id": 29,
+      "symbol": "S_1",
+      "name": "Soybeans Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Agricultural Product",
+      "type": "commodity"
+    },
+    {
+      "id": 30,
+      "symbol": "SB1",
+      "name": "Sugar Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Agricultural Product",
+      "type": "commodity"
+    },
+    {
+      "id": 31,
+      "symbol": "URALS/USD",
+      "name": "Urals Crude Oil Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Energy Resource",
+      "type": "commodity"
+    },
+    {
+      "id": 32,
+      "symbol": "UXA",
+      "name": "Uranium Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Industrial Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 33,
+      "symbol": "W_1",
+      "name": "Wheat Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Agricultural Product",
+      "type": "commodity"
+    },
+    {
+      "id": 34,
+      "symbol": "WTI/USD",
+      "name": "Crude Oil WTI Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Energy Resource",
+      "type": "commodity"
+    },
+    {
+      "id": 35,
+      "symbol": "XAG/AUD",
+      "name": "Silver Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 36,
+      "symbol": "XAG/CAD",
+      "name": "Silver Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 37,
+      "symbol": "XAG/CHF",
+      "name": "Silver Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 38,
+      "symbol": "XAG/EUR",
+      "name": "Silver Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 39,
+      "symbol": "XAG/GBP",
+      "name": "Silver Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 40,
+      "symbol": "XAGg/EUR",
+      "name": "Gram Silver",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 41,
+      "symbol": "XAGg/TRY",
+      "name": "Gram Silver",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 42,
+      "symbol": "XAGg/USD",
+      "name": "Gram Silver",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 43,
+      "symbol": "XAG/TRY",
+      "name": "Silver Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 44,
+      "symbol": "XAG/USD",
+      "name": "Silver Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 45,
+      "symbol": "XAU/AUD",
+      "name": "Gold Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 46,
+      "symbol": "XAU/CAD",
+      "name": "Gold Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 47,
+      "symbol": "XAU/CHF",
+      "name": "Gold Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 48,
+      "symbol": "XAU/EUR",
+      "name": "Gold Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 49,
+      "symbol": "XAU/GBP",
+      "name": "Gold Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 50,
+      "symbol": "XAU/HKD",
+      "name": "Gold Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 51,
+      "symbol": "XAU/JPY",
+      "name": "Gold Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 52,
+      "symbol": "XAU/NZD",
+      "name": "Gold Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 53,
+      "symbol": "XAU/SGD",
+      "name": "Gold Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 54,
+      "symbol": "XAU/USD",
+      "name": "Gold Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 55,
+      "symbol": "XAU/XAG",
+      "name": "Gold Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Precious Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 56,
+      "symbol": "XB1",
+      "name": "Gasoline Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Energy Resource",
+      "type": "commodity"
+    },
+    {
+      "id": 57,
+      "symbol": "XBR/USD",
+      "name": "Brent Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Energy Resource",
+      "type": "commodity"
+    },
+    {
+      "id": 58,
+      "symbol": "XPD/USD",
+      "name": "Palladium Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Industrial Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 59,
+      "symbol": "XPT/USD",
+      "name": "Platinum Spot",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Industrial Metal",
+      "type": "commodity"
+    },
+    {
+      "id": 60,
+      "symbol": "ZS",
+      "name": "Zinc Futures",
+      "exchange": "GLOBAL",
+      "country": null,
+      "currency": null,
+      "category": "Industrial Metal",
+      "type": "commodity"
+    }
+  ]
+}

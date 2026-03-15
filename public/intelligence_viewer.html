@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Intelligence Chart Viewer</title>
+    <style>
+        body {
+            background: #0f172a;
+            color: white;
+            font-family: monospace
+        }
+
+        canvas {
+            background: #020617;
+            display: block;
+            margin: auto
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2 align="center">🧠 Intelligence Live Chart</h2>
+    <canvas id="chart" width="900" height="400"></canvas>
+
+    <script>
+        const canvas = document.getElementById('chart');
+        const ctx = canvas.getContext('2d');
+
+        let candles = [];
+
+        function draw() {
+            ctx.clearRect(0, 0, 900, 400);
+
+            const w = 8;
+            candles.slice(-100).forEach((c, i) => {
+                const x = i * (w + 2) + 20;
+                const scale = 2;
+
+                const open = 350 - c.open * scale;
+                const close = 350 - c.close * scale;
+                const high = 350 - c.high * scale;
+                const low = 350 - c.low * scale;
+
+                ctx.strokeStyle = '#aaa';
+                ctx.beginPath();
+                ctx.moveTo(x + w / 2, high);
+                ctx.lineTo(x + w / 2, low);
+                ctx.stroke();
+
+                ctx.fillStyle = c.close >= c.open ? '#22c55e' : '#ef4444';
+                ctx.fillRect(x, Math.min(open, close), w, Math.abs(open - close) + 1);
+            });
+        }
+
+        async function sendData() {
+            const res = await fetch('http://localhost:5174/api/intelligence', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    data: [
+                        { price: 100 + Math.random() * 2, qty: 0.5, time: Date.now() }
+                    ]
+                })
+            });
+
+            const json = await res.json();
+            if (json.ohlc) {
+                candles.push(json.ohlc);
+                draw();
+            }
+        }
+
+        setInterval(sendData, 500);
+    </script>
+</body>
+
+</html>

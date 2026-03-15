@@ -1,0 +1,31 @@
+:root {
+    --bg: #061018;
+    --muted: #98a1aa;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: #cbd5e1;
+    font-family: Inter, system-ui, sans-serif;
+}
+
+.chart-canvas {
+    display: block;
+}
+
+button {
+    transition: opacity .12s;
+}
+
+.chart-canvas {
+    cursor: crosshair;
+}

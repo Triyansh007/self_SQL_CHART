@@ -1,0 +1,3230 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "base": "BTC",
+    "market": "futures",
+    "price": 92461.5
+  },
+  {
+    "symbol": "ETHUSDT",
+    "base": "ETH",
+    "market": "futures",
+    "price": 3156.95
+  },
+  {
+    "symbol": "BCHUSDT",
+    "base": "BCH",
+    "market": "futures",
+    "price": 663.46
+  },
+  {
+    "symbol": "XRPUSDT",
+    "base": "XRP",
+    "market": "futures",
+    "price": 2.1234
+  },
+  {
+    "symbol": "LTCUSDT",
+    "base": "LTC",
+    "market": "futures",
+    "price": 82.13
+  },
+  {
+    "symbol": "TRXUSDT",
+    "base": "TRX",
+    "market": "futures",
+    "price": 0.29444
+  },
+  {
+    "symbol": "ETCUSDT",
+    "base": "ETC",
+    "market": "futures",
+    "price": 12.995
+  },
+  {
+    "symbol": "LINKUSDT",
+    "base": "LINK",
+    "market": "futures",
+    "price": 13.508
+  },
+  {
+    "symbol": "XLMUSDT",
+    "base": "XLM",
+    "market": "futures",
+    "price": 0.23136
+  },
+  {
+    "symbol": "ADAUSDT",
+    "base": "ADA",
+    "market": "futures",
+    "price": 0.3994
+  },
+  {
+    "symbol": "XMRUSDT",
+    "base": "XMR",
+    "market": "futures",
+    "price": 427.58
+  },
+  {
+    "symbol": "DASHUSDT",
+    "base": "DASH",
+    "market": "futures",
+    "price": 42.65
+  },
+  {
+    "symbol": "ZECUSDT",
+    "base": "ZEC",
+    "market": "futures",
+    "price": 491.35
+  },
+  {
+    "symbol": "XTZUSDT",
+    "base": "XTZ",
+    "market": "futures",
+    "price": 0.542
+  },
+  {
+    "symbol": "BNBUSDT",
+    "base": "BNB",
+    "market": "futures",
+    "price": 899.67
+  },
+  {
+    "symbol": "ATOMUSDT",
+    "base": "ATOM",
+    "market": "futures",
+    "price": 2.306
+  },
+  {
+    "symbol": "ONTUSDT",
+    "base": "ONT",
+    "market": "futures",
+    "price": 0.0632
+  },
+  {
+    "symbol": "IOTAUSDT",
+    "base": "IOTA",
+    "market": "futures",
+    "price": 0.1006
+  },
+  {
+    "symbol": "BATUSDT",
+    "base": "BAT",
+    "market": "futures",
+    "price": 0.2233
+  },
+  {
+    "symbol": "VETUSDT",
+    "base": "VET",
+    "market": "futures",
+    "price": 0.011956
+  },
+  {
+    "symbol": "NEOUSDT",
+    "base": "NEO",
+    "market": "futures",
+    "price": 3.837
+  },
+  {
+    "symbol": "QTUMUSDT",
+    "base": "QTUM",
+    "market": "futures",
+    "price": 1.392
+  },
+  {
+    "symbol": "IOSTUSDT",
+    "base": "IOST",
+    "market": "futures",
+    "price": 0.001832
+  },
+  {
+    "symbol": "THETAUSDT",
+    "base": "THETA",
+    "market": "futures",
+    "price": 0.3013
+  },
+  {
+    "symbol": "ALGOUSDT",
+    "base": "ALGO",
+    "market": "futures",
+    "price": 0.1349
+  },
+  {
+    "symbol": "ZILUSDT",
+    "base": "ZIL",
+    "market": "futures",
+    "price": 0.00513
+  },
+  {
+    "symbol": "KNCUSDT",
+    "base": "KNC",
+    "market": "futures",
+    "price": 0.243
+  },
+  {
+    "symbol": "ZRXUSDT",
+    "base": "ZRX",
+    "market": "futures",
+    "price": 0.1431
+  },
+  {
+    "symbol": "COMPUSDT",
+    "base": "COMP",
+    "market": "futures",
+    "price": 26.45
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "base": "DOGE",
+    "market": "futures",
+    "price": 0.1505
+  },
+  {
+    "symbol": "KAVAUSDT",
+    "base": "KAVA",
+    "market": "futures",
+    "price": 0.0843
+  },
+  {
+    "symbol": "BANDUSDT",
+    "base": "BAND",
+    "market": "futures",
+    "price": 0.3456
+  },
+  {
+    "symbol": "RLCUSDT",
+    "base": "RLC",
+    "market": "futures",
+    "price": 0.6869
+  },
+  {
+    "symbol": "SNXUSDT",
+    "base": "SNX",
+    "market": "futures",
+    "price": 0.46
+  },
+  {
+    "symbol": "DOTUSDT",
+    "base": "DOT",
+    "market": "futures",
+    "price": 2.13
+  },
+  {
+    "symbol": "YFIUSDT",
+    "base": "YFI",
+    "market": "futures",
+    "price": 3660
+  },
+  {
+    "symbol": "CRVUSDT",
+    "base": "CRV",
+    "market": "futures",
+    "price": 0.423
+  },
+  {
+    "symbol": "TRBUSDT",
+    "base": "TRB",
+    "market": "futures",
+    "price": 21.756
+  },
+  {
+    "symbol": "RUNEUSDT",
+    "base": "RUNE",
+    "market": "futures",
+    "price": 0.5923
+  },
+  {
+    "symbol": "SUSHIUSDT",
+    "base": "SUSHI",
+    "market": "futures",
+    "price": 0.3336
+  },
+  {
+    "symbol": "EGLDUSDT",
+    "base": "EGLD",
+    "market": "futures",
+    "price": 6.168
+  },
+  {
+    "symbol": "SOLUSDT",
+    "base": "SOL",
+    "market": "futures",
+    "price": 135.57
+  },
+  {
+    "symbol": "ICXUSDT",
+    "base": "ICX",
+    "market": "futures",
+    "price": 0.0567
+  },
+  {
+    "symbol": "STORJUSDT",
+    "base": "STORJ",
+    "market": "futures",
+    "price": 0.1296
+  },
+  {
+    "symbol": "UNIUSDT",
+    "base": "UNI",
+    "market": "futures",
+    "price": 5.888
+  },
+  {
+    "symbol": "AVAXUSDT",
+    "base": "AVAX",
+    "market": "futures",
+    "price": 14.255
+  },
+  {
+    "symbol": "ENJUSDT",
+    "base": "ENJ",
+    "market": "futures",
+    "price": 0.03054
+  },
+  {
+    "symbol": "KSMUSDT",
+    "base": "KSM",
+    "market": "futures",
+    "price": 7.801
+  },
+  {
+    "symbol": "NEARUSDT",
+    "base": "NEAR",
+    "market": "futures",
+    "price": 1.751
+  },
+  {
+    "symbol": "AAVEUSDT",
+    "base": "AAVE",
+    "market": "futures",
+    "price": 163.57
+  },
+  {
+    "symbol": "FILUSDT",
+    "base": "FIL",
+    "market": "futures",
+    "price": 1.486
+  },
+  {
+    "symbol": "RSRUSDT",
+    "base": "RSR",
+    "market": "futures",
+    "price": 0.002792
+  },
+  {
+    "symbol": "LRCUSDT",
+    "base": "LRC",
+    "market": "futures",
+    "price": 0.05308
+  },
+  {
+    "symbol": "BELUSDT",
+    "base": "BEL",
+    "market": "futures",
+    "price": 0.1373
+  },
+  {
+    "symbol": "AXSUSDT",
+    "base": "AXS",
+    "market": "futures",
+    "price": 0.951
+  },
+  {
+    "symbol": "ZENUSDT",
+    "base": "ZEN",
+    "market": "futures",
+    "price": 8.93
+  },
+  {
+    "symbol": "SKLUSDT",
+    "base": "SKL",
+    "market": "futures",
+    "price": 0.01086
+  },
+  {
+    "symbol": "GRTUSDT",
+    "base": "GRT",
+    "market": "futures",
+    "price": 0.04024
+  },
+  {
+    "symbol": "1INCHUSDT",
+    "base": "1INCH",
+    "market": "futures",
+    "price": 0.1566
+  },
+  {
+    "symbol": "CHZUSDT",
+    "base": "CHZ",
+    "market": "futures",
+    "price": 0.04613
+  },
+  {
+    "symbol": "SANDUSDT",
+    "base": "SAND",
+    "market": "futures",
+    "price": 0.11973
+  },
+  {
+    "symbol": "ANKRUSDT",
+    "base": "ANKR",
+    "market": "futures",
+    "price": 0.006878
+  },
+  {
+    "symbol": "RVNUSDT",
+    "base": "RVN",
+    "market": "futures",
+    "price": 0.00771
+  },
+  {
+    "symbol": "SFPUSDT",
+    "base": "SFP",
+    "market": "futures",
+    "price": 0.3559
+  },
+  {
+    "symbol": "COTIUSDT",
+    "base": "COTI",
+    "market": "futures",
+    "price": 0.02207
+  },
+  {
+    "symbol": "CHRUSDT",
+    "base": "CHR",
+    "market": "futures",
+    "price": 0.0445
+  },
+  {
+    "symbol": "MANAUSDT",
+    "base": "MANA",
+    "market": "futures",
+    "price": 0.1373
+  },
+  {
+    "symbol": "ALICEUSDT",
+    "base": "ALICE",
+    "market": "futures",
+    "price": 0.179
+  },
+  {
+    "symbol": "HBARUSDT",
+    "base": "HBAR",
+    "market": "futures",
+    "price": 0.12553
+  },
+  {
+    "symbol": "ONEUSDT",
+    "base": "ONE",
+    "market": "futures",
+    "price": 0.00416
+  },
+  {
+    "symbol": "DENTUSDT",
+    "base": "DENT",
+    "market": "futures",
+    "price": 0.000223
+  },
+  {
+    "symbol": "CELRUSDT",
+    "base": "CELR",
+    "market": "futures",
+    "price": 0.00412
+  },
+  {
+    "symbol": "HOTUSDT",
+    "base": "HOT",
+    "market": "futures",
+    "price": 0.000544
+  },
+  {
+    "symbol": "MTLUSDT",
+    "base": "MTL",
+    "market": "futures",
+    "price": 0.3782
+  },
+  {
+    "symbol": "OGNUSDT",
+    "base": "OGN",
+    "market": "futures",
+    "price": 0.0319
+  },
+  {
+    "symbol": "NKNUSDT",
+    "base": "NKN",
+    "market": "futures",
+    "price": 0.01283
+  },
+  {
+    "symbol": "1000SHIBUSDT",
+    "base": "1000SHIB",
+    "market": "futures",
+    "price": 0.008713
+  },
+  {
+    "symbol": "GTCUSDT",
+    "base": "GTC",
+    "market": "futures",
+    "price": 0.148
+  },
+  {
+    "symbol": "BTCDOMUSDT",
+    "base": "BTCDOM",
+    "market": "futures",
+    "price": 4536
+  },
+  {
+    "symbol": "IOTXUSDT",
+    "base": "IOTX",
+    "market": "futures",
+    "price": 0.00806
+  },
+  {
+    "symbol": "C98USDT",
+    "base": "C98",
+    "market": "futures",
+    "price": 0.0238
+  },
+  {
+    "symbol": "MASKUSDT",
+    "base": "MASK",
+    "market": "futures",
+    "price": 0.6504
+  },
+  {
+    "symbol": "ATAUSDT",
+    "base": "ATA",
+    "market": "futures",
+    "price": 0.0185
+  },
+  {
+    "symbol": "DYDXUSDT",
+    "base": "DYDX",
+    "market": "futures",
+    "price": 0.195
+  },
+  {
+    "symbol": "1000XECUSDT",
+    "base": "1000XEC",
+    "market": "futures",
+    "price": 0.01233
+  },
+  {
+    "symbol": "GALAUSDT",
+    "base": "GALA",
+    "market": "futures",
+    "price": 0.00721
+  },
+  {
+    "symbol": "CELOUSDT",
+    "base": "CELO",
+    "market": "futures",
+    "price": 0.126
+  },
+  {
+    "symbol": "ARUSDT",
+    "base": "AR",
+    "market": "futures",
+    "price": 3.89
+  },
+  {
+    "symbol": "ARPAUSDT",
+    "base": "ARPA",
+    "market": "futures",
+    "price": 0.01314
+  },
+  {
+    "symbol": "CTSIUSDT",
+    "base": "CTSI",
+    "market": "futures",
+    "price": 0.0349
+  },
+  {
+    "symbol": "LPTUSDT",
+    "base": "LPT",
+    "market": "futures",
+    "price": 3.209
+  },
+  {
+    "symbol": "ENSUSDT",
+    "base": "ENS",
+    "market": "futures",
+    "price": 10.703
+  },
+  {
+    "symbol": "PEOPLEUSDT",
+    "base": "PEOPLE",
+    "market": "futures",
+    "price": 0.01102
+  },
+  {
+    "symbol": "ROSEUSDT",
+    "base": "ROSE",
+    "market": "futures",
+    "price": 0.0123
+  },
+  {
+    "symbol": "DUSKUSDT",
+    "base": "DUSK",
+    "market": "futures",
+    "price": 0.04918
+  },
+  {
+    "symbol": "FLOWUSDT",
+    "base": "FLOW",
+    "market": "futures",
+    "price": 0.089
+  },
+  {
+    "symbol": "IMXUSDT",
+    "base": "IMX",
+    "market": "futures",
+    "price": 0.274
+  },
+  {
+    "symbol": "API3USDT",
+    "base": "API3",
+    "market": "futures",
+    "price": 0.4659
+  },
+  {
+    "symbol": "GMTUSDT",
+    "base": "GMT",
+    "market": "futures",
+    "price": 0.01598
+  },
+  {
+    "symbol": "APEUSDT",
+    "base": "APE",
+    "market": "futures",
+    "price": 0.219
+  },
+  {
+    "symbol": "WOOUSDT",
+    "base": "WOO",
+    "market": "futures",
+    "price": 0.02856
+  },
+  {
+    "symbol": "JASMYUSDT",
+    "base": "JASMY",
+    "market": "futures",
+    "price": 0.006886
+  },
+  {
+    "symbol": "OPUSDT",
+    "base": "OP",
+    "market": "futures",
+    "price": 0.3164
+  },
+  {
+    "symbol": "INJUSDT",
+    "base": "INJ",
+    "market": "futures",
+    "price": 5.161
+  },
+  {
+    "symbol": "STGUSDT",
+    "base": "STG",
+    "market": "futures",
+    "price": 0.1193
+  },
+  {
+    "symbol": "SPELLUSDT",
+    "base": "SPELL",
+    "market": "futures",
+    "price": 0.0002629
+  },
+  {
+    "symbol": "1000LUNCUSDT",
+    "base": "1000LUNC",
+    "market": "futures",
+    "price": 0.04545
+  },
+  {
+    "symbol": "LUNA2USDT",
+    "base": "LUNA2",
+    "market": "futures",
+    "price": 0.09558
+  },
+  {
+    "symbol": "LDOUSDT",
+    "base": "LDO",
+    "market": "futures",
+    "price": 0.6302
+  },
+  {
+    "symbol": "ICPUSDT",
+    "base": "ICP",
+    "market": "futures",
+    "price": 3.237
+  },
+  {
+    "symbol": "APTUSDT",
+    "base": "APT",
+    "market": "futures",
+    "price": 1.9098
+  },
+  {
+    "symbol": "QNTUSDT",
+    "base": "QNT",
+    "market": "futures",
+    "price": 77.97
+  },
+  {
+    "symbol": "FETUSDT",
+    "base": "FET",
+    "market": "futures",
+    "price": 0.2844
+  },
+  {
+    "symbol": "FXSUSDT",
+    "base": "FXS",
+    "market": "futures",
+    "price": 0.6591
+  },
+  {
+    "symbol": "HOOKUSDT",
+    "base": "HOOK",
+    "market": "futures",
+    "price": 0.03996
+  },
+  {
+    "symbol": "MAGICUSDT",
+    "base": "MAGIC",
+    "market": "futures",
+    "price": 0.0986
+  },
+  {
+    "symbol": "TUSDT",
+    "base": "T",
+    "market": "futures",
+    "price": 0.00899
+  },
+  {
+    "symbol": "HIGHUSDT",
+    "base": "HIGH",
+    "market": "futures",
+    "price": 0.2263
+  },
+  {
+    "symbol": "MINAUSDT",
+    "base": "MINA",
+    "market": "futures",
+    "price": 0.0839
+  },
+  {
+    "symbol": "ASTRUSDT",
+    "base": "ASTR",
+    "market": "futures",
+    "price": 0.010831
+  },
+  {
+    "symbol": "PHBUSDT",
+    "base": "PHB",
+    "market": "futures",
+    "price": 0.2845
+  },
+  {
+    "symbol": "GMXUSDT",
+    "base": "GMX",
+    "market": "futures",
+    "price": 8.083
+  },
+  {
+    "symbol": "CFXUSDT",
+    "base": "CFX",
+    "market": "futures",
+    "price": 0.07897
+  },
+  {
+    "symbol": "STXUSDT",
+    "base": "STX",
+    "market": "futures",
+    "price": 0.3534
+  },
+  {
+    "symbol": "ACHUSDT",
+    "base": "ACH",
+    "market": "futures",
+    "price": 0.00869
+  },
+  {
+    "symbol": "SSVUSDT",
+    "base": "SSV",
+    "market": "futures",
+    "price": 4.384
+  },
+  {
+    "symbol": "CKBUSDT",
+    "base": "CKB",
+    "market": "futures",
+    "price": 0.002733
+  },
+  {
+    "symbol": "TRUUSDT",
+    "base": "TRU",
+    "market": "futures",
+    "price": 0.0103
+  },
+  {
+    "symbol": "LQTYUSDT",
+    "base": "LQTY",
+    "market": "futures",
+    "price": 0.3919
+  },
+  {
+    "symbol": "USDCUSDT",
+    "base": "USDC",
+    "market": "futures",
+    "price": 0.999878
+  },
+  {
+    "symbol": "IDUSDT",
+    "base": "ID",
+    "market": "futures",
+    "price": 0.06772
+  },
+  {
+    "symbol": "ARBUSDT",
+    "base": "ARB",
+    "market": "futures",
+    "price": 0.2132
+  },
+  {
+    "symbol": "JOEUSDT",
+    "base": "JOE",
+    "market": "futures",
+    "price": 0.072
+  },
+  {
+    "symbol": "TLMUSDT",
+    "base": "TLM",
+    "market": "futures",
+    "price": 0.002623
+  },
+  {
+    "symbol": "RDNTUSDT",
+    "base": "RDNT",
+    "market": "futures",
+    "price": 0.01036
+  },
+  {
+    "symbol": "HFTUSDT",
+    "base": "HFT",
+    "market": "futures",
+    "price": 0.02952
+  },
+  {
+    "symbol": "XVSUSDT",
+    "base": "XVS",
+    "market": "futures",
+    "price": 4.515
+  },
+  {
+    "symbol": "BLURUSDT",
+    "base": "BLUR",
+    "market": "futures",
+    "price": 0.03122
+  },
+  {
+    "symbol": "EDUUSDT",
+    "base": "EDU",
+    "market": "futures",
+    "price": 0.1636
+  },
+  {
+    "symbol": "SUIUSDT",
+    "base": "SUI",
+    "market": "futures",
+    "price": 1.6791
+  },
+  {
+    "symbol": "1000PEPEUSDT",
+    "base": "1000PEPE",
+    "market": "futures",
+    "price": 0.0069019
+  },
+  {
+    "symbol": "1000FLOKIUSDT",
+    "base": "1000FLOKI",
+    "market": "futures",
+    "price": 0.05606
+  },
+  {
+    "symbol": "UMAUSDT",
+    "base": "UMA",
+    "market": "futures",
+    "price": 0.753
+  },
+  {
+    "symbol": "NMRUSDT",
+    "base": "NMR",
+    "market": "futures",
+    "price": 10.133
+  },
+  {
+    "symbol": "MAVUSDT",
+    "base": "MAV",
+    "market": "futures",
+    "price": 0.02775
+  },
+  {
+    "symbol": "XVGUSDT",
+    "base": "XVG",
+    "market": "futures",
+    "price": 0.005897
+  },
+  {
+    "symbol": "WLDUSDT",
+    "base": "WLD",
+    "market": "futures",
+    "price": 0.5943
+  },
+  {
+    "symbol": "PENDLEUSDT",
+    "base": "PENDLE",
+    "market": "futures",
+    "price": 2.1925
+  },
+  {
+    "symbol": "ARKMUSDT",
+    "base": "ARKM",
+    "market": "futures",
+    "price": 0.2133
+  },
+  {
+    "symbol": "AGLDUSDT",
+    "base": "AGLD",
+    "market": "futures",
+    "price": 0.2871
+  },
+  {
+    "symbol": "YGGUSDT",
+    "base": "YGG",
+    "market": "futures",
+    "price": 0.07137
+  },
+  {
+    "symbol": "DODOXUSDT",
+    "base": "DODOX",
+    "market": "futures",
+    "price": 0.018607
+  },
+  {
+    "symbol": "BNTUSDT",
+    "base": "BNT",
+    "market": "futures",
+    "price": 0.4291
+  },
+  {
+    "symbol": "OXTUSDT",
+    "base": "OXT",
+    "market": "futures",
+    "price": 0.0249
+  },
+  {
+    "symbol": "SEIUSDT",
+    "base": "SEI",
+    "market": "futures",
+    "price": 0.1239
+  },
+  {
+    "symbol": "CYBERUSDT",
+    "base": "CYBER",
+    "market": "futures",
+    "price": 0.767
+  },
+  {
+    "symbol": "ARKUSDT",
+    "base": "ARK",
+    "market": "futures",
+    "price": 0.2748
+  },
+  {
+    "symbol": "BICOUSDT",
+    "base": "BICO",
+    "market": "futures",
+    "price": 0.04619
+  },
+  {
+    "symbol": "BIGTIMEUSDT",
+    "base": "BIGTIME",
+    "market": "futures",
+    "price": 0.02172
+  },
+  {
+    "symbol": "WAXPUSDT",
+    "base": "WAXP",
+    "market": "futures",
+    "price": 0.008189
+  },
+  {
+    "symbol": "BSVUSDT",
+    "base": "BSV",
+    "market": "futures",
+    "price": 20.98
+  },
+  {
+    "symbol": "RIFUSDT",
+    "base": "RIF",
+    "market": "futures",
+    "price": 0.03644
+  },
+  {
+    "symbol": "POLYXUSDT",
+    "base": "POLYX",
+    "market": "futures",
+    "price": 0.05829
+  },
+  {
+    "symbol": "GASUSDT",
+    "base": "GAS",
+    "market": "futures",
+    "price": 2.068
+  },
+  {
+    "symbol": "POWRUSDT",
+    "base": "POWR",
+    "market": "futures",
+    "price": 0.08801
+  },
+  {
+    "symbol": "TIAUSDT",
+    "base": "TIA",
+    "market": "futures",
+    "price": 0.5632
+  },
+  {
+    "symbol": "CAKEUSDT",
+    "base": "CAKE",
+    "market": "futures",
+    "price": 2.065
+  },
+  {
+    "symbol": "MEMEUSDT",
+    "base": "MEME",
+    "market": "futures",
+    "price": 0.001211
+  },
+  {
+    "symbol": "TWTUSDT",
+    "base": "TWT",
+    "market": "futures",
+    "price": 0.9168
+  },
+  {
+    "symbol": "ORDIUSDT",
+    "base": "ORDI",
+    "market": "futures",
+    "price": 4.665
+  },
+  {
+    "symbol": "STEEMUSDT",
+    "base": "STEEM",
+    "market": "futures",
+    "price": 0.07027
+  },
+  {
+    "symbol": "ILVUSDT",
+    "base": "ILV",
+    "market": "futures",
+    "price": 6.107
+  },
+  {
+    "symbol": "NTRNUSDT",
+    "base": "NTRN",
+    "market": "futures",
+    "price": 0.02942
+  },
+  {
+    "symbol": "KASUSDT",
+    "base": "KAS",
+    "market": "futures",
+    "price": 0.05028
+  },
+  {
+    "symbol": "BEAMXUSDT",
+    "base": "BEAMX",
+    "market": "futures",
+    "price": 0.003131
+  },
+  {
+    "symbol": "1000BONKUSDT",
+    "base": "1000BONK",
+    "market": "futures",
+    "price": 0.011913
+  },
+  {
+    "symbol": "PYTHUSDT",
+    "base": "PYTH",
+    "market": "futures",
+    "price": 0.06674
+  },
+  {
+    "symbol": "SUPERUSDT",
+    "base": "SUPER",
+    "market": "futures",
+    "price": 0.2255
+  },
+  {
+    "symbol": "USTCUSDT",
+    "base": "USTC",
+    "market": "futures",
+    "price": 0.006921
+  },
+  {
+    "symbol": "ONGUSDT",
+    "base": "ONG",
+    "market": "futures",
+    "price": 0.08726
+  },
+  {
+    "symbol": "ETHWUSDT",
+    "base": "ETHW",
+    "market": "futures",
+    "price": 0.5626
+  },
+  {
+    "symbol": "JTOUSDT",
+    "base": "JTO",
+    "market": "futures",
+    "price": 0.4746
+  },
+  {
+    "symbol": "1000SATSUSDT",
+    "base": "1000SATS",
+    "market": "futures",
+    "price": 0.0000173
+  },
+  {
+    "symbol": "AUCTIONUSDT",
+    "base": "AUCTION",
+    "market": "futures",
+    "price": 5.333
+  },
+  {
+    "symbol": "1000RATSUSDT",
+    "base": "1000RATS",
+    "market": "futures",
+    "price": 0.04272
+  },
+  {
+    "symbol": "ACEUSDT",
+    "base": "ACE",
+    "market": "futures",
+    "price": 0.2745
+  },
+  {
+    "symbol": "MOVRUSDT",
+    "base": "MOVR",
+    "market": "futures",
+    "price": 2.684
+  },
+  {
+    "symbol": "NFPUSDT",
+    "base": "NFP",
+    "market": "futures",
+    "price": 0.02585
+  },
+  {
+    "symbol": "AIUSDT",
+    "base": "AI",
+    "market": "futures",
+    "price": 0.04188
+  },
+  {
+    "symbol": "XAIUSDT",
+    "base": "XAI",
+    "market": "futures",
+    "price": 0.01732
+  },
+  {
+    "symbol": "WIFUSDT",
+    "base": "WIF",
+    "market": "futures",
+    "price": 0.3935
+  },
+  {
+    "symbol": "MANTAUSDT",
+    "base": "MANTA",
+    "market": "futures",
+    "price": 0.08173
+  },
+  {
+    "symbol": "ONDOUSDT",
+    "base": "ONDO",
+    "market": "futures",
+    "price": 0.4358
+  },
+  {
+    "symbol": "LSKUSDT",
+    "base": "LSK",
+    "market": "futures",
+    "price": 0.2084
+  },
+  {
+    "symbol": "ALTUSDT",
+    "base": "ALT",
+    "market": "futures",
+    "price": 0.01334
+  },
+  {
+    "symbol": "JUPUSDT",
+    "base": "JUP",
+    "market": "futures",
+    "price": 0.2148
+  },
+  {
+    "symbol": "ZETAUSDT",
+    "base": "ZETA",
+    "market": "futures",
+    "price": 0.07617
+  },
+  {
+    "symbol": "RONINUSDT",
+    "base": "RONIN",
+    "market": "futures",
+    "price": 0.1447
+  },
+  {
+    "symbol": "DYMUSDT",
+    "base": "DYM",
+    "market": "futures",
+    "price": 0.07363
+  },
+  {
+    "symbol": "OMUSDT",
+    "base": "OM",
+    "market": "futures",
+    "price": 0.07746
+  },
+  {
+    "symbol": "PIXELUSDT",
+    "base": "PIXEL",
+    "market": "futures",
+    "price": 0.00929
+  },
+  {
+    "symbol": "STRKUSDT",
+    "base": "STRK",
+    "market": "futures",
+    "price": 0.0893
+  },
+  {
+    "symbol": "GLMUSDT",
+    "base": "GLM",
+    "market": "futures",
+    "price": 0.24134
+  },
+  {
+    "symbol": "PORTALUSDT",
+    "base": "PORTAL",
+    "market": "futures",
+    "price": 0.02123
+  },
+  {
+    "symbol": "TONUSDT",
+    "base": "TON",
+    "market": "futures",
+    "price": 1.8401
+  },
+  {
+    "symbol": "AXLUSDT",
+    "base": "AXL",
+    "market": "futures",
+    "price": 0.0767
+  },
+  {
+    "symbol": "METISUSDT",
+    "base": "METIS",
+    "market": "futures",
+    "price": 5.262
+  },
+  {
+    "symbol": "AEVOUSDT",
+    "base": "AEVO",
+    "market": "futures",
+    "price": 0.04103
+  },
+  {
+    "symbol": "VANRYUSDT",
+    "base": "VANRY",
+    "market": "futures",
+    "price": 0.008459
+  },
+  {
+    "symbol": "BOMEUSDT",
+    "base": "BOME",
+    "market": "futures",
+    "price": 0.0007896
+  },
+  {
+    "symbol": "ETHFIUSDT",
+    "base": "ETHFI",
+    "market": "futures",
+    "price": 0.7695
+  },
+  {
+    "symbol": "ENAUSDT",
+    "base": "ENA",
+    "market": "futures",
+    "price": 0.2403
+  },
+  {
+    "symbol": "WUSDT",
+    "base": "W",
+    "market": "futures",
+    "price": 0.03738
+  },
+  {
+    "symbol": "TNSRUSDT",
+    "base": "TNSR",
+    "market": "futures",
+    "price": 0.08115
+  },
+  {
+    "symbol": "SAGAUSDT",
+    "base": "SAGA",
+    "market": "futures",
+    "price": 0.06263
+  },
+  {
+    "symbol": "TAOUSDT",
+    "base": "TAO",
+    "market": "futures",
+    "price": 263.49
+  },
+  {
+    "symbol": "REZUSDT",
+    "base": "REZ",
+    "market": "futures",
+    "price": 0.005382
+  },
+  {
+    "symbol": "BBUSDT",
+    "base": "BB",
+    "market": "futures",
+    "price": 0.06449
+  },
+  {
+    "symbol": "NOTUSDT",
+    "base": "NOT",
+    "market": "futures",
+    "price": 0.0006188
+  },
+  {
+    "symbol": "TURBOUSDT",
+    "base": "TURBO",
+    "market": "futures",
+    "price": 0.0020464
+  },
+  {
+    "symbol": "IOUSDT",
+    "base": "IO",
+    "market": "futures",
+    "price": 0.1723
+  },
+  {
+    "symbol": "ZKUSDT",
+    "base": "ZK",
+    "market": "futures",
+    "price": 0.03226
+  },
+  {
+    "symbol": "MEWUSDT",
+    "base": "MEW",
+    "market": "futures",
+    "price": 0.001082
+  },
+  {
+    "symbol": "LISTAUSDT",
+    "base": "LISTA",
+    "market": "futures",
+    "price": 0.1757
+  },
+  {
+    "symbol": "ZROUSDT",
+    "base": "ZRO",
+    "market": "futures",
+    "price": 1.3827
+  },
+  {
+    "symbol": "RENDERUSDT",
+    "base": "RENDER",
+    "market": "futures",
+    "price": 2.081
+  },
+  {
+    "symbol": "BANANAUSDT",
+    "base": "BANANA",
+    "market": "futures",
+    "price": 7.461
+  },
+  {
+    "symbol": "RAREUSDT",
+    "base": "RARE",
+    "market": "futures",
+    "price": 0.02233
+  },
+  {
+    "symbol": "GUSDT",
+    "base": "G",
+    "market": "futures",
+    "price": 0.004669
+  },
+  {
+    "symbol": "SYNUSDT",
+    "base": "SYN",
+    "market": "futures",
+    "price": 0.05805
+  },
+  {
+    "symbol": "SYSUSDT",
+    "base": "SYS",
+    "market": "futures",
+    "price": 0.01986
+  },
+  {
+    "symbol": "BRETTUSDT",
+    "base": "BRETT",
+    "market": "futures",
+    "price": 0.01916
+  },
+  {
+    "symbol": "POPCATUSDT",
+    "base": "POPCAT",
+    "market": "futures",
+    "price": 0.1062
+  },
+  {
+    "symbol": "SUNUSDT",
+    "base": "SUN",
+    "market": "futures",
+    "price": 0.020041
+  },
+  {
+    "symbol": "DOGSUSDT",
+    "base": "DOGS",
+    "market": "futures",
+    "price": 0.000047
+  },
+  {
+    "symbol": "MBOXUSDT",
+    "base": "MBOX",
+    "market": "futures",
+    "price": 0.03283
+  },
+  {
+    "symbol": "CHESSUSDT",
+    "base": "CHESS",
+    "market": "futures",
+    "price": 0.0305
+  },
+  {
+    "symbol": "FLUXUSDT",
+    "base": "FLUX",
+    "market": "futures",
+    "price": 0.1079
+  },
+  {
+    "symbol": "RPLUSDT",
+    "base": "RPL",
+    "market": "futures",
+    "price": 2.118
+  },
+  {
+    "symbol": "POLUSDT",
+    "base": "POL",
+    "market": "futures",
+    "price": 0.1203
+  },
+  {
+    "symbol": "1MBABYDOGEUSDT",
+    "base": "1MBABYDOGE",
+    "market": "futures",
+    "price": 0.0007264
+  },
+  {
+    "symbol": "NEIROUSDT",
+    "base": "NEIRO",
+    "market": "futures",
+    "price": 0.0001432
+  },
+  {
+    "symbol": "FIDAUSDT",
+    "base": "FIDA",
+    "market": "futures",
+    "price": 0.03677
+  },
+  {
+    "symbol": "FIOUSDT",
+    "base": "FIO",
+    "market": "futures",
+    "price": 0.01154
+  },
+  {
+    "symbol": "CATIUSDT",
+    "base": "CATI",
+    "market": "futures",
+    "price": 0.06048
+  },
+  {
+    "symbol": "GHSTUSDT",
+    "base": "GHST",
+    "market": "futures",
+    "price": 0.1833
+  },
+  {
+    "symbol": "HMSTRUSDT",
+    "base": "HMSTR",
+    "market": "futures",
+    "price": 0.0002431
+  },
+  {
+    "symbol": "COSUSDT",
+    "base": "COS",
+    "market": "futures",
+    "price": 0.001386
+  },
+  {
+    "symbol": "EIGENUSDT",
+    "base": "EIGEN",
+    "market": "futures",
+    "price": 0.4127
+  },
+  {
+    "symbol": "DIAUSDT",
+    "base": "DIA",
+    "market": "futures",
+    "price": 0.2955
+  },
+  {
+    "symbol": "1000CATUSDT",
+    "base": "1000CAT",
+    "market": "futures",
+    "price": 0.003192
+  },
+  {
+    "symbol": "SCRUSDT",
+    "base": "SCR",
+    "market": "futures",
+    "price": 0.07771
+  },
+  {
+    "symbol": "GOATUSDT",
+    "base": "GOAT",
+    "market": "futures",
+    "price": 0.04131
+  },
+  {
+    "symbol": "MOODENGUSDT",
+    "base": "MOODENG",
+    "market": "futures",
+    "price": 0.08591
+  },
+  {
+    "symbol": "SAFEUSDT",
+    "base": "SAFE",
+    "market": "futures",
+    "price": 0.1554
+  },
+  {
+    "symbol": "SANTOSUSDT",
+    "base": "SANTOS",
+    "market": "futures",
+    "price": 1.896
+  },
+  {
+    "symbol": "COWUSDT",
+    "base": "COW",
+    "market": "futures",
+    "price": 0.2363
+  },
+  {
+    "symbol": "CETUSUSDT",
+    "base": "CETUS",
+    "market": "futures",
+    "price": 0.02612
+  },
+  {
+    "symbol": "1000000MOGUSDT",
+    "base": "1000000MOG",
+    "market": "futures",
+    "price": 0.3289
+  },
+  {
+    "symbol": "GRASSUSDT",
+    "base": "GRASS",
+    "market": "futures",
+    "price": 0.3289
+  },
+  {
+    "symbol": "DRIFTUSDT",
+    "base": "DRIFT",
+    "market": "futures",
+    "price": 0.174
+  },
+  {
+    "symbol": "ACTUSDT",
+    "base": "ACT",
+    "market": "futures",
+    "price": 0.02734
+  },
+  {
+    "symbol": "PNUTUSDT",
+    "base": "PNUT",
+    "market": "futures",
+    "price": 0.09268
+  },
+  {
+    "symbol": "HIPPOUSDT",
+    "base": "HIPPO",
+    "market": "futures",
+    "price": 0.001156
+  },
+  {
+    "symbol": "DEGENUSDT",
+    "base": "DEGEN",
+    "market": "futures",
+    "price": 0.00141
+  },
+  {
+    "symbol": "BANUSDT",
+    "base": "BAN",
+    "market": "futures",
+    "price": 0.0791
+  },
+  {
+    "symbol": "AKTUSDT",
+    "base": "AKT",
+    "market": "futures",
+    "price": 0.421
+  },
+  {
+    "symbol": "SCRTUSDT",
+    "base": "SCRT",
+    "market": "futures",
+    "price": 0.108
+  },
+  {
+    "symbol": "1000CHEEMSUSDT",
+    "base": "1000CHEEMS",
+    "market": "futures",
+    "price": 0.0010514
+  },
+  {
+    "symbol": "1000WHYUSDT",
+    "base": "1000WHY",
+    "market": "futures",
+    "price": 0.000017
+  },
+  {
+    "symbol": "THEUSDT",
+    "base": "THE",
+    "market": "futures",
+    "price": 0.2111
+  },
+  {
+    "symbol": "MORPHOUSDT",
+    "base": "MORPHO",
+    "market": "futures",
+    "price": 1.1592
+  },
+  {
+    "symbol": "CHILLGUYUSDT",
+    "base": "CHILLGUY",
+    "market": "futures",
+    "price": 0.02416
+  },
+  {
+    "symbol": "KAIAUSDT",
+    "base": "KAIA",
+    "market": "futures",
+    "price": 0.06228
+  },
+  {
+    "symbol": "AEROUSDT",
+    "base": "AERO",
+    "market": "futures",
+    "price": 0.5963
+  },
+  {
+    "symbol": "ACXUSDT",
+    "base": "ACX",
+    "market": "futures",
+    "price": 0.0525
+  },
+  {
+    "symbol": "ORCAUSDT",
+    "base": "ORCA",
+    "market": "futures",
+    "price": 1.233
+  },
+  {
+    "symbol": "MOVEUSDT",
+    "base": "MOVE",
+    "market": "futures",
+    "price": 0.0378
+  },
+  {
+    "symbol": "RAYSOLUSDT",
+    "base": "RAYSOL",
+    "market": "futures",
+    "price": 1.1437
+  },
+  {
+    "symbol": "KOMAUSDT",
+    "base": "KOMA",
+    "market": "futures",
+    "price": 0.01163
+  },
+  {
+    "symbol": "VIRTUALUSDT",
+    "base": "VIRTUAL",
+    "market": "futures",
+    "price": 1.0637
+  },
+  {
+    "symbol": "SPXUSDT",
+    "base": "SPX",
+    "market": "futures",
+    "price": 0.6309
+  },
+  {
+    "symbol": "MEUSDT",
+    "base": "ME",
+    "market": "futures",
+    "price": 0.221
+  },
+  {
+    "symbol": "AVAUSDT",
+    "base": "AVA",
+    "market": "futures",
+    "price": 0.3085
+  },
+  {
+    "symbol": "DEGOUSDT",
+    "base": "DEGO",
+    "market": "futures",
+    "price": 0.5242
+  },
+  {
+    "symbol": "VELODROMEUSDT",
+    "base": "VELODROME",
+    "market": "futures",
+    "price": 0.02253
+  },
+  {
+    "symbol": "MOCAUSDT",
+    "base": "MOCA",
+    "market": "futures",
+    "price": 0.02242
+  },
+  {
+    "symbol": "VANAUSDT",
+    "base": "VANA",
+    "market": "futures",
+    "price": 2.404
+  },
+  {
+    "symbol": "PENGUUSDT",
+    "base": "PENGU",
+    "market": "futures",
+    "price": 0.01245
+  },
+  {
+    "symbol": "LUMIAUSDT",
+    "base": "LUMIA",
+    "market": "futures",
+    "price": 0.1243
+  },
+  {
+    "symbol": "USUALUSDT",
+    "base": "USUAL",
+    "market": "futures",
+    "price": 0.02737
+  },
+  {
+    "symbol": "AIXBTUSDT",
+    "base": "AIXBT",
+    "market": "futures",
+    "price": 0.0425
+  },
+  {
+    "symbol": "FARTCOINUSDT",
+    "base": "FARTCOIN",
+    "market": "futures",
+    "price": 0.3897
+  },
+  {
+    "symbol": "KMNOUSDT",
+    "base": "KMNO",
+    "market": "futures",
+    "price": 0.05853
+  },
+  {
+    "symbol": "CGPTUSDT",
+    "base": "CGPT",
+    "market": "futures",
+    "price": 0.03345
+  },
+  {
+    "symbol": "HIVEUSDT",
+    "base": "HIVE",
+    "market": "futures",
+    "price": 0.09782
+  },
+  {
+    "symbol": "DEXEUSDT",
+    "base": "DEXE",
+    "market": "futures",
+    "price": 3.344
+  },
+  {
+    "symbol": "PHAUSDT",
+    "base": "PHA",
+    "market": "futures",
+    "price": 0.03907
+  },
+  {
+    "symbol": "DFUSDT",
+    "base": "DF",
+    "market": "futures",
+    "price": 0.01198
+  },
+  {
+    "symbol": "GRIFFAINUSDT",
+    "base": "GRIFFAIN",
+    "market": "futures",
+    "price": 0.02146
+  },
+  {
+    "symbol": "ZEREBROUSDT",
+    "base": "ZEREBRO",
+    "market": "futures",
+    "price": 0.02768
+  },
+  {
+    "symbol": "BIOUSDT",
+    "base": "BIO",
+    "market": "futures",
+    "price": 0.0494
+  },
+  {
+    "symbol": "COOKIEUSDT",
+    "base": "COOKIE",
+    "market": "futures",
+    "price": 0.04879
+  },
+  {
+    "symbol": "ALCHUSDT",
+    "base": "ALCH",
+    "market": "futures",
+    "price": 0.11839
+  },
+  {
+    "symbol": "SWARMSUSDT",
+    "base": "SWARMS",
+    "market": "futures",
+    "price": 0.01613
+  },
+  {
+    "symbol": "SONICUSDT",
+    "base": "SONIC",
+    "market": "futures",
+    "price": 0.07951
+  },
+  {
+    "symbol": "DUSDT",
+    "base": "D",
+    "market": "futures",
+    "price": 0.01326
+  },
+  {
+    "symbol": "PROMUSDT",
+    "base": "PROM",
+    "market": "futures",
+    "price": 8.105
+  },
+  {
+    "symbol": "SUSDT",
+    "base": "S",
+    "market": "futures",
+    "price": 0.09021
+  },
+  {
+    "symbol": "SOLVUSDT",
+    "base": "SOLV",
+    "market": "futures",
+    "price": 0.01366
+  },
+  {
+    "symbol": "ARCUSDT",
+    "base": "ARC",
+    "market": "futures",
+    "price": 0.03472
+  },
+  {
+    "symbol": "AVAAIUSDT",
+    "base": "AVAAI",
+    "market": "futures",
+    "price": 0.01068
+  },
+  {
+    "symbol": "TRUMPUSDT",
+    "base": "TRUMP",
+    "market": "futures",
+    "price": 5.419
+  },
+  {
+    "symbol": "MELANIAUSDT",
+    "base": "MELANIA",
+    "market": "futures",
+    "price": 0.1323
+  },
+  {
+    "symbol": "VTHOUSDT",
+    "base": "VTHO",
+    "market": "futures",
+    "price": 0.0008254
+  },
+  {
+    "symbol": "ANIMEUSDT",
+    "base": "ANIME",
+    "market": "futures",
+    "price": 0.007249
+  },
+  {
+    "symbol": "VINEUSDT",
+    "base": "VINE",
+    "market": "futures",
+    "price": 0.03138
+  },
+  {
+    "symbol": "PIPPINUSDT",
+    "base": "PIPPIN",
+    "market": "futures",
+    "price": 0.42026
+  },
+  {
+    "symbol": "VVVUSDT",
+    "base": "VVV",
+    "market": "futures",
+    "price": 1.856
+  },
+  {
+    "symbol": "BERAUSDT",
+    "base": "BERA",
+    "market": "futures",
+    "price": 0.6363
+  },
+  {
+    "symbol": "TSTUSDT",
+    "base": "TST",
+    "market": "futures",
+    "price": 0.01759
+  },
+  {
+    "symbol": "LAYERUSDT",
+    "base": "LAYER",
+    "market": "futures",
+    "price": 0.1785
+  },
+  {
+    "symbol": "HEIUSDT",
+    "base": "HEI",
+    "market": "futures",
+    "price": 0.1272
+  },
+  {
+    "symbol": "B3USDT",
+    "base": "B3",
+    "market": "futures",
+    "price": 0.000958
+  },
+  {
+    "symbol": "IPUSDT",
+    "base": "IP",
+    "market": "futures",
+    "price": 2.132
+  },
+  {
+    "symbol": "GPSUSDT",
+    "base": "GPS",
+    "market": "futures",
+    "price": 0.005669
+  },
+  {
+    "symbol": "SHELLUSDT",
+    "base": "SHELL",
+    "market": "futures",
+    "price": 0.0527
+  },
+  {
+    "symbol": "KAITOUSDT",
+    "base": "KAITO",
+    "market": "futures",
+    "price": 0.5442
+  },
+  {
+    "symbol": "REDUSDT",
+    "base": "RED",
+    "market": "futures",
+    "price": 0.2311
+  },
+  {
+    "symbol": "VICUSDT",
+    "base": "VIC",
+    "market": "futures",
+    "price": 0.0963
+  },
+  {
+    "symbol": "EPICUSDT",
+    "base": "EPIC",
+    "market": "futures",
+    "price": 0.8359
+  },
+  {
+    "symbol": "BMTUSDT",
+    "base": "BMT",
+    "market": "futures",
+    "price": 0.0252
+  },
+  {
+    "symbol": "MUBARAKUSDT",
+    "base": "MUBARAK",
+    "market": "futures",
+    "price": 0.01943
+  },
+  {
+    "symbol": "FORMUSDT",
+    "base": "FORM",
+    "market": "futures",
+    "price": 0.3775
+  },
+  {
+    "symbol": "BIDUSDT",
+    "base": "BID",
+    "market": "futures",
+    "price": 0.02947
+  },
+  {
+    "symbol": "TUTUSDT",
+    "base": "TUT",
+    "market": "futures",
+    "price": 0.01805
+  },
+  {
+    "symbol": "BROCCOLI714USDT",
+    "base": "BROCCOLI714",
+    "market": "futures",
+    "price": 0.02905
+  },
+  {
+    "symbol": "BROCCOLIF3BUSDT",
+    "base": "BROCCOLIF3B",
+    "market": "futures",
+    "price": 0.006217
+  },
+  {
+    "symbol": "SIRENUSDT",
+    "base": "SIREN",
+    "market": "futures",
+    "price": 0.07569
+  },
+  {
+    "symbol": "BANANAS31USDT",
+    "base": "BANANAS31",
+    "market": "futures",
+    "price": 0.004609
+  },
+  {
+    "symbol": "BRUSDT",
+    "base": "BR",
+    "market": "futures",
+    "price": 0.06053
+  },
+  {
+    "symbol": "PLUMEUSDT",
+    "base": "PLUME",
+    "market": "futures",
+    "price": 0.01757
+  },
+  {
+    "symbol": "NILUSDT",
+    "base": "NIL",
+    "market": "futures",
+    "price": 0.07401
+  },
+  {
+    "symbol": "PARTIUSDT",
+    "base": "PARTI",
+    "market": "futures",
+    "price": 0.10685
+  },
+  {
+    "symbol": "JELLYJELLYUSDT",
+    "base": "JELLYJELLY",
+    "market": "futures",
+    "price": 0.06231
+  },
+  {
+    "symbol": "MAVIAUSDT",
+    "base": "MAVIA",
+    "market": "futures",
+    "price": 0.07898
+  },
+  {
+    "symbol": "PAXGUSDT",
+    "base": "PAXG",
+    "market": "futures",
+    "price": 4431.2
+  },
+  {
+    "symbol": "WALUSDT",
+    "base": "WAL",
+    "market": "futures",
+    "price": 0.1349
+  },
+  {
+    "symbol": "FUNUSDT",
+    "base": "FUN",
+    "market": "futures",
+    "price": 0.001943
+  },
+  {
+    "symbol": "MLNUSDT",
+    "base": "MLN",
+    "market": "futures",
+    "price": 4.871
+  },
+  {
+    "symbol": "GUNUSDT",
+    "base": "GUN",
+    "market": "futures",
+    "price": 0.01423
+  },
+  {
+    "symbol": "ATHUSDT",
+    "base": "ATH",
+    "market": "futures",
+    "price": 0.01111
+  },
+  {
+    "symbol": "BABYUSDT",
+    "base": "BABY",
+    "market": "futures",
+    "price": 0.01771
+  },
+  {
+    "symbol": "FORTHUSDT",
+    "base": "FORTH",
+    "market": "futures",
+    "price": 1.772
+  },
+  {
+    "symbol": "PROMPTUSDT",
+    "base": "PROMPT",
+    "market": "futures",
+    "price": 0.06207
+  },
+  {
+    "symbol": "STOUSDT",
+    "base": "STO",
+    "market": "futures",
+    "price": 0.07657
+  },
+  {
+    "symbol": "FHEUSDT",
+    "base": "FHE",
+    "market": "futures",
+    "price": 0.03616
+  },
+  {
+    "symbol": "KERNELUSDT",
+    "base": "KERNEL",
+    "market": "futures",
+    "price": 0.07163
+  },
+  {
+    "symbol": "WCTUSDT",
+    "base": "WCT",
+    "market": "futures",
+    "price": 0.08166
+  },
+  {
+    "symbol": "INITUSDT",
+    "base": "INIT",
+    "market": "futures",
+    "price": 0.0965
+  },
+  {
+    "symbol": "AERGOUSDT",
+    "base": "AERGO",
+    "market": "futures",
+    "price": 0.06382
+  },
+  {
+    "symbol": "BANKUSDT",
+    "base": "BANK",
+    "market": "futures",
+    "price": 0.04439
+  },
+  {
+    "symbol": "EPTUSDT",
+    "base": "EPT",
+    "market": "futures",
+    "price": 0.002092
+  },
+  {
+    "symbol": "DEEPUSDT",
+    "base": "DEEP",
+    "market": "futures",
+    "price": 0.03989
+  },
+  {
+    "symbol": "HYPERUSDT",
+    "base": "HYPER",
+    "market": "futures",
+    "price": 0.1271
+  },
+  {
+    "symbol": "JSTUSDT",
+    "base": "JST",
+    "market": "futures",
+    "price": 0.041566
+  },
+  {
+    "symbol": "SIGNUSDT",
+    "base": "SIGN",
+    "market": "futures",
+    "price": 0.03936
+  },
+  {
+    "symbol": "PUNDIXUSDT",
+    "base": "PUNDIX",
+    "market": "futures",
+    "price": 0.2439
+  },
+  {
+    "symbol": "CTKUSDT",
+    "base": "CTK",
+    "market": "futures",
+    "price": 0.2848
+  },
+  {
+    "symbol": "AIOTUSDT",
+    "base": "AIOT",
+    "market": "futures",
+    "price": 0.1202
+  },
+  {
+    "symbol": "DOLOUSDT",
+    "base": "DOLO",
+    "market": "futures",
+    "price": 0.0473
+  },
+  {
+    "symbol": "HAEDALUSDT",
+    "base": "HAEDAL",
+    "market": "futures",
+    "price": 0.04434
+  },
+  {
+    "symbol": "SXTUSDT",
+    "base": "SXT",
+    "market": "futures",
+    "price": 0.02682
+  },
+  {
+    "symbol": "ASRUSDT",
+    "base": "ASR",
+    "market": "futures",
+    "price": 1.559
+  },
+  {
+    "symbol": "ALPINEUSDT",
+    "base": "ALPINE",
+    "market": "futures",
+    "price": 0.6071
+  },
+  {
+    "symbol": "B2USDT",
+    "base": "B2",
+    "market": "futures",
+    "price": 0.7246
+  },
+  {
+    "symbol": "SYRUPUSDT",
+    "base": "SYRUP",
+    "market": "futures",
+    "price": 0.35889
+  },
+  {
+    "symbol": "DOODUSDT",
+    "base": "DOOD",
+    "market": "futures",
+    "price": 0.006218
+  },
+  {
+    "symbol": "OGUSDT",
+    "base": "OG",
+    "market": "futures",
+    "price": 4.895
+  },
+  {
+    "symbol": "ZKJUSDT",
+    "base": "ZKJ",
+    "market": "futures",
+    "price": 0.04484
+  },
+  {
+    "symbol": "SKYAIUSDT",
+    "base": "SKYAI",
+    "market": "futures",
+    "price": 0.03739
+  },
+  {
+    "symbol": "NXPCUSDT",
+    "base": "NXPC",
+    "market": "futures",
+    "price": 0.383
+  },
+  {
+    "symbol": "CVCUSDT",
+    "base": "CVC",
+    "market": "futures",
+    "price": 0.04429
+  },
+  {
+    "symbol": "AGTUSDT",
+    "base": "AGT",
+    "market": "futures",
+    "price": 0.003548
+  },
+  {
+    "symbol": "AWEUSDT",
+    "base": "AWE",
+    "market": "futures",
+    "price": 0.05664
+  },
+  {
+    "symbol": "BUSDT",
+    "base": "B",
+    "market": "futures",
+    "price": 0.2097
+  },
+  {
+    "symbol": "SOONUSDT",
+    "base": "SOON",
+    "market": "futures",
+    "price": 0.3977
+  },
+  {
+    "symbol": "HUMAUSDT",
+    "base": "HUMA",
+    "market": "futures",
+    "price": 0.029761
+  },
+  {
+    "symbol": "AUSDT",
+    "base": "A",
+    "market": "futures",
+    "price": 0.176
+  },
+  {
+    "symbol": "SOPHUSDT",
+    "base": "SOPH",
+    "market": "futures",
+    "price": 0.013122
+  },
+  {
+    "symbol": "MERLUSDT",
+    "base": "MERL",
+    "market": "futures",
+    "price": 0.25081
+  },
+  {
+    "symbol": "HYPEUSDT",
+    "base": "HYPE",
+    "market": "futures",
+    "price": 26.352
+  },
+  {
+    "symbol": "BDXNUSDT",
+    "base": "BDXN",
+    "market": "futures",
+    "price": 0.01711
+  },
+  {
+    "symbol": "PUFFERUSDT",
+    "base": "PUFFER",
+    "market": "futures",
+    "price": 0.05953
+  },
+  {
+    "symbol": "1000000BOBUSDT",
+    "base": "1000000BOB",
+    "market": "futures",
+    "price": 0.02089
+  },
+  {
+    "symbol": "LAUSDT",
+    "base": "LA",
+    "market": "futures",
+    "price": 0.3266
+  },
+  {
+    "symbol": "HOMEUSDT",
+    "base": "HOME",
+    "market": "futures",
+    "price": 0.024546
+  },
+  {
+    "symbol": "RESOLVUSDT",
+    "base": "RESOLV",
+    "market": "futures",
+    "price": 0.08183
+  },
+  {
+    "symbol": "TAIKOUSDT",
+    "base": "TAIKO",
+    "market": "futures",
+    "price": 0.1773
+  },
+  {
+    "symbol": "SQDUSDT",
+    "base": "SQD",
+    "market": "futures",
+    "price": 0.07766
+  },
+  {
+    "symbol": "PUMPBTCUSDT",
+    "base": "PUMPBTC",
+    "market": "futures",
+    "price": 0.02951
+  },
+  {
+    "symbol": "SPKUSDT",
+    "base": "SPK",
+    "market": "futures",
+    "price": 0.02262
+  },
+  {
+    "symbol": "MYXUSDT",
+    "base": "MYX",
+    "market": "futures",
+    "price": 5.341
+  },
+  {
+    "symbol": "FUSDT",
+    "base": "F",
+    "market": "futures",
+    "price": 0.007186
+  },
+  {
+    "symbol": "NEWTUSDT",
+    "base": "NEWT",
+    "market": "futures",
+    "price": 0.103
+  },
+  {
+    "symbol": "DMCUSDT",
+    "base": "DMC",
+    "market": "futures",
+    "price": 0.001394
+  },
+  {
+    "symbol": "HUSDT",
+    "base": "H",
+    "market": "futures",
+    "price": 0.16592
+  },
+  {
+    "symbol": "OLUSDT",
+    "base": "OL",
+    "market": "futures",
+    "price": 0.01838
+  },
+  {
+    "symbol": "SAHARAUSDT",
+    "base": "SAHARA",
+    "market": "futures",
+    "price": 0.02806
+  },
+  {
+    "symbol": "ICNTUSDT",
+    "base": "ICNT",
+    "market": "futures",
+    "price": 0.4009
+  },
+  {
+    "symbol": "BULLAUSDT",
+    "base": "BULLA",
+    "market": "futures",
+    "price": 0.04228
+  },
+  {
+    "symbol": "IDOLUSDT",
+    "base": "IDOL",
+    "market": "futures",
+    "price": 0.03009
+  },
+  {
+    "symbol": "MUSDT",
+    "base": "M",
+    "market": "futures",
+    "price": 1.6112
+  },
+  {
+    "symbol": "TANSSIUSDT",
+    "base": "TANSSI",
+    "market": "futures",
+    "price": 0.0129
+  },
+  {
+    "symbol": "PUMPUSDT",
+    "base": "PUMP",
+    "market": "futures",
+    "price": 0.002218
+  },
+  {
+    "symbol": "CROSSUSDT",
+    "base": "CROSS",
+    "market": "futures",
+    "price": 0.14021
+  },
+  {
+    "symbol": "AINUSDT",
+    "base": "AIN",
+    "market": "futures",
+    "price": 0.05267
+  },
+  {
+    "symbol": "CUSDT",
+    "base": "C",
+    "market": "futures",
+    "price": 0.09994
+  },
+  {
+    "symbol": "VELVETUSDT",
+    "base": "VELVET",
+    "market": "futures",
+    "price": 0.15651
+  },
+  {
+    "symbol": "TACUSDT",
+    "base": "TAC",
+    "market": "futures",
+    "price": 0.004678
+  },
+  {
+    "symbol": "ERAUSDT",
+    "base": "ERA",
+    "market": "futures",
+    "price": 0.205
+  },
+  {
+    "symbol": "TAUSDT",
+    "base": "TA",
+    "market": "futures",
+    "price": 0.03018
+  },
+  {
+    "symbol": "CVXUSDT",
+    "base": "CVX",
+    "market": "futures",
+    "price": 2.035
+  },
+  {
+    "symbol": "SLPUSDT",
+    "base": "SLP",
+    "market": "futures",
+    "price": 0.0008455
+  },
+  {
+    "symbol": "ZORAUSDT",
+    "base": "ZORA",
+    "market": "futures",
+    "price": 0.04403
+  },
+  {
+    "symbol": "TAGUSDT",
+    "base": "TAG",
+    "market": "futures",
+    "price": 0.0004821
+  },
+  {
+    "symbol": "ZRCUSDT",
+    "base": "ZRC",
+    "market": "futures",
+    "price": 0.004062
+  },
+  {
+    "symbol": "ESPORTSUSDT",
+    "base": "ESPORTS",
+    "market": "futures",
+    "price": 0.43622
+  },
+  {
+    "symbol": "TREEUSDT",
+    "base": "TREE",
+    "market": "futures",
+    "price": 0.1094
+  },
+  {
+    "symbol": "A2ZUSDT",
+    "base": "A2Z",
+    "market": "futures",
+    "price": 0.001597
+  },
+  {
+    "symbol": "PLAYUSDT",
+    "base": "PLAY",
+    "market": "futures",
+    "price": 0.04498
+  },
+  {
+    "symbol": "NAORISUSDT",
+    "base": "NAORIS",
+    "market": "futures",
+    "price": 0.03601
+  },
+  {
+    "symbol": "TOWNSUSDT",
+    "base": "TOWNS",
+    "market": "futures",
+    "price": 0.006356
+  },
+  {
+    "symbol": "PROVEUSDT",
+    "base": "PROVE",
+    "market": "futures",
+    "price": 0.4427
+  },
+  {
+    "symbol": "ALLUSDT",
+    "base": "ALL",
+    "market": "futures",
+    "price": 0.6589
+  },
+  {
+    "symbol": "INUSDT",
+    "base": "IN",
+    "market": "futures",
+    "price": 0.07095
+  },
+  {
+    "symbol": "YALAUSDT",
+    "base": "YALA",
+    "market": "futures",
+    "price": 0.02302
+  },
+  {
+    "symbol": "CARVUSDT",
+    "base": "CARV",
+    "market": "futures",
+    "price": 0.1249
+  },
+  {
+    "symbol": "AIOUSDT",
+    "base": "AIO",
+    "market": "futures",
+    "price": 0.10756
+  },
+  {
+    "symbol": "XNYUSDT",
+    "base": "XNY",
+    "market": "futures",
+    "price": 0.003613
+  },
+  {
+    "symbol": "USELESSUSDT",
+    "base": "USELESS",
+    "market": "futures",
+    "price": 0.1119
+  },
+  {
+    "symbol": "DAMUSDT",
+    "base": "DAM",
+    "market": "futures",
+    "price": 0.0275
+  },
+  {
+    "symbol": "CUDISUSDT",
+    "base": "CUDIS",
+    "market": "futures",
+    "price": 0.03014
+  },
+  {
+    "symbol": "SAPIENUSDT",
+    "base": "SAPIEN",
+    "market": "futures",
+    "price": 0.153
+  },
+  {
+    "symbol": "XPLUSDT",
+    "base": "XPL",
+    "market": "futures",
+    "price": 0.1898
+  },
+  {
+    "symbol": "WLFIUSDT",
+    "base": "WLFI",
+    "market": "futures",
+    "price": 0.1717
+  },
+  {
+    "symbol": "SOMIUSDT",
+    "base": "SOMI",
+    "market": "futures",
+    "price": 0.2549
+  },
+  {
+    "symbol": "BASUSDT",
+    "base": "BAS",
+    "market": "futures",
+    "price": 0.00605
+  },
+  {
+    "symbol": "BTRUSDT",
+    "base": "BTR",
+    "market": "futures",
+    "price": 0.03516
+  },
+  {
+    "symbol": "MITOUSDT",
+    "base": "MITO",
+    "market": "futures",
+    "price": 0.06827
+  },
+  {
+    "symbol": "HEMIUSDT",
+    "base": "HEMI",
+    "market": "futures",
+    "price": 0.01809
+  },
+  {
+    "symbol": "LINEAUSDT",
+    "base": "LINEA",
+    "market": "futures",
+    "price": 0.007193
+  },
+  {
+    "symbol": "QUSDT",
+    "base": "Q",
+    "market": "futures",
+    "price": 0.017912
+  },
+  {
+    "symbol": "ARIAUSDT",
+    "base": "ARIA",
+    "market": "futures",
+    "price": 0.07938
+  },
+  {
+    "symbol": "TAKEUSDT",
+    "base": "TAKE",
+    "market": "futures",
+    "price": 0.08938
+  },
+  {
+    "symbol": "PTBUSDT",
+    "base": "PTB",
+    "market": "futures",
+    "price": 0.002722
+  },
+  {
+    "symbol": "OPENUSDT",
+    "base": "OPEN",
+    "market": "futures",
+    "price": 0.1689
+  },
+  {
+    "symbol": "FLOCKUSDT",
+    "base": "FLOCK",
+    "market": "futures",
+    "price": 0.0902
+  },
+  {
+    "symbol": "SKYUSDT",
+    "base": "SKY",
+    "market": "futures",
+    "price": 0.06245
+  },
+  {
+    "symbol": "AVNTUSDT",
+    "base": "AVNT",
+    "market": "futures",
+    "price": 0.3441
+  },
+  {
+    "symbol": "HOLOUSDT",
+    "base": "HOLO",
+    "market": "futures",
+    "price": 0.07796
+  },
+  {
+    "symbol": "XPINUSDT",
+    "base": "XPIN",
+    "market": "futures",
+    "price": 0.002576
+  },
+  {
+    "symbol": "UBUSDT",
+    "base": "UB",
+    "market": "futures",
+    "price": 0.03601
+  },
+  {
+    "symbol": "ZKCUSDT",
+    "base": "ZKC",
+    "market": "futures",
+    "price": 0.1214
+  },
+  {
+    "symbol": "TOSHIUSDT",
+    "base": "TOSHI",
+    "market": "futures",
+    "price": 0.0003556
+  },
+  {
+    "symbol": "STBLUSDT",
+    "base": "STBL",
+    "market": "futures",
+    "price": 0.07189
+  },
+  {
+    "symbol": "0GUSDT",
+    "base": "0G",
+    "market": "futures",
+    "price": 0.97
+  },
+  {
+    "symbol": "BARDUSDT",
+    "base": "BARD",
+    "market": "futures",
+    "price": 0.812
+  },
+  {
+    "symbol": "ASTERUSDT",
+    "base": "ASTER",
+    "market": "futures",
+    "price": 0.7636
+  },
+  {
+    "symbol": "TRADOORUSDT",
+    "base": "TRADOOR",
+    "market": "futures",
+    "price": 1.666
+  },
+  {
+    "symbol": "BLESSUSDT",
+    "base": "BLESS",
+    "market": "futures",
+    "price": 0.0132
+  },
+  {
+    "symbol": "FLUIDUSDT",
+    "base": "FLUID",
+    "market": "futures",
+    "price": 3.051
+  },
+  {
+    "symbol": "COAIUSDT",
+    "base": "COAI",
+    "market": "futures",
+    "price": 0.4357
+  },
+  {
+    "symbol": "HANAUSDT",
+    "base": "HANA",
+    "market": "futures",
+    "price": 0.01112
+  },
+  {
+    "symbol": "MIRAUSDT",
+    "base": "MIRA",
+    "market": "futures",
+    "price": 0.1473
+  },
+  {
+    "symbol": "AKEUSDT",
+    "base": "AKE",
+    "market": "futures",
+    "price": 0.0004412
+  },
+  {
+    "symbol": "ORDERUSDT",
+    "base": "ORDER",
+    "market": "futures",
+    "price": 0.10363
+  },
+  {
+    "symbol": "LIGHTUSDT",
+    "base": "LIGHT",
+    "market": "futures",
+    "price": 0.6615
+  },
+  {
+    "symbol": "XANUSDT",
+    "base": "XAN",
+    "market": "futures",
+    "price": 0.01808
+  },
+  {
+    "symbol": "FFUSDT",
+    "base": "FF",
+    "market": "futures",
+    "price": 0.09433
+  },
+  {
+    "symbol": "VFYUSDT",
+    "base": "VFY",
+    "market": "futures",
+    "price": 0.02906
+  },
+  {
+    "symbol": "EDENUSDT",
+    "base": "EDEN",
+    "market": "futures",
+    "price": 0.06828
+  },
+  {
+    "symbol": "NOMUSDT",
+    "base": "NOM",
+    "market": "futures",
+    "price": 0.008235
+  },
+  {
+    "symbol": "TRUTHUSDT",
+    "base": "TRUTH",
+    "market": "futures",
+    "price": 0.00946
+  },
+  {
+    "symbol": "2ZUSDT",
+    "base": "2Z",
+    "market": "futures",
+    "price": 0.12426
+  },
+  {
+    "symbol": "EVAAUSDT",
+    "base": "EVAA",
+    "market": "futures",
+    "price": 1.1526
+  },
+  {
+    "symbol": "LYNUSDT",
+    "base": "LYN",
+    "market": "futures",
+    "price": 0.15406
+  },
+  {
+    "symbol": "KGENUSDT",
+    "base": "KGEN",
+    "market": "futures",
+    "price": 0.20658
+  },
+  {
+    "symbol": "4USDT",
+    "base": "4",
+    "market": "futures",
+    "price": 0.02854
+  },
+  {
+    "symbol": "GIGGLEUSDT",
+    "base": "GIGGLE",
+    "market": "futures",
+    "price": 73.89
+  },
+  {
+    "symbol": "MONUSDT",
+    "base": "MON",
+    "market": "futures",
+    "price": 0.02759
+  },
+  {
+    "symbol": "YBUSDT",
+    "base": "YB",
+    "market": "futures",
+    "price": 0.4459
+  },
+  {
+    "symbol": "METUSDT",
+    "base": "MET",
+    "market": "futures",
+    "price": 0.2748
+  },
+  {
+    "symbol": "EULUSDT",
+    "base": "EUL",
+    "market": "futures",
+    "price": 2.967
+  },
+  {
+    "symbol": "ENSOUSDT",
+    "base": "ENSO",
+    "market": "futures",
+    "price": 0.6933
+  },
+  {
+    "symbol": "CLOUSDT",
+    "base": "CLO",
+    "market": "futures",
+    "price": 0.385
+  },
+  {
+    "symbol": "RECALLUSDT",
+    "base": "RECALL",
+    "market": "futures",
+    "price": 0.1085
+  },
+  {
+    "symbol": "ZBTUSDT",
+    "base": "ZBT",
+    "market": "futures",
+    "price": 0.1341
+  },
+  {
+    "symbol": "LABUSDT",
+    "base": "LAB",
+    "market": "futures",
+    "price": 0.13466
+  },
+  {
+    "symbol": "RIVERUSDT",
+    "base": "RIVER",
+    "market": "futures",
+    "price": 13.865
+  },
+  {
+    "symbol": "RVVUSDT",
+    "base": "RVV",
+    "market": "futures",
+    "price": 0.003966
+  },
+  {
+    "symbol": "币安人生USDT",
+    "base": "币安人生",
+    "market": "futures",
+    "price": 0.1319
+  },
+  {
+    "symbol": "BLUAIUSDT",
+    "base": "BLUAI",
+    "market": "futures",
+    "price": 0.005302
+  },
+  {
+    "symbol": "TURTLEUSDT",
+    "base": "TURTLE",
+    "market": "futures",
+    "price": 0.06494
+  },
+  {
+    "symbol": "APRUSDT",
+    "base": "APR",
+    "market": "futures",
+    "price": 0.14112
+  },
+  {
+    "symbol": "ONUSDT",
+    "base": "ON",
+    "market": "futures",
+    "price": 0.10763
+  },
+  {
+    "symbol": "42USDT",
+    "base": "42",
+    "market": "futures",
+    "price": 0.04526
+  },
+  {
+    "symbol": "COMMONUSDT",
+    "base": "COMMON",
+    "market": "futures",
+    "price": 0.003144
+  },
+  {
+    "symbol": "KITEUSDT",
+    "base": "KITE",
+    "market": "futures",
+    "price": 0.09244
+  },
+  {
+    "symbol": "ATUSDT",
+    "base": "AT",
+    "market": "futures",
+    "price": 0.17367
+  },
+  {
+    "symbol": "CCUSDT",
+    "base": "CC",
+    "market": "futures",
+    "price": 0.14422
+  },
+  {
+    "symbol": "MMTUSDT",
+    "base": "MMT",
+    "market": "futures",
+    "price": 0.2373
+  },
+  {
+    "symbol": "TRUSTUSDT",
+    "base": "TRUST",
+    "market": "futures",
+    "price": 0.1144
+  },
+  {
+    "symbol": "UAIUSDT",
+    "base": "UAI",
+    "market": "futures",
+    "price": 0.1621
+  },
+  {
+    "symbol": "FOLKSUSDT",
+    "base": "FOLKS",
+    "market": "futures",
+    "price": 3.937
+  },
+  {
+    "symbol": "STABLEUSDT",
+    "base": "STABLE",
+    "market": "futures",
+    "price": 0.015502
+  },
+  {
+    "symbol": "JCTUSDT",
+    "base": "JCT",
+    "market": "futures",
+    "price": 0.002105
+  },
+  {
+    "symbol": "ALLOUSDT",
+    "base": "ALLO",
+    "market": "futures",
+    "price": 0.1184
+  },
+  {
+    "symbol": "CLANKERUSDT",
+    "base": "CLANKER",
+    "market": "futures",
+    "price": 34.5
+  },
+  {
+    "symbol": "BEATUSDT",
+    "base": "BEAT",
+    "market": "futures",
+    "price": 0.7709
+  },
+  {
+    "symbol": "PIEVERSEUSDT",
+    "base": "PIEVERSE",
+    "market": "futures",
+    "price": 0.8142
+  },
+  {
+    "symbol": "SENTUSDT",
+    "base": "SENT",
+    "market": "futures",
+    "price": 0.05091
+  },
+  {
+    "symbol": "BOBUSDT",
+    "base": "BOB",
+    "market": "futures",
+    "price": 0.011717
+  },
+  {
+    "symbol": "IRYSUSDT",
+    "base": "IRYS",
+    "market": "futures",
+    "price": 0.035236
+  },
+  {
+    "symbol": "RLSUSDT",
+    "base": "RLS",
+    "market": "futures",
+    "price": 0.010988
+  },
+  {
+    "symbol": "POWERUSDT",
+    "base": "POWER",
+    "market": "futures",
+    "price": 0.27166
+  },
+  {
+    "symbol": "WETUSDT",
+    "base": "WET",
+    "market": "futures",
+    "price": 0.18673
+  },
+  {
+    "symbol": "NIGHTUSDT",
+    "base": "NIGHT",
+    "market": "futures",
+    "price": 0.08679
+  },
+  {
+    "symbol": "USUSDT",
+    "base": "US",
+    "market": "futures",
+    "price": 0.00644
+  },
+  {
+    "symbol": "CYSUSDT",
+    "base": "CYS",
+    "market": "futures",
+    "price": 0.3807
+  },
+  {
+    "symbol": "RAVEUSDT",
+    "base": "RAVE",
+    "market": "futures",
+    "price": 0.39975
+  },
+  {
+    "symbol": "ZKPUSDT",
+    "base": "ZKP",
+    "market": "futures",
+    "price": 0.13152
+  },
+  {
+    "symbol": "GUAUSDT",
+    "base": "GUA",
+    "market": "futures",
+    "price": 0.11878
+  },
+  {
+    "symbol": "IRUSDT",
+    "base": "IR",
+    "market": "futures",
+    "price": 0.06731
+  },
+  {
+    "symbol": "LITUSDT",
+    "base": "LIT",
+    "market": "futures",
+    "price": 2.677
+  },
+  {
+    "symbol": "BREVUSDT",
+    "base": "BREV",
+    "market": "futures",
+    "price": 0.4158
+  },
+  {
+    "symbol": "COLLECTUSDT",
+    "base": "COLLECT",
+    "market": "futures",
+    "price": 0.07645
+  },
+  {
+    "symbol": "MAGMAUSDT",
+    "base": "MAGMA",
+    "market": "futures",
+    "price": 0.14804
+  }
+]

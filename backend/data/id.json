@@ -1,0 +1,4752 @@
+{
+  "BTCUSDT": {
+    "symbol": "BTCUSDT",
+    "base": "BTC",
+    "cmc_id": 1,
+    "cmc_rank": 1,
+    "circulating_supply": 19971715,
+    "market_cap": 1850708088851.5242,
+    "price": 92666.45798077552,
+    "resolved_via": "cmc"
+  },
+  "ETHUSDT": {
+    "symbol": "ETHUSDT",
+    "base": "ETH",
+    "cmc_id": 1027,
+    "cmc_rank": 2,
+    "circulating_supply": 120694851.35145478,
+    "market_cap": 381923810852.7068,
+    "price": 3164.375336447219,
+    "resolved_via": "cmc"
+  },
+  "BCHUSDT": {
+    "symbol": "BCHUSDT",
+    "base": "BCH",
+    "cmc_id": 1831,
+    "cmc_rank": 11,
+    "circulating_supply": 19976553.125,
+    "market_cap": 13088391823.408688,
+    "price": 655.1876963713522,
+    "resolved_via": "cmc"
+  },
+  "XRPUSDT": {
+    "symbol": "XRPUSDT",
+    "base": "XRP",
+    "cmc_id": 52,
+    "cmc_rank": 4,
+    "circulating_supply": 60676393849,
+    "market_cap": 129318992500.22525,
+    "price": 2.1312900173673808,
+    "resolved_via": "cmc"
+  },
+  "LTCUSDT": {
+    "symbol": "LTCUSDT",
+    "base": "LTC",
+    "cmc_id": 2,
+    "cmc_rank": 20,
+    "circulating_supply": 76702745.73347135,
+    "market_cap": 6297232117.756429,
+    "price": 82.099174645432,
+    "resolved_via": "cmc"
+  },
+  "TRXUSDT": {
+    "symbol": "TRXUSDT",
+    "base": "TRX",
+    "cmc_id": 1958,
+    "cmc_rank": 8,
+    "circulating_supply": 94699030086.20706,
+    "market_cap": 27930509470.259235,
+    "price": 0.294939762792009,
+    "resolved_via": "cmc"
+  },
+  "ETCUSDT": {
+    "symbol": "ETCUSDT",
+    "base": "ETC",
+    "cmc_id": 1321,
+    "cmc_rank": 40,
+    "circulating_supply": 154997892.93808487,
+    "market_cap": 2012048518.616413,
+    "price": 12.981134649489343,
+    "resolved_via": "cmc"
+  },
+  "LINKUSDT": {
+    "symbol": "LINKUSDT",
+    "base": "LINK",
+    "cmc_id": 1975,
+    "cmc_rank": 12,
+    "circulating_supply": 708099970.4525867,
+    "market_cap": 9623201631.556059,
+    "price": 13.590173751038751,
+    "resolved_via": "cmc"
+  },
+  "XLMUSDT": {
+    "symbol": "XLMUSDT",
+    "base": "XLM",
+    "cmc_id": 512,
+    "cmc_rank": 17,
+    "circulating_supply": 32390728088.124603,
+    "market_cap": 7520447123.135793,
+    "price": 0.23217900822343696,
+    "resolved_via": "cmc"
+  },
+  "ADAUSDT": {
+    "symbol": "ADAUSDT",
+    "base": "ADA",
+    "cmc_id": 2010,
+    "cmc_rank": 10,
+    "circulating_supply": 35951226975.06492,
+    "market_cap": 14349275167.00134,
+    "price": 0.3991317230133403,
+    "resolved_via": "cmc"
+  },
+  "XMRUSDT": {
+    "symbol": "XMRUSDT",
+    "base": "XMR",
+    "cmc_id": 328,
+    "cmc_rank": 16,
+    "circulating_supply": 18446744.07370955,
+    "market_cap": 7859660949.7284775,
+    "price": 426.07307383475495,
+    "resolved_via": "cmc"
+  },
+  "DASHUSDT": {
+    "symbol": "DASHUSDT",
+    "base": "DASH",
+    "cmc_id": 131,
+    "cmc_rank": 88,
+    "circulating_supply": 12544236.37372348,
+    "market_cap": 542992753.6721696,
+    "price": 43.28623421108208,
+    "resolved_via": "cmc"
+  },
+  "ZECUSDT": {
+    "symbol": "ZECUSDT",
+    "base": "ZEC",
+    "cmc_id": 1437,
+    "cmc_rank": 15,
+    "circulating_supply": 16471067.4155448,
+    "market_cap": 8233256231.087458,
+    "price": 499.86172865258305,
+    "resolved_via": "cmc"
+  },
+  "XTZUSDT": {
+    "symbol": "XTZUSDT",
+    "base": "XTZ",
+    "cmc_id": 2011,
+    "cmc_rank": 86,
+    "circulating_supply": 1071032217.231075,
+    "market_cap": 586854966.7384298,
+    "price": 0.547933999833934,
+    "resolved_via": "cmc"
+  },
+  "BNBUSDT": {
+    "symbol": "BNBUSDT",
+    "base": "BNB",
+    "cmc_id": 1839,
+    "cmc_rank": 5,
+    "circulating_supply": 137734397.24,
+    "market_cap": 123229781172.24434,
+    "price": 894.691403466328,
+    "resolved_via": "cmc"
+  },
+  "ATOMUSDT": {
+    "symbol": "ATOMUSDT",
+    "base": "ATOM",
+    "cmc_id": 3794,
+    "cmc_rank": 61,
+    "circulating_supply": 486304740,
+    "market_cap": 1128946393.1083562,
+    "price": 2.321479311734359,
+    "resolved_via": "cmc"
+  },
+  "ONTUSDT": {
+    "symbol": "ONTUSDT",
+    "base": "ONT",
+    "cmc_id": 2566,
+    "cmc_rank": 396,
+    "circulating_supply": 919064523,
+    "market_cap": 58408755.13758445,
+    "price": 0.06355239885326794,
+    "resolved_via": "cmc"
+  },
+  "IOTAUSDT": {
+    "symbol": "IOTAUSDT",
+    "base": "IOTA",
+    "cmc_id": 1720,
+    "cmc_rank": 104,
+    "circulating_supply": 4218033765,
+    "market_cap": 428209344.15382797,
+    "price": 0.1015187094297307,
+    "resolved_via": "cmc"
+  },
+  "BATUSDT": {
+    "symbol": "BATUSDT",
+    "base": "BAT",
+    "cmc_id": 1697,
+    "cmc_rank": 129,
+    "circulating_supply": 1495713456.9526057,
+    "market_cap": 337636668.07019734,
+    "price": 0.2257361973316096,
+    "resolved_via": "cmc"
+  },
+  "VETUSDT": {
+    "symbol": "VETUSDT",
+    "base": "VET",
+    "cmc_id": 3077,
+    "cmc_rank": 66,
+    "circulating_supply": 85985041177,
+    "market_cap": 1040546586.365984,
+    "price": 0.01210148384093951,
+    "resolved_via": "cmc"
+  },
+  "NEOUSDT": {
+    "symbol": "NEOUSDT",
+    "base": "NEO",
+    "cmc_id": 1376,
+    "cmc_rank": 142,
+    "circulating_supply": 70538831,
+    "market_cap": 271638826.2307102,
+    "price": 3.8509119357352293,
+    "resolved_via": "cmc"
+  },
+  "QTUMUSDT": {
+    "symbol": "QTUMUSDT",
+    "base": "QTUM",
+    "cmc_id": 1684,
+    "cmc_rank": 189,
+    "circulating_supply": 105936875.25,
+    "market_cap": 148155418.99745718,
+    "price": 1.3985254770619373,
+    "resolved_via": "cmc"
+  },
+  "IOSTUSDT": {
+    "symbol": "IOSTUSDT",
+    "base": "IOST",
+    "cmc_id": 2405,
+    "cmc_rank": 407,
+    "circulating_supply": 30182943555,
+    "market_cap": 55718815.90815026,
+    "price": 0.0018460365141861747,
+    "resolved_via": "cmc"
+  },
+  "THETAUSDT": {
+    "symbol": "THETAUSDT",
+    "base": "THETA",
+    "cmc_id": 2416,
+    "cmc_rank": 134,
+    "circulating_supply": 1000000000,
+    "market_cap": 302655805.97756964,
+    "price": 0.30265580597756964,
+    "resolved_via": "cmc"
+  },
+  "ALGOUSDT": {
+    "symbol": "ALGOUSDT",
+    "base": "ALGO",
+    "cmc_id": 4030,
+    "cmc_rank": 60,
+    "circulating_supply": 8837692101.59066,
+    "market_cap": 1207476742.4593904,
+    "price": 0.13662806178120435,
+    "resolved_via": "cmc"
+  },
+  "ZILUSDT": {
+    "symbol": "ZILUSDT",
+    "base": "ZIL",
+    "cmc_id": 2469,
+    "cmc_rank": 270,
+    "circulating_supply": 19638045267.10678,
+    "market_cap": 101764496.0296551,
+    "price": 0.0051820074068221035,
+    "resolved_via": "cmc"
+  },
+  "KNCUSDT": {
+    "symbol": "KNCUSDT",
+    "base": "KNC",
+    "cmc_id": 9444,
+    "cmc_rank": 458,
+    "circulating_supply": 190795728.14115706,
+    "market_cap": 46520866.8520599,
+    "price": 0.24382551593420482,
+    "resolved_via": "cmc"
+  },
+  "ZRXUSDT": {
+    "symbol": "ZRXUSDT",
+    "base": "ZRX",
+    "cmc_id": 1896,
+    "cmc_rank": 248,
+    "circulating_supply": 848396562.8973439,
+    "market_cap": 121643722.68255226,
+    "price": 0.14338073490907244,
+    "resolved_via": "cmc"
+  },
+  "COMPUSDT": {
+    "symbol": "COMPUSDT",
+    "base": "COMP",
+    "cmc_id": 5692,
+    "cmc_rank": 143,
+    "circulating_supply": 9961086.91976682,
+    "market_cap": 264561104.56650266,
+    "price": 26.559461502289132,
+    "resolved_via": "cmc"
+  },
+  "DOGEUSDT": {
+    "symbol": "DOGEUSDT",
+    "base": "DOGE",
+    "cmc_id": 74,
+    "cmc_rank": 9,
+    "circulating_supply": 168185893126.57907,
+    "market_cap": 25370501547.430046,
+    "price": 0.15084797586641735,
+    "resolved_via": "cmc"
+  },
+  "KAVAUSDT": {
+    "symbol": "KAVAUSDT",
+    "base": "KAVA",
+    "cmc_id": 4846,
+    "cmc_rank": 294,
+    "circulating_supply": 1082847625,
+    "market_cap": 91182076.91333,
+    "price": 0.08420582435440074,
+    "resolved_via": "cmc"
+  },
+  "BANDUSDT": {
+    "symbol": "BANDUSDT",
+    "base": "BAND",
+    "cmc_id": 4679,
+    "cmc_rank": 393,
+    "circulating_supply": 170205213.414456,
+    "market_cap": 59223893.48875946,
+    "price": 0.34795581345999715,
+    "resolved_via": "cmc"
+  },
+  "RLCUSDT": {
+    "symbol": "RLCUSDT",
+    "base": "RLC",
+    "cmc_id": 1637,
+    "cmc_rank": 387,
+    "circulating_supply": 86999784.9868455,
+    "market_cap": 60090450.03569165,
+    "price": 0.6906965349946258,
+    "resolved_via": "cmc"
+  },
+  "SNXUSDT": {
+    "symbol": "SNXUSDT",
+    "base": "SNX",
+    "cmc_id": 2586,
+    "cmc_rank": 182,
+    "circulating_supply": 343466216.99839866,
+    "market_cap": 159357211.13254914,
+    "price": 0.4639676429466485,
+    "resolved_via": "cmc"
+  },
+  "DOTUSDT": {
+    "symbol": "DOTUSDT",
+    "base": "DOT",
+    "cmc_id": 6636,
+    "cmc_rank": 31,
+    "circulating_supply": 1652187407.0683475,
+    "market_cap": 3525108574.49222,
+    "price": 2.1336009216697738,
+    "resolved_via": "cmc"
+  },
+  "YFIUSDT": {
+    "symbol": "YFIUSDT",
+    "base": "YFI",
+    "cmc_id": 5864,
+    "cmc_rank": 239,
+    "circulating_supply": 35091.98993094,
+    "market_cap": 129710851.58368202,
+    "price": 3696.3093811137283,
+    "resolved_via": "cmc"
+  },
+  "CRVUSDT": {
+    "symbol": "CRVUSDT",
+    "base": "CRV",
+    "cmc_id": 6538,
+    "cmc_rank": 83,
+    "circulating_supply": 1449889868.0130007,
+    "market_cap": 614729861.2133662,
+    "price": 0.42398383130700934,
+    "resolved_via": "cmc"
+  },
+  "TRBUSDT": {
+    "symbol": "TRBUSDT",
+    "base": "TRB",
+    "cmc_id": 4944,
+    "cmc_rank": 390,
+    "circulating_supply": 2739161,
+    "market_cap": 59829998.8537561,
+    "price": 21.842454260175323,
+    "resolved_via": "cmc"
+  },
+  "RUNEUSDT": {
+    "symbol": "RUNEUSDT",
+    "base": "RUNE",
+    "cmc_id": 4157,
+    "cmc_rank": 158,
+    "circulating_supply": 351013770,
+    "market_cap": 209316616.24578908,
+    "price": 0.5963202419260905,
+    "resolved_via": "cmc"
+  },
+  "SUSHIUSDT": {
+    "symbol": "SUSHIUSDT",
+    "base": "SUSHI",
+    "cmc_id": 6758,
+    "cmc_rank": 281,
+    "circulating_supply": 286833288.3856597,
+    "market_cap": 96144864.35760784,
+    "price": 0.33519423390055386,
+    "resolved_via": "cmc"
+  },
+  "EGLDUSDT": {
+    "symbol": "EGLDUSDT",
+    "base": "EGLD",
+    "cmc_id": 6892,
+    "cmc_rank": 170,
+    "circulating_supply": 29051128.51965901,
+    "market_cap": 179988380.27182266,
+    "price": 6.195572752019731,
+    "resolved_via": "cmc"
+  },
+  "SOLUSDT": {
+    "symbol": "SOLUSDT",
+    "base": "SOL",
+    "cmc_id": 5426,
+    "cmc_rank": 6,
+    "circulating_supply": 563400864.5379213,
+    "market_cap": 76521224166.7678,
+    "price": 135.82021076507831,
+    "resolved_via": "cmc"
+  },
+  "ICXUSDT": {
+    "symbol": "ICXUSDT",
+    "base": "ICX",
+    "cmc_id": 2099,
+    "cmc_rank": 380,
+    "circulating_supply": 1086454175.0838892,
+    "market_cap": 61883438.877891645,
+    "price": 0.05695908791837759,
+    "resolved_via": "cmc"
+  },
+  "STORJUSDT": {
+    "symbol": "STORJUSDT",
+    "base": "STORJ",
+    "cmc_id": 1772,
+    "cmc_rank": 414,
+    "circulating_supply": 422973378.63491154,
+    "market_cap": 54971724.348291755,
+    "price": 0.12996497445230581,
+    "resolved_via": "cmc"
+  },
+  "UNIUSDT": {
+    "symbol": "UNIUSDT",
+    "base": "UNI",
+    "cmc_id": 7083,
+    "cmc_rank": 29,
+    "circulating_supply": 630239562.7469889,
+    "market_cap": 3720476685.85844,
+    "price": 5.903273779961087,
+    "resolved_via": "cmc"
+  },
+  "AVAXUSDT": {
+    "symbol": "AVAXUSDT",
+    "base": "AVAX",
+    "cmc_id": 5805,
+    "cmc_rank": 21,
+    "circulating_supply": 430213241.39307874,
+    "market_cap": 6108931723.145378,
+    "price": 14.199776146740561,
+    "resolved_via": "cmc"
+  },
+  "ENJUSDT": {
+    "symbol": "ENJUSDT",
+    "base": "ENJ",
+    "cmc_id": 2130,
+    "cmc_rank": 394,
+    "circulating_supply": 1920596564.2618456,
+    "market_cap": 59185900.88568935,
+    "price": 0.030816415059263955,
+    "resolved_via": "cmc"
+  },
+  "KSMUSDT": {
+    "symbol": "KSMUSDT",
+    "base": "KSM",
+    "cmc_id": 5034,
+    "cmc_rank": 195,
+    "circulating_supply": 17572732.69919791,
+    "market_cap": 138249674.4479102,
+    "price": 7.867283752299975,
+    "resolved_via": "cmc"
+  },
+  "NEARUSDT": {
+    "symbol": "NEARUSDT",
+    "base": "NEAR",
+    "cmc_id": 6535,
+    "cmc_rank": 39,
+    "circulating_supply": 1284307294,
+    "market_cap": 2265696420.2047033,
+    "price": 1.7641388714286188,
+    "resolved_via": "cmc"
+  },
+  "AAVEUSDT": {
+    "symbol": "AAVEUSDT",
+    "base": "AAVE",
+    "cmc_id": 7278,
+    "cmc_rank": 36,
+    "circulating_supply": 15312066.26393088,
+    "market_cap": 2508996866.5969424,
+    "price": 163.8574979594451,
+    "resolved_via": "cmc"
+  },
+  "FILUSDT": {
+    "symbol": "FILUSDT",
+    "base": "FIL",
+    "cmc_id": 2280,
+    "cmc_rank": 62,
+    "circulating_supply": 733263953,
+    "market_cap": 1104031390.3718703,
+    "price": 1.5056397984040413,
+    "resolved_via": "cmc"
+  },
+  "RSRUSDT": {
+    "symbol": "RSRUSDT",
+    "base": "RSR",
+    "cmc_id": 3964,
+    "cmc_rank": 174,
+    "circulating_supply": 62260145295,
+    "market_cap": 175517706.0744134,
+    "price": 0.0028191020956147513,
+    "resolved_via": "cmc"
+  },
+  "LRCUSDT": {
+    "symbol": "LRCUSDT",
+    "base": "LRC",
+    "cmc_id": 1934,
+    "cmc_rank": 346,
+    "circulating_supply": 1368075669.1811948,
+    "market_cap": 72749979.70322867,
+    "price": 0.053176868313702386,
+    "resolved_via": "cmc"
+  },
+  "AXSUSDT": {
+    "symbol": "AXSUSDT",
+    "base": "AXS",
+    "cmc_id": 6783,
+    "cmc_rank": 179,
+    "circulating_supply": 167743438.86124563,
+    "market_cap": 160399844.5629647,
+    "price": 0.9562212725091715,
+    "resolved_via": "cmc"
+  },
+  "ZENUSDT": {
+    "symbol": "ZENUSDT",
+    "base": "ZEN",
+    "cmc_id": 1698,
+    "cmc_rank": 181,
+    "circulating_supply": 17643648.58954267,
+    "market_cap": 159408241.70477274,
+    "price": 9.03487965631176,
+    "resolved_via": "cmc"
+  },
+  "SKLUSDT": {
+    "symbol": "SKLUSDT",
+    "base": "SKL",
+    "cmc_id": 5691,
+    "cmc_rank": 362,
+    "circulating_supply": 6077977671,
+    "market_cap": 66280520.54537691,
+    "price": 0.010905028635038056,
+    "resolved_via": "cmc"
+  },
+  "GRTUSDT": {
+    "symbol": "GRTUSDT",
+    "base": "GRT",
+    "cmc_id": 6719,
+    "cmc_rank": 102,
+    "circulating_supply": 10662875592.434412,
+    "market_cap": 432807779.5405109,
+    "price": 0.040590155609392956,
+    "resolved_via": "cmc"
+  },
+  "1INCHUSDT": {
+    "symbol": "1INCHUSDT",
+    "base": "1INCH",
+    "cmc_id": 8104,
+    "cmc_rank": 154,
+    "circulating_supply": 1398847973.2918727,
+    "market_cap": 220111300.08377653,
+    "price": 0.15735183828861282,
+    "resolved_via": "cmc"
+  },
+  "CHZUSDT": {
+    "symbol": "CHZUSDT",
+    "base": "CHZ",
+    "cmc_id": 4066,
+    "cmc_rank": 97,
+    "circulating_supply": 10198669471,
+    "market_cap": 469441528.5798825,
+    "price": 0.04602968356948358,
+    "resolved_via": "cmc"
+  },
+  "SANDUSDT": {
+    "symbol": "SANDUSDT",
+    "base": "SAND",
+    "cmc_id": 6210,
+    "cmc_rank": 130,
+    "circulating_supply": 2667289202.2233224,
+    "market_cap": 321569580.0965699,
+    "price": 0.12056044759920491,
+    "resolved_via": "cmc"
+  },
+  "ANKRUSDT": {
+    "symbol": "ANKRUSDT",
+    "base": "ANKR",
+    "cmc_id": 3783,
+    "cmc_rank": 356,
+    "circulating_supply": 10000000000,
+    "market_cap": 69100292.33686231,
+    "price": 0.006910029233686231,
+    "resolved_via": "cmc"
+  },
+  "RVNUSDT": {
+    "symbol": "RVNUSDT",
+    "base": "RVN",
+    "cmc_id": 2577,
+    "cmc_rank": 246,
+    "circulating_supply": 15986971812.347319,
+    "market_cap": 124463275.97930838,
+    "price": 0.007785294015667237,
+    "resolved_via": "cmc"
+  },
+  "SFPUSDT": {
+    "symbol": "SFPUSDT",
+    "base": "SFP",
+    "cmc_id": 8119,
+    "cmc_rank": 172,
+    "circulating_supply": 500000000,
+    "market_cap": 178323356.32483256,
+    "price": 0.35664671264966513,
+    "resolved_via": "cmc"
+  },
+  "COTIUSDT": {
+    "symbol": "COTIUSDT",
+    "base": "COTI",
+    "cmc_id": 3992,
+    "cmc_rank": 404,
+    "circulating_supply": 2578310295.520503,
+    "market_cap": 57637133.45393378,
+    "price": 0.022354614785532686,
+    "resolved_via": "cmc"
+  },
+  "CHRUSDT": {
+    "symbol": "CHRUSDT",
+    "base": "CHR",
+    "cmc_id": 3978,
+    "cmc_rank": 520,
+    "circulating_supply": 851231914.378197,
+    "market_cap": 38097927.32721369,
+    "price": 0.04475622528208808,
+    "resolved_via": "cmc"
+  },
+  "MANAUSDT": {
+    "symbol": "MANAUSDT",
+    "base": "MANA",
+    "cmc_id": 1966,
+    "cmc_rank": 140,
+    "circulating_supply": 1969729010.368757,
+    "market_cap": 272562270.8668179,
+    "price": 0.1383755173590051,
+    "resolved_via": "cmc"
+  },
+  "ALICEUSDT": {
+    "symbol": "ALICEUSDT",
+    "base": "ALICE",
+    "cmc_id": 8766,
+    "cmc_rank": 797,
+    "circulating_supply": 100220716.312962,
+    "market_cap": 18089211.708481155,
+    "price": 0.1804937379612562,
+    "resolved_via": "cmc"
+  },
+  "HBARUSDT": {
+    "symbol": "HBARUSDT",
+    "base": "HBAR",
+    "cmc_id": 4642,
+    "cmc_rank": 22,
+    "circulating_supply": 42793137592.7038,
+    "market_cap": 5386583069.790954,
+    "price": 0.12587492698150188,
+    "resolved_via": "cmc"
+  },
+  "ONEUSDT": {
+    "symbol": "ONEUSDT",
+    "base": "ONE",
+    "cmc_id": 3945,
+    "cmc_rank": 379,
+    "circulating_supply": 14812344392.762915,
+    "market_cap": 62013725.53575271,
+    "price": 0.004186624607921733,
+    "resolved_via": "cmc"
+  },
+  "DENTUSDT": {
+    "symbol": "DENTUSDT",
+    "base": "DENT",
+    "cmc_id": 1886,
+    "cmc_rank": 718,
+    "circulating_supply": 99999999999.99994,
+    "market_cap": 22340963.906412635,
+    "price": 0.0002234096390641265,
+    "resolved_via": "cmc"
+  },
+  "CELRUSDT": {
+    "symbol": "CELRUSDT",
+    "base": "CELR",
+    "cmc_id": 3814,
+    "cmc_rank": 568,
+    "circulating_supply": 7803424106.9912,
+    "market_cap": 32601912.065668277,
+    "price": 0.004177898268589522,
+    "resolved_via": "cmc"
+  },
+  "HOTUSDT": {
+    "symbol": "HOTUSDT",
+    "base": "HOT",
+    "cmc_id": 2682,
+    "cmc_rank": 282,
+    "circulating_supply": 175310540234.7653,
+    "market_cap": 95889480.81765199,
+    "price": 0.0005469692848430139,
+    "resolved_via": "cmc"
+  },
+  "MTLUSDT": {
+    "symbol": "MTLUSDT",
+    "base": "MTL",
+    "cmc_id": 1788,
+    "cmc_rank": 560,
+    "circulating_supply": 89153205,
+    "market_cap": 33946149.21424674,
+    "price": 0.38076196154974734,
+    "resolved_via": "cmc"
+  },
+  "OGNUSDT": {
+    "symbol": "OGNUSDT",
+    "base": "OGN",
+    "cmc_id": 5117,
+    "cmc_rank": 743,
+    "circulating_supply": 651248549,
+    "market_cap": 20934897.17198691,
+    "price": 0.03214578704878913,
+    "resolved_via": "cmc"
+  },
+  "GTCUSDT": {
+    "symbol": "GTCUSDT",
+    "base": "GTC",
+    "cmc_id": 10052,
+    "cmc_rank": 895,
+    "circulating_supply": 96384727.70514555,
+    "market_cap": 14286389.729798136,
+    "price": 0.14822254593593098,
+    "resolved_via": "cmc"
+  },
+  "IOTXUSDT": {
+    "symbol": "IOTXUSDT",
+    "base": "IOTX",
+    "cmc_id": 2777,
+    "cmc_rank": 331,
+    "circulating_supply": 9441368979,
+    "market_cap": 76316557.4276585,
+    "price": 0.008083208864880282,
+    "resolved_via": "cmc"
+  },
+  "C98USDT": {
+    "symbol": "C98USDT",
+    "base": "C98",
+    "cmc_id": 10903,
+    "cmc_rank": 690,
+    "circulating_supply": 999998920,
+    "market_cap": 23987457.678898633,
+    "price": 0.023987483585380904,
+    "resolved_via": "cmc"
+  },
+  "MASKUSDT": {
+    "symbol": "MASKUSDT",
+    "base": "MASK",
+    "cmc_id": 8536,
+    "cmc_rank": 366,
+    "circulating_supply": 100000000,
+    "market_cap": 65215882.85635678,
+    "price": 0.6521588285635678,
+    "resolved_via": "cmc"
+  },
+  "ATAUSDT": {
+    "symbol": "ATAUSDT",
+    "base": "ATA",
+    "cmc_id": 10188,
+    "cmc_rank": 818,
+    "circulating_supply": 921892028.2579365,
+    "market_cap": 17087470.629745983,
+    "price": 0.018535218990921868,
+    "resolved_via": "cmc"
+  },
+  "DYDXUSDT": {
+    "symbol": "DYDXUSDT",
+    "base": "DYDX",
+    "cmc_id": 28324,
+    "cmc_rank": 180,
+    "circulating_supply": 818010288.7654371,
+    "market_cap": 160311674.2894219,
+    "price": 0.19597757692188508,
+    "resolved_via": "cmc"
+  },
+  "GALAUSDT": {
+    "symbol": "GALAUSDT",
+    "base": "GALA",
+    "cmc_id": 7080,
+    "cmc_rank": 128,
+    "circulating_supply": 46988327043.66479,
+    "market_cap": 342205168.3079838,
+    "price": 0.007282769782162775,
+    "resolved_via": "cmc"
+  },
+  "CELOUSDT": {
+    "symbol": "CELOUSDT",
+    "base": "CELO",
+    "cmc_id": 5567,
+    "cmc_rank": 334,
+    "circulating_supply": 592171760,
+    "market_cap": 75116445.17511646,
+    "price": 0.1268490837440753,
+    "resolved_via": "cmc"
+  },
+  "ARUSDT": {
+    "symbol": "ARUSDT",
+    "base": "AR",
+    "cmc_id": 5632,
+    "cmc_rank": 146,
+    "circulating_supply": 65652466,
+    "market_cap": 258526072.3888894,
+    "price": 3.9377968283611677,
+    "resolved_via": "cmc"
+  },
+  "ARPAUSDT": {
+    "symbol": "ARPAUSDT",
+    "base": "ARPA",
+    "cmc_id": 4039,
+    "cmc_rank": 765,
+    "circulating_supply": 1519586598.3877385,
+    "market_cap": 19982996.50067609,
+    "price": 0.013150284769474666,
+    "resolved_via": "cmc"
+  },
+  "CTSIUSDT": {
+    "symbol": "CTSIUSDT",
+    "base": "CTSI",
+    "cmc_id": 5444,
+    "cmc_rank": 586,
+    "circulating_supply": 892709969.7111657,
+    "market_cap": 31319077.99513938,
+    "price": 0.035083150247860004,
+    "resolved_via": "cmc"
+  },
+  "LPTUSDT": {
+    "symbol": "LPTUSDT",
+    "base": "LPT",
+    "cmc_id": 3640,
+    "cmc_rank": 184,
+    "circulating_supply": 48396036.24762812,
+    "market_cap": 155531773.5706339,
+    "price": 3.2137295867542552,
+    "resolved_via": "cmc"
+  },
+  "ENSUSDT": {
+    "symbol": "ENSUSDT",
+    "base": "ENS",
+    "cmc_id": 13855,
+    "cmc_rank": 110,
+    "circulating_supply": 38192599.85889656,
+    "market_cap": 407124116.37686044,
+    "price": 10.659764401506832,
+    "resolved_via": "cmc"
+  },
+  "PEOPLEUSDT": {
+    "symbol": "PEOPLEUSDT",
+    "base": "PEOPLE",
+    "cmc_id": 14806,
+    "cmc_rank": 405,
+    "circulating_supply": 5060137334.7,
+    "market_cap": 56439528.54032004,
+    "price": 0.011153754296999958,
+    "resolved_via": "cmc"
+  },
+  "ROSEUSDT": {
+    "symbol": "ROSEUSDT",
+    "base": "ROSE",
+    "cmc_id": 7653,
+    "cmc_rank": 288,
+    "circulating_supply": 7488213057,
+    "market_cap": 93112168.03750056,
+    "price": 0.012434497700417201,
+    "resolved_via": "cmc"
+  },
+  "DUSKUSDT": {
+    "symbol": "DUSKUSDT",
+    "base": "DUSK",
+    "cmc_id": 4092,
+    "cmc_rank": 689,
+    "circulating_supply": 486999999.31632507,
+    "market_cap": 24028534.057890628,
+    "price": 0.0493399057322856,
+    "resolved_via": "cmc"
+  },
+  "FLOWUSDT": {
+    "symbol": "FLOWUSDT",
+    "base": "FLOW",
+    "cmc_id": 4558,
+    "cmc_rank": 185,
+    "circulating_supply": 1629605139.0104125,
+    "market_cap": 152690011.32040918,
+    "price": 0.09369755142839763,
+    "resolved_via": "cmc"
+  },
+  "IMXUSDT": {
+    "symbol": "IMXUSDT",
+    "base": "IMX",
+    "cmc_id": 10603,
+    "cmc_rank": 87,
+    "circulating_supply": 1988972529.209814,
+    "market_cap": 548197479.8314675,
+    "price": 0.27561842699218037,
+    "resolved_via": "cmc"
+  },
+  "API3USDT": {
+    "symbol": "API3USDT",
+    "base": "API3",
+    "cmc_id": 7737,
+    "cmc_rank": 495,
+    "circulating_supply": 86421978,
+    "market_cap": 40835355.27582864,
+    "price": 0.4725112317589935,
+    "resolved_via": "cmc"
+  },
+  "GMTUSDT": {
+    "symbol": "GMTUSDT",
+    "base": "GMT",
+    "cmc_id": 18069,
+    "cmc_rank": 433,
+    "circulating_supply": 3111400155.102167,
+    "market_cap": 50085365.664102845,
+    "price": 0.016097371976398267,
+    "resolved_via": "cmc"
+  },
+  "APEUSDT": {
+    "symbol": "APEUSDT",
+    "base": "APE",
+    "cmc_id": 18876,
+    "cmc_rank": 177,
+    "circulating_supply": 752651515,
+    "market_cap": 167072955.61962155,
+    "price": 0.22197916604156645,
+    "resolved_via": "cmc"
+  },
+  "WOOUSDT": {
+    "symbol": "WOOUSDT",
+    "base": "WOO",
+    "cmc_id": 7501,
+    "cmc_rank": 417,
+    "circulating_supply": 1890258104.146153,
+    "market_cap": 54458569.83952838,
+    "price": 0.02881012371806644,
+    "resolved_via": "cmc"
+  },
+  "JASMYUSDT": {
+    "symbol": "JASMYUSDT",
+    "base": "JASMY",
+    "cmc_id": 8425,
+    "cmc_rank": 127,
+    "circulating_supply": 49444999677.16958,
+    "market_cap": 342370529.0034944,
+    "price": 0.006924270022021627,
+    "resolved_via": "cmc"
+  },
+  "OPUSDT": {
+    "symbol": "OPUSDT",
+    "base": "OP",
+    "cmc_id": 11840,
+    "cmc_rank": 82,
+    "circulating_supply": 1944092497,
+    "market_cap": 616207416.0601815,
+    "price": 0.3169640420973146,
+    "resolved_via": "cmc"
+  },
+  "INJUSDT": {
+    "symbol": "INJUSDT",
+    "base": "INJ",
+    "cmc_id": 7226,
+    "cmc_rank": 92,
+    "circulating_supply": 99970935.41,
+    "market_cap": 518290543.599421,
+    "price": 5.184412264162699,
+    "resolved_via": "cmc"
+  },
+  "STGUSDT": {
+    "symbol": "STGUSDT",
+    "base": "STG",
+    "cmc_id": 18934,
+    "cmc_rank": 323,
+    "circulating_supply": 660951371,
+    "market_cap": 79253126.7236932,
+    "price": 0.11990765160799283,
+    "resolved_via": "cmc"
+  },
+  "SPELLUSDT": {
+    "symbol": "SPELLUSDT",
+    "base": "SPELL",
+    "cmc_id": 11289,
+    "cmc_rank": 465,
+    "circulating_supply": 171510541047.746,
+    "market_cap": 45819089.48379741,
+    "price": 0.0002671502824484826,
+    "resolved_via": "cmc"
+  },
+  "LDOUSDT": {
+    "symbol": "LDOUSDT",
+    "base": "LDO",
+    "cmc_id": 8000,
+    "cmc_rank": 90,
+    "circulating_supply": 846566802.5927889,
+    "market_cap": 535940314.1001008,
+    "price": 0.6330750419915722,
+    "resolved_via": "cmc"
+  },
+  "ICPUSDT": {
+    "symbol": "ICPUSDT",
+    "base": "ICP",
+    "cmc_id": 8916,
+    "cmc_rank": 46,
+    "circulating_supply": 546148142.5724056,
+    "market_cap": 1775338388.8995073,
+    "price": 3.2506535324600905,
+    "resolved_via": "cmc"
+  },
+  "APTUSDT": {
+    "symbol": "APTUSDT",
+    "base": "APT",
+    "cmc_id": 21794,
+    "cmc_rank": 52,
+    "circulating_supply": 751005519.3600945,
+    "market_cap": 1445076742.7517958,
+    "price": 1.9241892442855746,
+    "resolved_via": "cmc"
+  },
+  "QNTUSDT": {
+    "symbol": "QNTUSDT",
+    "base": "QNT",
+    "cmc_id": 3155,
+    "cmc_rank": 69,
+    "circulating_supply": 12072738,
+    "market_cap": 949694539.9707506,
+    "price": 78.66438747952209,
+    "resolved_via": "cmc"
+  },
+  "FETUSDT": {
+    "symbol": "FETUSDT",
+    "base": "FET",
+    "cmc_id": 3773,
+    "cmc_rank": 79,
+    "circulating_supply": 2312127209.3942814,
+    "market_cap": 672463363.8505555,
+    "price": 0.2908418538211502,
+    "resolved_via": "cmc"
+  },
+  "MAGICUSDT": {
+    "symbol": "MAGICUSDT",
+    "base": "MAGIC",
+    "cmc_id": 14783,
+    "cmc_rank": 585,
+    "circulating_supply": 317511784.57707226,
+    "market_cap": 31417910.98762521,
+    "price": 0.09895037763550751,
+    "resolved_via": "cmc"
+  },
+  "TUSDT": {
+    "symbol": "TUSDT",
+    "base": "T",
+    "cmc_id": 17751,
+    "cmc_rank": 271,
+    "circulating_supply": 11155000000,
+    "market_cap": 101738629.78410678,
+    "price": 0.009120450899516519,
+    "resolved_via": "cmc"
+  },
+  "HIGHUSDT": {
+    "symbol": "HIGHUSDT",
+    "base": "HIGH",
+    "cmc_id": 11232,
+    "cmc_rank": 800,
+    "circulating_supply": 78170099.32339641,
+    "market_cap": 17827945.23845696,
+    "price": 0.22806604306208209,
+    "resolved_via": "cmc"
+  },
+  "MINAUSDT": {
+    "symbol": "MINAUSDT",
+    "base": "MINA",
+    "cmc_id": 8646,
+    "cmc_rank": 259,
+    "circulating_supply": 1268936736.8400393,
+    "market_cap": 107210440.63092315,
+    "price": 0.0844884047552309,
+    "resolved_via": "cmc"
+  },
+  "ASTRUSDT": {
+    "symbol": "ASTRUSDT",
+    "base": "ASTR",
+    "cmc_id": 12885,
+    "cmc_rank": 298,
+    "circulating_supply": 8265250225,
+    "market_cap": 90124936.66074376,
+    "price": 0.01090407842561642,
+    "resolved_via": "cmc"
+  },
+  "PHBUSDT": {
+    "symbol": "PHBUSDT",
+    "base": "PHB",
+    "cmc_id": 13969,
+    "cmc_rank": 805,
+    "circulating_supply": 61465409.67066948,
+    "market_cap": 17549411.687811986,
+    "price": 0.2855168749682367,
+    "resolved_via": "cmc"
+  },
+  "GMXUSDT": {
+    "symbol": "GMXUSDT",
+    "base": "GMX",
+    "cmc_id": 11857,
+    "cmc_rank": 313,
+    "circulating_supply": 10368776.31150934,
+    "market_cap": 84560154.60514206,
+    "price": 8.155268477658286,
+    "resolved_via": "cmc"
+  },
+  "CFXUSDT": {
+    "symbol": "CFXUSDT",
+    "base": "CFX",
+    "cmc_id": 7334,
+    "cmc_rank": 107,
+    "circulating_supply": 5170269161.4,
+    "market_cap": 410829952.31342757,
+    "price": 0.07946007054731044,
+    "resolved_via": "cmc"
+  },
+  "STXUSDT": {
+    "symbol": "STXUSDT",
+    "base": "STX",
+    "cmc_id": 4847,
+    "cmc_rank": 81,
+    "circulating_supply": 1814605788.19049,
+    "market_cap": 632916501.1250936,
+    "price": 0.3487900817048714,
+    "resolved_via": "cmc"
+  },
+  "ACHUSDT": {
+    "symbol": "ACHUSDT",
+    "base": "ACH",
+    "cmc_id": 6958,
+    "cmc_rank": 308,
+    "circulating_supply": 9798238961.424786,
+    "market_cap": 86221024.89529498,
+    "price": 0.008799645041802223,
+    "resolved_via": "cmc"
+  },
+  "SSVUSDT": {
+    "symbol": "SSVUSDT",
+    "base": "SSV",
+    "cmc_id": 12999,
+    "cmc_rank": 363,
+    "circulating_supply": 14879827.49986857,
+    "market_cap": 65771656.51778895,
+    "price": 4.420189448995285,
+    "resolved_via": "cmc"
+  },
+  "CKBUSDT": {
+    "symbol": "CKBUSDT",
+    "base": "CKB",
+    "cmc_id": 4948,
+    "cmc_rank": 237,
+    "circulating_supply": 47970759410.04476,
+    "market_cap": 131060901.5682029,
+    "price": 0.002732099787037343,
+    "resolved_via": "cmc"
+  },
+  "TRUUSDT": {
+    "symbol": "TRUUSDT",
+    "base": "TRU",
+    "cmc_id": 7725,
+    "cmc_rank": 894,
+    "circulating_supply": 1370406688.3459923,
+    "market_cap": 14302461.90578899,
+    "price": 0.010436655065549407,
+    "resolved_via": "cmc"
+  },
+  "LQTYUSDT": {
+    "symbol": "LQTYUSDT",
+    "base": "LQTY",
+    "cmc_id": 7429,
+    "cmc_rank": 526,
+    "circulating_supply": 95525151.02269384,
+    "market_cap": 37660795.636758916,
+    "price": 0.3942500507307428,
+    "resolved_via": "cmc"
+  },
+  "USDCUSDT": {
+    "symbol": "USDCUSDT",
+    "base": "USDC",
+    "cmc_id": 3408,
+    "cmc_rank": 7,
+    "circulating_supply": 75423434565.3956,
+    "market_cap": 75408182963.51833,
+    "price": 0.999797786961504,
+    "resolved_via": "cmc"
+  },
+  "IDUSDT": {
+    "symbol": "IDUSDT",
+    "base": "ID",
+    "cmc_id": 21846,
+    "cmc_rank": 306,
+    "circulating_supply": 1283619461.6948056,
+    "market_cap": 87585216.26537739,
+    "price": 0.06823300742864688,
+    "resolved_via": "cmc"
+  },
+  "ARBUSDT": {
+    "symbol": "ARBUSDT",
+    "base": "ARB",
+    "cmc_id": 11841,
+    "cmc_rank": 59,
+    "circulating_supply": 5719286371,
+    "market_cap": 1228313331.675979,
+    "price": 0.21476688733479382,
+    "resolved_via": "cmc"
+  },
+  "JOEUSDT": {
+    "symbol": "JOEUSDT",
+    "base": "JOE",
+    "cmc_id": 11396,
+    "cmc_rank": 615,
+    "circulating_supply": 402574291,
+    "market_cap": 29202755.653934374,
+    "price": 0.07254004119685421,
+    "resolved_via": "cmc"
+  },
+  "TLMUSDT": {
+    "symbol": "TLMUSDT",
+    "base": "TLM",
+    "cmc_id": 9119,
+    "cmc_rank": 840,
+    "circulating_supply": 6256515596.290999,
+    "market_cap": 16439033.478869447,
+    "price": 0.0026275061934816994,
+    "resolved_via": "cmc"
+  },
+  "RDNTUSDT": {
+    "symbol": "RDNTUSDT",
+    "base": "RDNT",
+    "cmc_id": 21106,
+    "cmc_rank": 900,
+    "circulating_supply": 1346749281.8053508,
+    "market_cap": 14010172.833597468,
+    "price": 0.010402955489099266,
+    "resolved_via": "cmc"
+  },
+  "HFTUSDT": {
+    "symbol": "HFTUSDT",
+    "base": "HFT",
+    "cmc_id": 22461,
+    "cmc_rank": 762,
+    "circulating_supply": 675684802.3073001,
+    "market_cap": 20032116.299037986,
+    "price": 0.029647131666471045,
+    "resolved_via": "cmc"
+  },
+  "XVSUSDT": {
+    "symbol": "XVSUSDT",
+    "base": "XVS",
+    "cmc_id": 7288,
+    "cmc_rank": 339,
+    "circulating_supply": 16413460.70933814,
+    "market_cap": 74298857.76902856,
+    "price": 4.526702752379185,
+    "resolved_via": "cmc"
+  },
+  "BLURUSDT": {
+    "symbol": "BLURUSDT",
+    "base": "BLUR",
+    "cmc_id": 23121,
+    "cmc_rank": 315,
+    "circulating_supply": 2675698986.2062407,
+    "market_cap": 84049608.19152105,
+    "price": 0.03141220616549674,
+    "resolved_via": "cmc"
+  },
+  "EDUUSDT": {
+    "symbol": "EDUUSDT",
+    "base": "EDU",
+    "cmc_id": 24613,
+    "cmc_rank": 263,
+    "circulating_supply": 644465242,
+    "market_cap": 106354471.14038257,
+    "price": 0.16502747426739048,
+    "resolved_via": "cmc"
+  },
+  "SUIUSDT": {
+    "symbol": "SUIUSDT",
+    "base": "SUI",
+    "cmc_id": 20947,
+    "cmc_rank": 18,
+    "circulating_supply": 3792183074.7738876,
+    "market_cap": 6391231815.725246,
+    "price": 1.6853700598582861,
+    "resolved_via": "cmc"
+  },
+  "UMAUSDT": {
+    "symbol": "UMAUSDT",
+    "base": "UMA",
+    "cmc_id": 5617,
+    "cmc_rank": 359,
+    "circulating_supply": 89163350.7187979,
+    "market_cap": 67181652.89175038,
+    "price": 0.7534671179375808,
+    "resolved_via": "cmc"
+  },
+  "NMRUSDT": {
+    "symbol": "NMRUSDT",
+    "base": "NMR",
+    "cmc_id": 1732,
+    "cmc_rank": 324,
+    "circulating_supply": 7689619.62422513,
+    "market_cap": 78981812.66530909,
+    "price": 10.27122491423208,
+    "resolved_via": "cmc"
+  },
+  "MAVUSDT": {
+    "symbol": "MAVUSDT",
+    "base": "MAV",
+    "cmc_id": 18037,
+    "cmc_rank": 700,
+    "circulating_supply": 842955680.1811638,
+    "market_cap": 23578337.45830179,
+    "price": 0.027971028623040364,
+    "resolved_via": "cmc"
+  },
+  "XVGUSDT": {
+    "symbol": "XVGUSDT",
+    "base": "XVG",
+    "cmc_id": 693,
+    "cmc_rank": 275,
+    "circulating_supply": 16521951235.741348,
+    "market_cap": 98820515.43493631,
+    "price": 0.005981164937780558,
+    "resolved_via": "cmc"
+  },
+  "WLDUSDT": {
+    "symbol": "WLDUSDT",
+    "base": "WLD",
+    "cmc_id": 13502,
+    "cmc_rank": 48,
+    "circulating_supply": 2665727082.6167107,
+    "market_cap": 1587412464.3578122,
+    "price": 0.5954894912946559,
+    "resolved_via": "cmc"
+  },
+  "PENDLEUSDT": {
+    "symbol": "PENDLEUSDT",
+    "base": "PENDLE",
+    "cmc_id": 9481,
+    "cmc_rank": 120,
+    "circulating_supply": 169003353.39368242,
+    "market_cap": 370798734.6251974,
+    "price": 2.1940318175903033,
+    "resolved_via": "cmc"
+  },
+  "ARKMUSDT": {
+    "symbol": "ARKMUSDT",
+    "base": "ARKM",
+    "cmc_id": 27565,
+    "cmc_rank": 446,
+    "circulating_supply": 225100000,
+    "market_cap": 48373375.64627307,
+    "price": 0.21489727075199053,
+    "resolved_via": "cmc"
+  },
+  "AGLDUSDT": {
+    "symbol": "AGLDUSDT",
+    "base": "AGLD",
+    "cmc_id": 11568,
+    "cmc_rank": 667,
+    "circulating_supply": 86610001,
+    "market_cap": 25033753.71977795,
+    "price": 0.28903998880889,
+    "resolved_via": "cmc"
+  },
+  "YGGUSDT": {
+    "symbol": "YGGUSDT",
+    "base": "YGG",
+    "cmc_id": 10688,
+    "cmc_rank": 440,
+    "circulating_supply": 686286491.7029047,
+    "market_cap": 49284934.52384645,
+    "price": 0.07181393648234888,
+    "resolved_via": "cmc"
+  },
+  "BNTUSDT": {
+    "symbol": "BNTUSDT",
+    "base": "BNT",
+    "cmc_id": 1727,
+    "cmc_rank": 438,
+    "circulating_supply": 115188101.74069732,
+    "market_cap": 49617761.01742274,
+    "price": 0.43075422085797077,
+    "resolved_via": "cmc"
+  },
+  "OXTUSDT": {
+    "symbol": "OXTUSDT",
+    "base": "OXT",
+    "cmc_id": 5026,
+    "cmc_rank": 668,
+    "circulating_supply": 997214634.4279902,
+    "market_cap": 25041358.843353163,
+    "price": 0.025111303002203808,
+    "resolved_via": "cmc"
+  },
+  "SEIUSDT": {
+    "symbol": "SEIUSDT",
+    "base": "SEI",
+    "cmc_id": 23149,
+    "cmc_rank": 72,
+    "circulating_supply": 6491111111,
+    "market_cap": 805731234.772449,
+    "price": 0.12412839974454244,
+    "resolved_via": "cmc"
+  },
+  "CYBERUSDT": {
+    "symbol": "CYBERUSDT",
+    "base": "CYBER",
+    "cmc_id": 24781,
+    "cmc_rank": 474,
+    "circulating_supply": 57965933,
+    "market_cap": 44748281.034570105,
+    "price": 0.7719755159391656,
+    "resolved_via": "cmc"
+  },
+  "ARKUSDT": {
+    "symbol": "ARKUSDT",
+    "base": "ARK",
+    "cmc_id": 1586,
+    "cmc_rank": 422,
+    "circulating_supply": 192410118,
+    "market_cap": 53064270.435493894,
+    "price": 0.2757873181881937,
+    "resolved_via": "cmc"
+  },
+  "BICOUSDT": {
+    "symbol": "BICOUSDT",
+    "base": "BICO",
+    "cmc_id": 9543,
+    "cmc_rank": 459,
+    "circulating_supply": 1000242811.1370851,
+    "market_cap": 46403308.80997794,
+    "price": 0.04639204430494855,
+    "resolved_via": "cmc"
+  },
+  "BIGTIMEUSDT": {
+    "symbol": "BIGTIMEUSDT",
+    "base": "BIGTIME",
+    "cmc_id": 28230,
+    "cmc_rank": 462,
+    "circulating_supply": 2076234153.1098063,
+    "market_cap": 46027155.28965232,
+    "price": 0.0221685763239721,
+    "resolved_via": "cmc"
+  },
+  "WAXPUSDT": {
+    "symbol": "WAXPUSDT",
+    "base": "WAXP",
+    "cmc_id": 2300,
+    "cmc_rank": 531,
+    "circulating_supply": 4520826475.801503,
+    "market_cap": 37214659.97408906,
+    "price": 0.008231826674455853,
+    "resolved_via": "cmc"
+  },
+  "BSVUSDT": {
+    "symbol": "BSVUSDT",
+    "base": "BSV",
+    "cmc_id": 3602,
+    "cmc_rank": 109,
+    "circulating_supply": 19970375,
+    "market_cap": 407950627.1411367,
+    "price": 20.42779002102548,
+    "resolved_via": "cmc"
+  },
+  "RIFUSDT": {
+    "symbol": "RIFUSDT",
+    "base": "RIF",
+    "cmc_id": 3701,
+    "cmc_rank": 537,
+    "circulating_supply": 1000000000,
+    "market_cap": 36587258.2739092,
+    "price": 0.036587258273909205,
+    "resolved_via": "cmc"
+  },
+  "POLYXUSDT": {
+    "symbol": "POLYXUSDT",
+    "base": "POLYX",
+    "cmc_id": 20362,
+    "cmc_rank": 388,
+    "circulating_supply": 1016159689.675251,
+    "market_cap": 60056484.37385142,
+    "price": 0.05910142370737472,
+    "resolved_via": "cmc"
+  },
+  "GASUSDT": {
+    "symbol": "GASUSDT",
+    "base": "GAS",
+    "cmc_id": 1785,
+    "cmc_rank": 199,
+    "circulating_supply": 64992331,
+    "market_cap": 134896269.34340215,
+    "price": 2.0755721062443837,
+    "resolved_via": "cmc"
+  },
+  "POWRUSDT": {
+    "symbol": "POWRUSDT",
+    "base": "POWR",
+    "cmc_id": 2132,
+    "cmc_rank": 436,
+    "circulating_supply": 568135189.485158,
+    "market_cap": 49902955.028067626,
+    "price": 0.08783640927661865,
+    "resolved_via": "cmc"
+  },
+  "TIAUSDT": {
+    "symbol": "TIAUSDT",
+    "base": "TIA",
+    "cmc_id": 22861,
+    "cmc_rank": 96,
+    "circulating_supply": 863042720.866173,
+    "market_cap": 487895083.45761126,
+    "price": 0.5653197363949105,
+    "resolved_via": "cmc"
+  },
+  "CAKEUSDT": {
+    "symbol": "CAKEUSDT",
+    "base": "CAKE",
+    "cmc_id": 7186,
+    "cmc_rank": 75,
+    "circulating_supply": 371228788.99341065,
+    "market_cap": 765528358.4779639,
+    "price": 2.0621470671865163,
+    "resolved_via": "cmc"
+  },
+  "MEMEUSDT": {
+    "symbol": "MEMEUSDT",
+    "base": "MEME",
+    "cmc_id": 28301,
+    "cmc_rank": 343,
+    "circulating_supply": 59708458755.48199,
+    "market_cap": 73438167.30847494,
+    "price": 0.0012299457872329085,
+    "resolved_via": "cmc"
+  },
+  "TWTUSDT": {
+    "symbol": "TWTUSDT",
+    "base": "TWT",
+    "cmc_id": 5964,
+    "cmc_rank": 112,
+    "circulating_supply": 429860515.46,
+    "market_cap": 393715477.35072446,
+    "price": 0.9159144959601693,
+    "resolved_via": "cmc"
+  },
+  "ORDIUSDT": {
+    "symbol": "ORDIUSDT",
+    "base": "ORDI",
+    "cmc_id": 25028,
+    "cmc_rank": 276,
+    "circulating_supply": 21000000,
+    "market_cap": 98315659.75946565,
+    "price": 4.681698083784078,
+    "resolved_via": "cmc"
+  },
+  "STEEMUSDT": {
+    "symbol": "STEEMUSDT",
+    "base": "STEEM",
+    "cmc_id": 1230,
+    "cmc_rank": 522,
+    "circulating_supply": 536207800.53,
+    "market_cap": 37843568.92722948,
+    "price": 0.07057631181386029,
+    "resolved_via": "cmc"
+  },
+  "ILVUSDT": {
+    "symbol": "ILVUSDT",
+    "base": "ILV",
+    "cmc_id": 8719,
+    "cmc_rank": 492,
+    "circulating_supply": 6797268.47351463,
+    "market_cap": 41676676.86146226,
+    "price": 6.131386015405201,
+    "resolved_via": "cmc"
+  },
+  "NTRNUSDT": {
+    "symbol": "NTRNUSDT",
+    "base": "NTRN",
+    "cmc_id": 26680,
+    "cmc_rank": 789,
+    "circulating_supply": 637028421.255368,
+    "market_cap": 18642486.302306596,
+    "price": 0.029264763831994414,
+    "resolved_via": "cmc"
+  },
+  "KASUSDT": {
+    "symbol": "KASUSDT",
+    "base": "KAS",
+    "cmc_id": 20396,
+    "cmc_rank": 56,
+    "circulating_supply": 27083617713.870964,
+    "market_cap": 1374455698.726716,
+    "price": 0.050748600620765076,
+    "resolved_via": "cmc"
+  },
+  "PYTHUSDT": {
+    "symbol": "PYTHUSDT",
+    "base": "PYTH",
+    "cmc_id": 28177,
+    "cmc_rank": 118,
+    "circulating_supply": 5749982684.87363,
+    "market_cap": 384869734.3500048,
+    "price": 0.06693406840380134,
+    "resolved_via": "cmc"
+  },
+  "SUPERUSDT": {
+    "symbol": "SUPERUSDT",
+    "base": "SUPER",
+    "cmc_id": 8290,
+    "cmc_rank": 191,
+    "circulating_supply": 637162626.4169173,
+    "market_cap": 144634757.0867378,
+    "price": 0.2269981808256568,
+    "resolved_via": "cmc"
+  },
+  "USTCUSDT": {
+    "symbol": "USTCUSDT",
+    "base": "USTC",
+    "cmc_id": 7129,
+    "cmc_rank": 508,
+    "circulating_supply": 5582863341.916809,
+    "market_cap": 39158635.644651435,
+    "price": 0.00701407740910362,
+    "resolved_via": "cmc"
+  },
+  "ONGUSDT": {
+    "symbol": "ONGUSDT",
+    "base": "ONG",
+    "cmc_id": 3217,
+    "cmc_rank": 518,
+    "circulating_supply": 435677269.3708448,
+    "market_cap": 38197367.33481488,
+    "price": 0.08767353731805917,
+    "resolved_via": "cmc"
+  },
+  "ETHWUSDT": {
+    "symbol": "ETHWUSDT",
+    "base": "ETHW",
+    "cmc_id": 21296,
+    "cmc_rank": 384,
+    "circulating_supply": 107818999.04993,
+    "market_cap": 61034528.1159017,
+    "price": 0.5660832381465271,
+    "resolved_via": "cmc"
+  },
+  "JTOUSDT": {
+    "symbol": "JTOUSDT",
+    "base": "JTO",
+    "cmc_id": 28541,
+    "cmc_rank": 162,
+    "circulating_supply": 420316455.7,
+    "market_cap": 200654134.50755718,
+    "price": 0.4773882435161512,
+    "resolved_via": "cmc"
+  },
+  "AUCTIONUSDT": {
+    "symbol": "AUCTIONUSDT",
+    "base": "AUCTION",
+    "cmc_id": 8602,
+    "cmc_rank": 554,
+    "circulating_supply": 6590334.04969745,
+    "market_cap": 34983521.689016916,
+    "price": 5.308307807344446,
+    "resolved_via": "cmc"
+  },
+  "ACEUSDT": {
+    "symbol": "ACEUSDT",
+    "base": "ACE",
+    "cmc_id": 28674,
+    "cmc_rank": 701,
+    "circulating_supply": 84106871,
+    "market_cap": 23351792.95495238,
+    "price": 0.2776442956123333,
+    "resolved_via": "cmc"
+  },
+  "MOVRUSDT": {
+    "symbol": "MOVRUSDT",
+    "base": "MOVR",
+    "cmc_id": 9285,
+    "cmc_rank": 626,
+    "circulating_supply": 10464778,
+    "market_cap": 28323330.698309183,
+    "price": 2.7065390874330237,
+    "resolved_via": "cmc"
+  },
+  "NFPUSDT": {
+    "symbol": "NFPUSDT",
+    "base": "NFP",
+    "cmc_id": 28778,
+    "cmc_rank": 931,
+    "circulating_supply": 513931858.4487108,
+    "market_cap": 13319124.279183635,
+    "price": 0.02591612888017304,
+    "resolved_via": "cmc"
+  },
+  "AIUSDT": {
+    "symbol": "AIUSDT",
+    "base": "AI",
+    "cmc_id": 28846,
+    "cmc_rank": 766,
+    "circulating_supply": 470999998.33,
+    "market_cap": 19932343.59739398,
+    "price": 0.04231920099377292,
+    "resolved_via": "cmc"
+  },
+  "XAIUSDT": {
+    "symbol": "XAIUSDT",
+    "base": "XAI",
+    "cmc_id": 28933,
+    "cmc_rank": 566,
+    "circulating_supply": 1911331752.5312722,
+    "market_cap": 33195350.8206201,
+    "price": 0.017367655184223167,
+    "resolved_via": "cmc"
+  },
+  "WIFUSDT": {
+    "symbol": "WIFUSDT",
+    "base": "WIF",
+    "cmc_id": 28752,
+    "cmc_rank": 111,
+    "circulating_supply": 998839622.065733,
+    "market_cap": 395825006.1255041,
+    "price": 0.39628484631685457,
+    "resolved_via": "cmc"
+  },
+  "MANTAUSDT": {
+    "symbol": "MANTAUSDT",
+    "base": "MANTA",
+    "cmc_id": 13631,
+    "cmc_rank": 525,
+    "circulating_supply": 457631463.6017405,
+    "market_cap": 37713987.03426157,
+    "price": 0.0824112632847348,
+    "resolved_via": "cmc"
+  },
+  "ONDOUSDT": {
+    "symbol": "ONDOUSDT",
+    "base": "ONDO",
+    "cmc_id": 21159,
+    "cmc_rank": 55,
+    "circulating_supply": 3159107529,
+    "market_cap": 1385087803.573165,
+    "price": 0.43844275348601625,
+    "resolved_via": "cmc"
+  },
+  "LSKUSDT": {
+    "symbol": "LSKUSDT",
+    "base": "LSK",
+    "cmc_id": 1214,
+    "cmc_rank": 454,
+    "circulating_supply": 225760795.08472297,
+    "market_cap": 47215565.96351718,
+    "price": 0.20913979305307742,
+    "resolved_via": "cmc"
+  },
+  "ALTUSDT": {
+    "symbol": "ALTUSDT",
+    "base": "ALT",
+    "cmc_id": 29073,
+    "cmc_rank": 354,
+    "circulating_supply": 5199939130.3933325,
+    "market_cap": 70218495.8324549,
+    "price": 0.013503714961206375,
+    "resolved_via": "cmc"
+  },
+  "JUPUSDT": {
+    "symbol": "JUPUSDT",
+    "base": "JUP",
+    "cmc_id": 29210,
+    "cmc_rank": 77,
+    "circulating_supply": 3190419072.66,
+    "market_cap": 691437451.633158,
+    "price": 0.21672308116459277,
+    "resolved_via": "cmc"
+  },
+  "ZETAUSDT": {
+    "symbol": "ZETAUSDT",
+    "base": "ZETA",
+    "cmc_id": 21259,
+    "cmc_rank": 286,
+    "circulating_supply": 1218000000,
+    "market_cap": 93449971.47819415,
+    "price": 0.0767241145141167,
+    "resolved_via": "cmc"
+  },
+  "DYMUSDT": {
+    "symbol": "DYMUSDT",
+    "base": "DYM",
+    "cmc_id": 28932,
+    "cmc_rank": 574,
+    "circulating_supply": 438308091,
+    "market_cap": 32064202.521771174,
+    "price": 0.0731544846653793,
+    "resolved_via": "cmc"
+  },
+  "OMUSDT": {
+    "symbol": "OMUSDT",
+    "base": "OM",
+    "cmc_id": 6536,
+    "cmc_rank": 296,
+    "circulating_supply": 1157515160.6667204,
+    "market_cap": 90746943.41747117,
+    "price": 0.07839806034609653,
+    "resolved_via": "cmc"
+  },
+  "PIXELUSDT": {
+    "symbol": "PIXELUSDT",
+    "base": "PIXEL",
+    "cmc_id": 29335,
+    "cmc_rank": 604,
+    "circulating_supply": 3187440758.66,
+    "market_cap": 29875356.791519437,
+    "price": 0.00937283515320267,
+    "resolved_via": "cmc"
+  },
+  "STRKUSDT": {
+    "symbol": "STRKUSDT",
+    "base": "STRK",
+    "cmc_id": 22691,
+    "cmc_rank": 99,
+    "circulating_supply": 5042911293.348971,
+    "market_cap": 454965637.1792252,
+    "price": 0.0902188459629011,
+    "resolved_via": "cmc"
+  },
+  "GLMUSDT": {
+    "symbol": "GLMUSDT",
+    "base": "GLM",
+    "cmc_id": 1455,
+    "cmc_rank": 149,
+    "circulating_supply": 1000000000,
+    "market_cap": 243591274.007525,
+    "price": 0.243591274007525,
+    "resolved_via": "cmc"
+  },
+  "PORTALUSDT": {
+    "symbol": "PORTALUSDT",
+    "base": "PORTAL",
+    "cmc_id": 29555,
+    "cmc_rank": 843,
+    "circulating_supply": 745832437.9923736,
+    "market_cap": 15872964.487102415,
+    "price": 0.0212822125701976,
+    "resolved_via": "cmc"
+  },
+  "TONUSDT": {
+    "symbol": "TONUSDT",
+    "base": "TON",
+    "cmc_id": 11419,
+    "cmc_rank": 27,
+    "circulating_supply": 2416547125.3970866,
+    "market_cap": 4487111012.349741,
+    "price": 1.8568274399417803,
+    "resolved_via": "cmc"
+  },
+  "AXLUSDT": {
+    "symbol": "AXLUSDT",
+    "base": "AXL",
+    "cmc_id": 17799,
+    "cmc_rank": 312,
+    "circulating_supply": 1098231431.276089,
+    "market_cap": 85022623.82528453,
+    "price": 0.07741776587699058,
+    "resolved_via": "cmc"
+  },
+  "METISUSDT": {
+    "symbol": "METISUSDT",
+    "base": "METIS",
+    "cmc_id": 9640,
+    "cmc_rank": 511,
+    "circulating_supply": 7299234.342,
+    "market_cap": 39053145.53845423,
+    "price": 5.350307129302772,
+    "resolved_via": "cmc"
+  },
+  "AEVOUSDT": {
+    "symbol": "AEVOUSDT",
+    "base": "AEVO",
+    "cmc_id": 29676,
+    "cmc_rank": 524,
+    "circulating_supply": 916065793.3287219,
+    "market_cap": 37763426.73178481,
+    "price": 0.041223487446860434,
+    "resolved_via": "cmc"
+  },
+  "VANRYUSDT": {
+    "symbol": "VANRYUSDT",
+    "base": "VANRY",
+    "cmc_id": 8037,
+    "cmc_rank": 794,
+    "circulating_supply": 2157227812,
+    "market_cap": 18198545.78934898,
+    "price": 0.008436079716808778,
+    "resolved_via": "cmc"
+  },
+  "BOMEUSDT": {
+    "symbol": "BOMEUSDT",
+    "base": "BOME",
+    "cmc_id": 29870,
+    "cmc_rank": 416,
+    "circulating_supply": 68895310855.68602,
+    "market_cap": 54584535.23431593,
+    "price": 0.0007922822984085716,
+    "resolved_via": "cmc"
+  },
+  "ETHFIUSDT": {
+    "symbol": "ETHFIUSDT",
+    "base": "ETHFI",
+    "cmc_id": 29814,
+    "cmc_rank": 94,
+    "circulating_supply": 652762352,
+    "market_cap": 503721701.5872429,
+    "price": 0.7716770123826671,
+    "resolved_via": "cmc"
+  },
+  "ENAUSDT": {
+    "symbol": "ENAUSDT",
+    "base": "ENA",
+    "cmc_id": 30171,
+    "cmc_rank": 42,
+    "circulating_supply": 7957812500,
+    "market_cap": 1931345164.733669,
+    "price": 0.24269799831720953,
+    "resolved_via": "cmc"
+  },
+  "WUSDT": {
+    "symbol": "WUSDT",
+    "base": "W",
+    "cmc_id": 29587,
+    "cmc_rank": 165,
+    "circulating_supply": 5184008360,
+    "market_cap": 195815982.7594561,
+    "price": 0.037773083907498964,
+    "resolved_via": "cmc"
+  },
+  "TNSRUSDT": {
+    "symbol": "TNSRUSDT",
+    "base": "TNSR",
+    "cmc_id": 30449,
+    "cmc_rank": 528,
+    "circulating_supply": 461602522.11539954,
+    "market_cap": 37539339.48521146,
+    "price": 0.08132394795673736,
+    "resolved_via": "cmc"
+  },
+  "SAGAUSDT": {
+    "symbol": "SAGAUSDT",
+    "base": "SAGA",
+    "cmc_id": 30372,
+    "cmc_rank": 729,
+    "circulating_supply": 343048860,
+    "market_cap": 21743057.705089014,
+    "price": 0.06338181011617125,
+    "resolved_via": "cmc"
+  },
+  "TAOUSDT": {
+    "symbol": "TAOUSDT",
+    "base": "TAO",
+    "cmc_id": 22974,
+    "cmc_rank": 35,
+    "circulating_supply": 10568434.37274783,
+    "market_cap": 2762620803.6741495,
+    "price": 261.40303343302674,
+    "resolved_via": "cmc"
+  },
+  "REZUSDT": {
+    "symbol": "REZUSDT",
+    "base": "REZ",
+    "cmc_id": 30843,
+    "cmc_rank": 606,
+    "circulating_supply": 5506475966.908873,
+    "market_cap": 29824142.448979374,
+    "price": 0.005416194064626331,
+    "resolved_via": "cmc"
+  },
+  "BBUSDT": {
+    "symbol": "BBUSDT",
+    "base": "BB",
+    "cmc_id": 30746,
+    "cmc_rank": 385,
+    "circulating_supply": 931076716,
+    "market_cap": 60561979.21701463,
+    "price": 0.06504510119981846,
+    "resolved_via": "cmc"
+  },
+  "NOTUSDT": {
+    "symbol": "NOTUSDT",
+    "base": "NOT",
+    "cmc_id": 28850,
+    "cmc_rank": 377,
+    "circulating_supply": 99429405970.2978,
+    "market_cap": 62609407.77483597,
+    "price": 0.0006296870343722968,
+    "resolved_via": "cmc"
+  },
+  "TURBOUSDT": {
+    "symbol": "TURBOUSDT",
+    "base": "TURBO",
+    "cmc_id": 24911,
+    "cmc_rank": 192,
+    "circulating_supply": 69000000000,
+    "market_cap": 143410671.10658482,
+    "price": 0.002078415523283838,
+    "resolved_via": "cmc"
+  },
+  "IOUSDT": {
+    "symbol": "IOUSDT",
+    "base": "IO",
+    "cmc_id": 29835,
+    "cmc_rank": 464,
+    "circulating_supply": 266122820.16752562,
+    "market_cap": 45845687.45796661,
+    "price": 0.17227266503904673,
+    "resolved_via": "cmc"
+  },
+  "ZKUSDT": {
+    "symbol": "ZKUSDT",
+    "base": "ZK",
+    "cmc_id": 24091,
+    "cmc_rank": 125,
+    "circulating_supply": 10613350294.757061,
+    "market_cap": 345996651.9995116,
+    "price": 0.03260013496119431,
+    "resolved_via": "cmc"
+  },
+  "MEWUSDT": {
+    "symbol": "MEWUSDT",
+    "base": "MEW",
+    "cmc_id": 30126,
+    "cmc_rank": 280,
+    "circulating_supply": 88888888888,
+    "market_cap": 96486726.30256,
+    "price": 0.0010854756709146548,
+    "resolved_via": "cmc"
+  },
+  "LISTAUSDT": {
+    "symbol": "LISTAUSDT",
+    "base": "LISTA",
+    "cmc_id": 21533,
+    "cmc_rank": 437,
+    "circulating_supply": 279476974.1997279,
+    "market_cap": 49643837.23502286,
+    "price": 0.1776312248161988,
+    "resolved_via": "cmc"
+  },
+  "ZROUSDT": {
+    "symbol": "ZROUSDT",
+    "base": "ZRO",
+    "cmc_id": 26997,
+    "cmc_rank": 126,
+    "circulating_supply": 247759287.5495815,
+    "market_cap": 344074975.2535269,
+    "price": 1.3887470320751176,
+    "resolved_via": "cmc"
+  },
+  "RENDERUSDT": {
+    "symbol": "RENDERUSDT",
+    "base": "RENDER",
+    "cmc_id": 5690,
+    "cmc_rank": 64,
+    "circulating_supply": 518584631.01407415,
+    "market_cap": 1072197654.0720465,
+    "price": 2.067546143770982,
+    "resolved_via": "cmc"
+  },
+  "BANANAUSDT": {
+    "symbol": "BANANAUSDT",
+    "base": "BANANA",
+    "cmc_id": 28066,
+    "cmc_rank": 601,
+    "circulating_supply": 4005338.65788956,
+    "market_cap": 30045403.112039465,
+    "price": 7.501339007341414,
+    "resolved_via": "cmc"
+  },
+  "RAREUSDT": {
+    "symbol": "RAREUSDT",
+    "base": "RARE",
+    "cmc_id": 11294,
+    "cmc_rank": 791,
+    "circulating_supply": 824516245.0097727,
+    "market_cap": 18450572.788024344,
+    "price": 0.022377452111699333,
+    "resolved_via": "cmc"
+  },
+  "GUSDT": {
+    "symbol": "GUSDT",
+    "base": "G",
+    "cmc_id": 32120,
+    "cmc_rank": 443,
+    "circulating_supply": 10417100000,
+    "market_cap": 48808425.69504521,
+    "price": 0.004685413953503874,
+    "resolved_via": "cmc"
+  },
+  "SYSUSDT": {
+    "symbol": "SYSUSDT",
+    "base": "SYS",
+    "cmc_id": 541,
+    "cmc_rank": 823,
+    "circulating_supply": 848972568.441006,
+    "market_cap": 16877597.635183953,
+    "price": 0.019880027061624377,
+    "resolved_via": "cmc"
+  },
+  "BRETTUSDT": {
+    "symbol": "BRETTUSDT",
+    "base": "BRETT",
+    "cmc_id": 29743,
+    "cmc_rank": 166,
+    "circulating_supply": 9910236395,
+    "market_cap": 195105581.64053062,
+    "price": 0.019687278271078076,
+    "resolved_via": "cmc"
+  },
+  "POPCATUSDT": {
+    "symbol": "POPCATUSDT",
+    "base": "POPCAT",
+    "cmc_id": 28782,
+    "cmc_rank": 265,
+    "circulating_supply": 979973184.6,
+    "market_cap": 105682526.03720623,
+    "price": 0.10784226313329495,
+    "resolved_via": "cmc"
+  },
+  "SUNUSDT": {
+    "symbol": "SUNUSDT",
+    "base": "SUN",
+    "cmc_id": 10529,
+    "cmc_rank": 117,
+    "circulating_supply": 19195426454.851192,
+    "market_cap": 384918653.8677503,
+    "price": 0.0200526232002765,
+    "resolved_via": "cmc"
+  },
+  "DOGSUSDT": {
+    "symbol": "DOGSUSDT",
+    "base": "DOGS",
+    "cmc_id": 32698,
+    "cmc_rank": 673,
+    "circulating_supply": 516750000000,
+    "market_cap": 24818467.618373517,
+    "price": 0.000048027997326315465,
+    "resolved_via": "cmc"
+  },
+  "MBOXUSDT": {
+    "symbol": "MBOXUSDT",
+    "base": "MBOX",
+    "cmc_id": 9175,
+    "cmc_rank": 836,
+    "circulating_supply": 500322467,
+    "market_cap": 16522574.878149046,
+    "price": 0.0330238515516215,
+    "resolved_via": "cmc"
+  },
+  "FLUXUSDT": {
+    "symbol": "FLUXUSDT",
+    "base": "FLUX",
+    "cmc_id": 3029,
+    "cmc_rank": 473,
+    "circulating_supply": 411420747.4991484,
+    "market_cap": 44750799.99931443,
+    "price": 0.10877137400419276,
+    "resolved_via": "cmc"
+  },
+  "RPLUSDT": {
+    "symbol": "RPLUSDT",
+    "base": "RPL",
+    "cmc_id": 2943,
+    "cmc_rank": 456,
+    "circulating_supply": 22034667.61468566,
+    "market_cap": 46847229.14743408,
+    "price": 2.1260692453654872,
+    "resolved_via": "cmc"
+  },
+  "POLUSDT": {
+    "symbol": "POLUSDT",
+    "base": "POL",
+    "cmc_id": 28321,
+    "cmc_rank": 58,
+    "circulating_supply": 10564209316.252495,
+    "market_cap": 1274870371.556206,
+    "price": 0.12067825744373346,
+    "resolved_via": "cmc"
+  },
+  "NEIROUSDT": {
+    "symbol": "NEIROUSDT",
+    "base": "NEIRO",
+    "cmc_id": 32521,
+    "cmc_rank": 383,
+    "circulating_supply": 420684592815.9553,
+    "market_cap": 61044205.55189061,
+    "price": 0.00014510682490955106,
+    "resolved_via": "cmc"
+  },
+  "FIDAUSDT": {
+    "symbol": "FIDAUSDT",
+    "base": "FIDA",
+    "cmc_id": 7978,
+    "cmc_rank": 536,
+    "circulating_supply": 990911013.042236,
+    "market_cap": 36600678.73001299,
+    "price": 0.036936393125396566,
+    "resolved_via": "cmc"
+  },
+  "CATIUSDT": {
+    "symbol": "CATIUSDT",
+    "base": "CATI",
+    "cmc_id": 32966,
+    "cmc_rank": 699,
+    "circulating_supply": 389787568,
+    "market_cap": 23585289.9021813,
+    "price": 0.060508060898908145,
+    "resolved_via": "cmc"
+  },
+  "HMSTRUSDT": {
+    "symbol": "HMSTRUSDT",
+    "base": "HMSTR",
+    "cmc_id": 32195,
+    "cmc_rank": 849,
+    "circulating_supply": 64375000000,
+    "market_cap": 15632833.364960749,
+    "price": 0.00024284012994113785,
+    "resolved_via": "cmc"
+  },
+  "EIGENUSDT": {
+    "symbol": "EIGENUSDT",
+    "base": "EIGEN",
+    "cmc_id": 30494,
+    "cmc_rank": 151,
+    "circulating_supply": 538620857.8886883,
+    "market_cap": 223980677.7002487,
+    "price": 0.4158410771135355,
+    "resolved_via": "cmc"
+  },
+  "DIAUSDT": {
+    "symbol": "DIAUSDT",
+    "base": "DIA",
+    "cmc_id": 6138,
+    "cmc_rank": 545,
+    "circulating_supply": 119676104,
+    "market_cap": 35523762.191920936,
+    "price": 0.29683254220843397,
+    "resolved_via": "cmc"
+  },
+  "SCRUSDT": {
+    "symbol": "SCRUSDT",
+    "base": "SCR",
+    "cmc_id": 26998,
+    "cmc_rank": 874,
+    "circulating_supply": 190000000,
+    "market_cap": 14885904.989125188,
+    "price": 0.07834686836381678,
+    "resolved_via": "cmc"
+  },
+  "GOATUSDT": {
+    "symbol": "GOATUSDT",
+    "base": "GOAT",
+    "cmc_id": 33440,
+    "cmc_rank": 490,
+    "circulating_supply": 999986002.338414,
+    "market_cap": 41730153.209263034,
+    "price": 0.04173073734200208,
+    "resolved_via": "cmc"
+  },
+  "MOODENGUSDT": {
+    "symbol": "MOODENGUSDT",
+    "base": "MOODENG",
+    "cmc_id": 33093,
+    "cmc_rank": 310,
+    "circulating_supply": 989971791.17,
+    "market_cap": 85636814.50652763,
+    "price": 0.0865042976682372,
+    "resolved_via": "cmc"
+  },
+  "SAFEUSDT": {
+    "symbol": "SAFEUSDT",
+    "base": "SAFE",
+    "cmc_id": 21585,
+    "cmc_rank": 261,
+    "circulating_supply": 687282227,
+    "market_cap": 107166783.33971097,
+    "price": 0.15592834956244397,
+    "resolved_via": "cmc"
+  },
+  "SANTOSUSDT": {
+    "symbol": "SANTOSUSDT",
+    "base": "SANTOS",
+    "cmc_id": 15248,
+    "cmc_rank": 661,
+    "circulating_supply": 13394854.291549,
+    "market_cap": 25471340.641265262,
+    "price": 1.9015765372927933,
+    "resolved_via": "cmc"
+  },
+  "COWUSDT": {
+    "symbol": "COWUSDT",
+    "base": "COW",
+    "cmc_id": 19269,
+    "cmc_rank": 238,
+    "circulating_supply": 550958555.7274916,
+    "market_cap": 130950752.87286869,
+    "price": 0.23767804585584465,
+    "resolved_via": "cmc"
+  },
+  "CETUSUSDT": {
+    "symbol": "CETUSUSDT",
+    "base": "CETUS",
+    "cmc_id": 25114,
+    "cmc_rank": 704,
+    "circulating_supply": 884420290,
+    "market_cap": 23257953.42642072,
+    "price": 0.026297399199673176,
+    "resolved_via": "cmc"
+  },
+  "GRASSUSDT": {
+    "symbol": "GRASSUSDT",
+    "base": "GRASS",
+    "cmc_id": 32956,
+    "cmc_rank": 321,
+    "circulating_supply": 243905091,
+    "market_cap": 79982548.2654952,
+    "price": 0.32792488232849226,
+    "resolved_via": "cmc"
+  },
+  "DRIFTUSDT": {
+    "symbol": "DRIFTUSDT",
+    "base": "DRIFT",
+    "cmc_id": 31278,
+    "cmc_rank": 278,
+    "circulating_supply": 552929705,
+    "market_cap": 97776068.37164846,
+    "price": 0.1768327284417618,
+    "resolved_via": "cmc"
+  },
+  "ACTUSDT": {
+    "symbol": "ACTUSDT",
+    "base": "ACT",
+    "cmc_id": 33566,
+    "cmc_rank": 652,
+    "circulating_supply": 948242573.102648,
+    "market_cap": 26311578.9808067,
+    "price": 0.027747730092644186,
+    "resolved_via": "cmc"
+  },
+  "PNUTUSDT": {
+    "symbol": "PNUTUSDT",
+    "base": "PNUT",
+    "cmc_id": 33788,
+    "cmc_rank": 289,
+    "circulating_supply": 999842702.076233,
+    "market_cap": 92692960.85929178,
+    "price": 0.09270754356341183,
+    "resolved_via": "cmc"
+  },
+  "HIPPOUSDT": {
+    "symbol": "HIPPOUSDT",
+    "base": "HIPPO",
+    "cmc_id": 33258,
+    "cmc_rank": 975,
+    "circulating_supply": 10000000000,
+    "market_cap": 11922565.681472866,
+    "price": 0.0011922565681472866,
+    "resolved_via": "cmc"
+  },
+  "DEGENUSDT": {
+    "symbol": "DEGENUSDT",
+    "base": "DEGEN",
+    "cmc_id": 30096,
+    "cmc_rank": 609,
+    "circulating_supply": 21014591614.541695,
+    "market_cap": 29515673.33347595,
+    "price": 0.0014045323304332819,
+    "resolved_via": "cmc"
+  },
+  "BANUSDT": {
+    "symbol": "BANUSDT",
+    "base": "BAN",
+    "cmc_id": 33881,
+    "cmc_rank": 322,
+    "circulating_supply": 999961859,
+    "market_cap": 79338207.56493859,
+    "price": 0.07934123371893387,
+    "resolved_via": "cmc"
+  },
+  "AKTUSDT": {
+    "symbol": "AKTUSDT",
+    "base": "AKT",
+    "cmc_id": 7431,
+    "cmc_rank": 249,
+    "circulating_supply": 285470545.789228,
+    "market_cap": 120063481.54938607,
+    "price": 0.4205809787396867,
+    "resolved_via": "cmc"
+  },
+  "SCRTUSDT": {
+    "symbol": "SCRTUSDT",
+    "base": "SCRT",
+    "cmc_id": 5604,
+    "cmc_rank": 541,
+    "circulating_supply": 328657149.316694,
+    "market_cap": 36056078.031022936,
+    "price": 0.10970726821548404,
+    "resolved_via": "cmc"
+  },
+  "THEUSDT": {
+    "symbol": "THEUSDT",
+    "base": "THE",
+    "cmc_id": 23335,
+    "cmc_rank": 658,
+    "circulating_supply": 121244667.89680278,
+    "market_cap": 25666804.73609944,
+    "price": 0.21169429700566875,
+    "resolved_via": "cmc"
+  },
+  "MORPHOUSDT": {
+    "symbol": "MORPHOUSDT",
+    "base": "MORPHO",
+    "cmc_id": 34104,
+    "cmc_rank": 101,
+    "circulating_supply": 375600128.228153,
+    "market_cap": 436053453.7210853,
+    "price": 1.1609512908797806,
+    "resolved_via": "cmc"
+  },
+  "CHILLGUYUSDT": {
+    "symbol": "CHILLGUYUSDT",
+    "base": "CHILLGUY",
+    "cmc_id": 34125,
+    "cmc_rank": 681,
+    "circulating_supply": 999946749.536478,
+    "market_cap": 24312910.286083538,
+    "price": 0.024314205028771487,
+    "resolved_via": "cmc"
+  },
+  "KAIAUSDT": {
+    "symbol": "KAIAUSDT",
+    "base": "KAIA",
+    "cmc_id": 32880,
+    "cmc_rank": 115,
+    "circulating_supply": 6210622276.230889,
+    "market_cap": 390724458.0120574,
+    "price": 0.06291228811441754,
+    "resolved_via": "cmc"
+  },
+  "AEROUSDT": {
+    "symbol": "AEROUSDT",
+    "base": "AERO",
+    "cmc_id": 29270,
+    "cmc_rank": 89,
+    "circulating_supply": 911357068.4566872,
+    "market_cap": 540734428.7560529,
+    "price": 0.5933288361626962,
+    "resolved_via": "cmc"
+  },
+  "ACXUSDT": {
+    "symbol": "ACXUSDT",
+    "base": "ACX",
+    "cmc_id": 22620,
+    "cmc_rank": 553,
+    "circulating_supply": 660625978.5734555,
+    "market_cap": 34985851.12365953,
+    "price": 0.05295863659374611,
+    "resolved_via": "cmc"
+  },
+  "ORCAUSDT": {
+    "symbol": "ORCAUSDT",
+    "base": "ORCA",
+    "cmc_id": 11165,
+    "cmc_rank": 333,
+    "circulating_supply": 60157180.080855,
+    "market_cap": 75128339.22539444,
+    "price": 1.248867369188803,
+    "resolved_via": "cmc"
+  },
+  "MOVEUSDT": {
+    "symbol": "MOVEUSDT",
+    "base": "MOVE",
+    "cmc_id": 32452,
+    "cmc_rank": 262,
+    "circulating_supply": 2800000000,
+    "market_cap": 106449625.6875962,
+    "price": 0.03801772345985579,
+    "resolved_via": "cmc"
+  },
+  "VIRTUALUSDT": {
+    "symbol": "VIRTUALUSDT",
+    "base": "VIRTUAL",
+    "cmc_id": 29420,
+    "cmc_rank": 78,
+    "circulating_supply": 656101378.8092347,
+    "market_cap": 676444060.3001956,
+    "price": 1.031005393599204,
+    "resolved_via": "cmc"
+  },
+  "SPXUSDT": {
+    "symbol": "SPXUSDT",
+    "base": "SPX",
+    "cmc_id": 28081,
+    "cmc_rank": 85,
+    "circulating_supply": 930993090.07,
+    "market_cap": 597774470.1333293,
+    "price": 0.6420826067445715,
+    "resolved_via": "cmc"
+  },
+  "MEUSDT": {
+    "symbol": "MEUSDT",
+    "base": "ME",
+    "cmc_id": 32197,
+    "cmc_rank": 290,
+    "circulating_supply": 415435561.82955,
+    "market_cap": 92523676.6753289,
+    "price": 0.22271486886645164,
+    "resolved_via": "cmc"
+  },
+  "AVAUSDT": {
+    "symbol": "AVAUSDT",
+    "base": "AVA",
+    "cmc_id": 2776,
+    "cmc_rank": 724,
+    "circulating_supply": 71055612,
+    "market_cap": 22057154.380875893,
+    "price": 0.3104210034933749,
+    "resolved_via": "cmc"
+  },
+  "MOCAUSDT": {
+    "symbol": "MOCAUSDT",
+    "base": "MOCA",
+    "cmc_id": 31526,
+    "cmc_rank": 300,
+    "circulating_supply": 3952692403.1825,
+    "market_cap": 89660069.15134113,
+    "price": 0.022683290275547763,
+    "resolved_via": "cmc"
+  },
+  "VANAUSDT": {
+    "symbol": "VANAUSDT",
+    "base": "VANA",
+    "cmc_id": 34619,
+    "cmc_rank": 347,
+    "circulating_supply": 30084000,
+    "market_cap": 72746542.75897165,
+    "price": 2.418114039322286,
+    "resolved_via": "cmc"
+  },
+  "PENGUUSDT": {
+    "symbol": "PENGUUSDT",
+    "base": "PENGU",
+    "cmc_id": 34466,
+    "cmc_rank": 74,
+    "circulating_supply": 62860396090.04,
+    "market_cap": 797532394.3072796,
+    "price": 0.01268735871732195,
+    "resolved_via": "cmc"
+  },
+  "LUMIAUSDT": {
+    "symbol": "LUMIAUSDT",
+    "base": "LUMIA",
+    "cmc_id": 33439,
+    "cmc_rank": 809,
+    "circulating_supply": 138496021.73127738,
+    "market_cap": 17374570.635244574,
+    "price": 0.1254517669031411,
+    "resolved_via": "cmc"
+  },
+  "USUALUSDT": {
+    "symbol": "USUALUSDT",
+    "base": "USUAL",
+    "cmc_id": 33979,
+    "cmc_rank": 479,
+    "circulating_supply": 1588628999.542616,
+    "market_cap": 43686636.5229906,
+    "price": 0.027499583940346344,
+    "resolved_via": "cmc"
+  },
+  "AIXBTUSDT": {
+    "symbol": "AIXBTUSDT",
+    "base": "AIXBT",
+    "cmc_id": 34103,
+    "cmc_rank": 488,
+    "circulating_supply": 998914867.3841392,
+    "market_cap": 42057874.05615311,
+    "price": 0.042103562004528146,
+    "resolved_via": "cmc"
+  },
+  "FARTCOINUSDT": {
+    "symbol": "FARTCOINUSDT",
+    "base": "FARTCOIN",
+    "cmc_id": 33597,
+    "cmc_rank": 113,
+    "circulating_supply": 999998256,
+    "market_cap": 391544627.51701933,
+    "price": 0.3915453103720406,
+    "resolved_via": "cmc"
+  },
+  "KMNOUSDT": {
+    "symbol": "KMNOUSDT",
+    "base": "KMNO",
+    "cmc_id": 30986,
+    "cmc_rank": 157,
+    "circulating_supply": 3626027565.25,
+    "market_cap": 213333330.79796055,
+    "price": 0.05883389658767033,
+    "resolved_via": "cmc"
+  },
+  "CGPTUSDT": {
+    "symbol": "CGPTUSDT",
+    "base": "CGPT",
+    "cmc_id": 23756,
+    "cmc_rank": 608,
+    "circulating_supply": 875296943.5778801,
+    "market_cap": 29582764.495106593,
+    "price": 0.033797404083445705,
+    "resolved_via": "cmc"
+  },
+  "HIVEUSDT": {
+    "symbol": "HIVEUSDT",
+    "base": "HIVE",
+    "cmc_id": 5370,
+    "cmc_rank": 432,
+    "circulating_supply": 509608709.304,
+    "market_cap": 50313791.92807319,
+    "price": 0.09873024343871485,
+    "resolved_via": "cmc"
+  },
+  "DEXEUSDT": {
+    "symbol": "DEXEUSDT",
+    "base": "DEXE",
+    "cmc_id": 7326,
+    "cmc_rank": 138,
+    "circulating_supply": 83733673.98919193,
+    "market_cap": 281952993.857729,
+    "price": 3.3672593166534477,
+    "resolved_via": "cmc"
+  },
+  "PHAUSDT": {
+    "symbol": "PHAUSDT",
+    "base": "PHA",
+    "cmc_id": 6841,
+    "cmc_rank": 571,
+    "circulating_supply": 822302759.7736461,
+    "market_cap": 32260287.843950152,
+    "price": 0.03923164243402319,
+    "resolved_via": "cmc"
+  },
+  "DFUSDT": {
+    "symbol": "DFUSDT",
+    "base": "DF",
+    "cmc_id": 4758,
+    "cmc_rank": 974,
+    "circulating_supply": 999926146.6275177,
+    "market_cap": 11931171.562926654,
+    "price": 0.011932052785265483,
+    "resolved_via": "cmc"
+  },
+  "GRIFFAINUSDT": {
+    "symbol": "GRIFFAINUSDT",
+    "base": "GRIFFAIN",
+    "cmc_id": 34792,
+    "cmc_rank": 727,
+    "circulating_supply": 999881120,
+    "market_cap": 21799044.770303864,
+    "price": 0.021801636548856793,
+    "resolved_via": "cmc"
+  },
+  "ZEREBROUSDT": {
+    "symbol": "ZEREBROUSDT",
+    "base": "ZEREBRO",
+    "cmc_id": 34083,
+    "cmc_rank": 630,
+    "circulating_supply": 999951670.785191,
+    "market_cap": 28055600.500468053,
+    "price": 0.028056956471144232,
+    "resolved_via": "cmc"
+  },
+  "BIOUSDT": {
+    "symbol": "BIOUSDT",
+    "base": "BIO",
+    "cmc_id": 34812,
+    "cmc_rank": 283,
+    "circulating_supply": 1918047504.38,
+    "market_cap": 95433030.73966053,
+    "price": 0.04975530090977012,
+    "resolved_via": "cmc"
+  },
+  "COOKIEUSDT": {
+    "symbol": "COOKIEUSDT",
+    "base": "COOKIE",
+    "cmc_id": 31838,
+    "cmc_rank": 593,
+    "circulating_supply": 635558601,
+    "market_cap": 30724423.457725637,
+    "price": 0.0483423926753304,
+    "resolved_via": "cmc"
+  },
+  "ALCHUSDT": {
+    "symbol": "ALCHUSDT",
+    "base": "ALCH",
+    "cmc_id": 34880,
+    "cmc_rank": 273,
+    "circulating_supply": 850000000,
+    "market_cap": 100741138.49039873,
+    "price": 0.11851898645929262,
+    "resolved_via": "cmc"
+  },
+  "SWARMSUSDT": {
+    "symbol": "SWARMSUSDT",
+    "base": "SWARMS",
+    "cmc_id": 34993,
+    "cmc_rank": 841,
+    "circulating_supply": 999984830,
+    "market_cap": 16262989.778713716,
+    "price": 0.0162632364920113,
+    "resolved_via": "cmc"
+  },
+  "SONICUSDT": {
+    "symbol": "SONICUSDT",
+    "base": "SONIC",
+    "cmc_id": 35051,
+    "cmc_rank": 558,
+    "circulating_supply": 426393738.2272156,
+    "market_cap": 34182924.58181852,
+    "price": 0.0801675107236289,
+    "resolved_via": "cmc"
+  },
+  "PROMUSDT": {
+    "symbol": "PROMUSDT",
+    "base": "PROM",
+    "cmc_id": 4120,
+    "cmc_rank": 188,
+    "circulating_supply": 18250000,
+    "market_cap": 149224507.61944333,
+    "price": 8.176685349010594,
+    "resolved_via": "cmc"
+  },
+  "SUSDT": {
+    "symbol": "SUSDT",
+    "base": "S",
+    "cmc_id": 32684,
+    "cmc_rank": 145,
+    "circulating_supply": 2880000000,
+    "market_cap": 260932533.497068,
+    "price": 0.09060157413092639,
+    "resolved_via": "cmc"
+  },
+  "SOLVUSDT": {
+    "symbol": "SOLVUSDT",
+    "base": "SOLV",
+    "cmc_id": 12165,
+    "cmc_rank": 760,
+    "circulating_supply": 1482600000,
+    "market_cap": 20197135.510695383,
+    "price": 0.01362278126986064,
+    "resolved_via": "cmc"
+  },
+  "ARCUSDT": {
+    "symbol": "ARCUSDT",
+    "base": "ARC",
+    "cmc_id": 34926,
+    "cmc_rank": 548,
+    "circulating_supply": 999998319,
+    "market_cap": 35253674.35863408,
+    "price": 0.035253733620160294,
+    "resolved_via": "cmc"
+  },
+  "TRUMPUSDT": {
+    "symbol": "TRUMPUSDT",
+    "base": "TRUMP",
+    "cmc_id": 35336,
+    "cmc_rank": 63,
+    "circulating_supply": 199999179.99423,
+    "market_cap": 1090580997.5037642,
+    "price": 5.45292734467825,
+    "resolved_via": "cmc"
+  },
+  "MELANIAUSDT": {
+    "symbol": "MELANIAUSDT",
+    "base": "MELANIA",
+    "cmc_id": 35347,
+    "cmc_rank": 242,
+    "circulating_supply": 954996490.697866,
+    "market_cap": 128284123.19648395,
+    "price": 0.1343294184282709,
+    "resolved_via": "cmc"
+  },
+  "VTHOUSDT": {
+    "symbol": "VTHOUSDT",
+    "base": "VTHO",
+    "cmc_id": 3012,
+    "cmc_rank": 318,
+    "circulating_supply": 97331378845,
+    "market_cap": 80967916.66460204,
+    "price": 0.000831878861939717,
+    "resolved_via": "cmc"
+  },
+  "ANIMEUSDT": {
+    "symbol": "ANIMEUSDT",
+    "base": "ANIME",
+    "cmc_id": 35319,
+    "cmc_rank": 499,
+    "circulating_supply": 5538604656,
+    "market_cap": 40305477.211361505,
+    "price": 0.0072771897823937235,
+    "resolved_via": "cmc"
+  },
+  "VINEUSDT": {
+    "symbol": "VINEUSDT",
+    "base": "VINE",
+    "cmc_id": 35421,
+    "cmc_rank": 577,
+    "circulating_supply": 999994104,
+    "market_cap": 31770561.94868438,
+    "price": 0.03177074926902207,
+    "resolved_via": "cmc"
+  },
+  "PIPPINUSDT": {
+    "symbol": "PIPPINUSDT",
+    "base": "PIPPIN",
+    "cmc_id": 35053,
+    "cmc_rank": 98,
+    "circulating_supply": 999996253,
+    "market_cap": 456026735.85135555,
+    "price": 0.4560284445899374,
+    "resolved_via": "cmc"
+  },
+  "VVVUSDT": {
+    "symbol": "VVVUSDT",
+    "base": "VVV",
+    "cmc_id": 35509,
+    "cmc_rank": 320,
+    "circulating_supply": 43038630.11353273,
+    "market_cap": 80261793.89347911,
+    "price": 1.8648779870956493,
+    "resolved_via": "cmc"
+  },
+  "BERAUSDT": {
+    "symbol": "BERAUSDT",
+    "base": "BERA",
+    "cmc_id": 24647,
+    "cmc_rank": 303,
+    "circulating_supply": 138740078.9064034,
+    "market_cap": 88815613.68844235,
+    "price": 0.6401583045686388,
+    "resolved_via": "cmc"
+  },
+  "TSTUSDT": {
+    "symbol": "TSTUSDT",
+    "base": "TST",
+    "cmc_id": 35647,
+    "cmc_rank": 834,
+    "circulating_supply": 943671478.0805962,
+    "market_cap": 16602096.349567201,
+    "price": 0.017593089051854617,
+    "resolved_via": "cmc"
+  },
+  "LAYERUSDT": {
+    "symbol": "LAYERUSDT",
+    "base": "LAYER",
+    "cmc_id": 35429,
+    "cmc_rank": 406,
+    "circulating_supply": 312757901.20422935,
+    "market_cap": 56226592.385433,
+    "price": 0.1797767288018643,
+    "resolved_via": "cmc"
+  },
+  "B3USDT": {
+    "symbol": "B3USDT",
+    "base": "B3",
+    "cmc_id": 35690,
+    "cmc_rank": 597,
+    "circulating_supply": 31371979167,
+    "market_cap": 30592462.353539173,
+    "price": 0.0009751524502387533,
+    "resolved_via": "cmc"
+  },
+  "IPUSDT": {
+    "symbol": "IPUSDT",
+    "base": "IP",
+    "cmc_id": 35626,
+    "cmc_rank": 76,
+    "circulating_supply": 340876927,
+    "market_cap": 738306720.0153676,
+    "price": 2.165904059606145,
+    "resolved_via": "cmc"
+  },
+  "GPSUSDT": {
+    "symbol": "GPSUSDT",
+    "base": "GPS",
+    "cmc_id": 35268,
+    "cmc_rank": 723,
+    "circulating_supply": 3852996917.3270907,
+    "market_cap": 22078121.209928825,
+    "price": 0.005730116499871199,
+    "resolved_via": "cmc"
+  },
+  "SHELLUSDT": {
+    "symbol": "SHELLUSDT",
+    "base": "SHELL",
+    "cmc_id": 35710,
+    "cmc_rank": 821,
+    "circulating_supply": 318333333.33332,
+    "market_cap": 16945340.259984788,
+    "price": 0.053231435371682186,
+    "resolved_via": "cmc"
+  },
+  "KAITOUSDT": {
+    "symbol": "KAITOUSDT",
+    "base": "KAITO",
+    "cmc_id": 35763,
+    "cmc_rank": 236,
+    "circulating_supply": 241388889,
+    "market_cap": 132052697.29085144,
+    "price": 0.5470537514709364,
+    "resolved_via": "cmc"
+  },
+  "REDUSDT": {
+    "symbol": "REDUSDT",
+    "base": "RED",
+    "cmc_id": 21707,
+    "cmc_rank": 353,
+    "circulating_supply": 302728210,
+    "market_cap": 70470951.55396974,
+    "price": 0.23278620632669067,
+    "resolved_via": "cmc"
+  },
+  "VICUSDT": {
+    "symbol": "VICUSDT",
+    "base": "VIC",
+    "cmc_id": 2570,
+    "cmc_rank": 968,
+    "circulating_supply": 124768499.15,
+    "market_cap": 12074276.619659757,
+    "price": 0.09677343802255521,
+    "resolved_via": "cmc"
+  },
+  "EPICUSDT": {
+    "symbol": "EPICUSDT",
+    "base": "EPIC",
+    "cmc_id": 8615,
+    "cmc_rank": 622,
+    "circulating_supply": 33600000,
+    "market_cap": 28752316.326662347,
+    "price": 0.8557237001982841,
+    "resolved_via": "cmc"
+  },
+  "BMTUSDT": {
+    "symbol": "BMTUSDT",
+    "base": "BMT",
+    "cmc_id": 35214,
+    "cmc_rank": 905,
+    "circulating_supply": 545413330,
+    "market_cap": 13921389.440020612,
+    "price": 0.025524475978650193,
+    "resolved_via": "cmc"
+  },
+  "MUBARAKUSDT": {
+    "symbol": "MUBARAKUSDT",
+    "base": "MUBARAK",
+    "cmc_id": 36041,
+    "cmc_rank": 773,
+    "circulating_supply": 1000000000,
+    "market_cap": 19698810.0154787,
+    "price": 0.0196988100154787,
+    "resolved_via": "cmc"
+  },
+  "FORMUSDT": {
+    "symbol": "FORMUSDT",
+    "base": "FORM",
+    "cmc_id": 23635,
+    "cmc_rank": 190,
+    "circulating_supply": 381867255.144574,
+    "market_cap": 144729539.9023402,
+    "price": 0.37900484514585037,
+    "resolved_via": "cmc"
+  },
+  "TUTUSDT": {
+    "symbol": "TUTUSDT",
+    "base": "TUT",
+    "cmc_id": 35892,
+    "cmc_rank": 868,
+    "circulating_supply": 836298249.9150767,
+    "market_cap": 15010684.252209105,
+    "price": 0.0179489604979245,
+    "resolved_via": "cmc"
+  },
+  "SIRENUSDT": {
+    "symbol": "SIRENUSDT",
+    "base": "SIREN",
+    "cmc_id": 35766,
+    "cmc_rank": 410,
+    "circulating_supply": 728901939.6616057,
+    "market_cap": 55186057.20895577,
+    "price": 0.07571122287666845,
+    "resolved_via": "cmc"
+  },
+  "BANANAS31USDT": {
+    "symbol": "BANANAS31USDT",
+    "base": "BANANAS31",
+    "cmc_id": 34118,
+    "cmc_rank": 481,
+    "circulating_supply": 10000000000,
+    "market_cap": 43088067.10336646,
+    "price": 0.0043088067103366455,
+    "resolved_via": "cmc"
+  },
+  "BRUSDT": {
+    "symbol": "BRUSDT",
+    "base": "BR",
+    "cmc_id": 36063,
+    "cmc_rank": 903,
+    "circulating_supply": 230000000,
+    "market_cap": 13936566.907168569,
+    "price": 0.06059376916160247,
+    "resolved_via": "cmc"
+  },
+  "PLUMEUSDT": {
+    "symbol": "PLUMEUSDT",
+    "base": "PLUME",
+    "cmc_id": 35364,
+    "cmc_rank": 408,
+    "circulating_supply": 3135813492,
+    "market_cap": 55654433.607316375,
+    "price": 0.017748005023034825,
+    "resolved_via": "cmc"
+  },
+  "NILUSDT": {
+    "symbol": "NILUSDT",
+    "base": "NIL",
+    "cmc_id": 35702,
+    "cmc_rank": 725,
+    "circulating_supply": 292785750,
+    "market_cap": 21984868.862033524,
+    "price": 0.07508858905200654,
+    "resolved_via": "cmc"
+  },
+  "PARTIUSDT": {
+    "symbol": "PARTIUSDT",
+    "base": "PARTI",
+    "cmc_id": 36102,
+    "cmc_rank": 457,
+    "circulating_supply": 436099995.9999997,
+    "market_cap": 46611396.973005146,
+    "price": 0.10688236046900852,
+    "resolved_via": "cmc"
+  },
+  "JELLYJELLYUSDT": {
+    "symbol": "JELLYJELLYUSDT",
+    "base": "JELLYJELLY",
+    "cmc_id": 35537,
+    "cmc_rank": 378,
+    "circulating_supply": 999999099,
+    "market_cap": 62004731.88867121,
+    "price": 0.062004787754984976,
+    "resolved_via": "cmc"
+  },
+  "MAVIAUSDT": {
+    "symbol": "MAVIAUSDT",
+    "base": "MAVIA",
+    "cmc_id": 28829,
+    "cmc_rank": 803,
+    "circulating_supply": 224634179,
+    "market_cap": 17801452.01233322,
+    "price": 0.07924640894622373,
+    "resolved_via": "cmc"
+  },
+  "PAXGUSDT": {
+    "symbol": "PAXGUSDT",
+    "base": "PAXG",
+    "cmc_id": 4705,
+    "cmc_rank": 47,
+    "circulating_supply": 372925.931,
+    "market_cap": 1643756086.7350502,
+    "price": 4407.7280502520225,
+    "resolved_via": "cmc"
+  },
+  "WALUSDT": {
+    "symbol": "WALUSDT",
+    "base": "WAL",
+    "cmc_id": 36119,
+    "cmc_rank": 156,
+    "circulating_supply": 1577083333,
+    "market_cap": 214809015.57195708,
+    "price": 0.1362065092421829,
+    "resolved_via": "cmc"
+  },
+  "FUNUSDT": {
+    "symbol": "FUNUSDT",
+    "base": "FUN",
+    "cmc_id": 1757,
+    "cmc_rank": 737,
+    "circulating_supply": 10806201658.398026,
+    "market_cap": 21308939.477233984,
+    "price": 0.0019719176220141855,
+    "resolved_via": "cmc"
+  },
+  "MLNUSDT": {
+    "symbol": "MLNUSDT",
+    "base": "MLN",
+    "cmc_id": 1552,
+    "cmc_rank": 882,
+    "circulating_supply": 2987748.75677408,
+    "market_cap": 14587427.677508684,
+    "price": 4.882414441453559,
+    "resolved_via": "cmc"
+  },
+  "GUNUSDT": {
+    "symbol": "GUNUSDT",
+    "base": "GUN",
+    "cmc_id": 36156,
+    "cmc_rank": 747,
+    "circulating_supply": 1467250000,
+    "market_cap": 20864286.456614625,
+    "price": 0.01421999417728037,
+    "resolved_via": "cmc"
+  },
+  "ATHUSDT": {
+    "symbol": "ATHUSDT",
+    "base": "ATH",
+    "cmc_id": 30083,
+    "cmc_rank": 175,
+    "circulating_supply": 15726074469,
+    "market_cap": 173943596.600738,
+    "price": 0.011060840195283575,
+    "resolved_via": "cmc"
+  },
+  "BABYUSDT": {
+    "symbol": "BABYUSDT",
+    "base": "BABY",
+    "cmc_id": 32198,
+    "cmc_rank": 431,
+    "circulating_supply": 2835036619.98,
+    "market_cap": 50579700.463934995,
+    "price": 0.017840933731674977,
+    "resolved_via": "cmc"
+  },
+  "FORTHUSDT": {
+    "symbol": "FORTHUSDT",
+    "base": "FORTH",
+    "cmc_id": 9421,
+    "cmc_rank": 660,
+    "circulating_supply": 14343554.15380151,
+    "market_cap": 25617989.08151233,
+    "price": 1.7860279821039142,
+    "resolved_via": "cmc"
+  },
+  "PROMPTUSDT": {
+    "symbol": "PROMPTUSDT",
+    "base": "PROMPT",
+    "cmc_id": 36223,
+    "cmc_rank": 679,
+    "circulating_supply": 393815051,
+    "market_cap": 24584351.72712664,
+    "price": 0.06242613547831781,
+    "resolved_via": "cmc"
+  },
+  "STOUSDT": {
+    "symbol": "STOUSDT",
+    "base": "STO",
+    "cmc_id": 32194,
+    "cmc_rank": 807,
+    "circulating_supply": 225333333,
+    "market_cap": 17488766.300783914,
+    "price": 0.07761286831355711,
+    "resolved_via": "cmc"
+  },
+  "FHEUSDT": {
+    "symbol": "FHEUSDT",
+    "base": "FHE",
+    "cmc_id": 36153,
+    "cmc_rank": 947,
+    "circulating_supply": 350999998,
+    "market_cap": 12633837.971397992,
+    "price": 0.035993840579446365,
+    "resolved_via": "cmc"
+  },
+  "KERNELUSDT": {
+    "symbol": "KERNELUSDT",
+    "base": "KERNEL",
+    "cmc_id": 36180,
+    "cmc_rank": 749,
+    "circulating_supply": 286308020,
+    "market_cap": 20714027.683684126,
+    "price": 0.07234875112364693,
+    "resolved_via": "cmc"
+  },
+  "WCTUSDT": {
+    "symbol": "WCTUSDT",
+    "base": "WCT",
+    "cmc_id": 33152,
+    "cmc_rank": 651,
+    "circulating_supply": 319359532,
+    "market_cap": 26342745.2875611,
+    "price": 0.08248617200366232,
+    "resolved_via": "cmc"
+  },
+  "INITUSDT": {
+    "symbol": "INITUSDT",
+    "base": "INIT",
+    "cmc_id": 33120,
+    "cmc_rank": 811,
+    "circulating_supply": 178516367.195655,
+    "market_cap": 17361505.510908287,
+    "price": 0.09725441864879524,
+    "resolved_via": "cmc"
+  },
+  "AERGOUSDT": {
+    "symbol": "AERGOUSDT",
+    "base": "AERGO",
+    "cmc_id": 3637,
+    "cmc_rank": 581,
+    "circulating_supply": 489999995.7689212,
+    "market_cap": 31589620.96854441,
+    "price": 0.06446861477819632,
+    "resolved_via": "cmc"
+  },
+  "BANKUSDT": {
+    "symbol": "BANKUSDT",
+    "base": "BANK",
+    "cmc_id": 36296,
+    "cmc_rank": 705,
+    "circulating_supply": 526800820.3855375,
+    "market_cap": 23222552.223891374,
+    "price": 0.04408222486611927,
+    "resolved_via": "cmc"
+  },
+  "DEEPUSDT": {
+    "symbol": "DEEPUSDT",
+    "base": "DEEP",
+    "cmc_id": 33391,
+    "cmc_rank": 168,
+    "circulating_supply": 4643554935.83334,
+    "market_cap": 186080362.64305815,
+    "price": 0.04007282463853609,
+    "resolved_via": "cmc"
+  },
+  "HYPERUSDT": {
+    "symbol": "HYPERUSDT",
+    "base": "HYPER",
+    "cmc_id": 36281,
+    "cmc_rank": 628,
+    "circulating_supply": 219972612.16666666,
+    "market_cap": 28137996.44681885,
+    "price": 0.12791590811995965,
+    "resolved_via": "cmc"
+  },
+  "JSTUSDT": {
+    "symbol": "JSTUSDT",
+    "base": "JST",
+    "cmc_id": 5488,
+    "cmc_rank": 114,
+    "circulating_supply": 9340108920.581306,
+    "market_cap": 390805714.11992085,
+    "price": 0.04184166559971958,
+    "resolved_via": "cmc"
+  },
+  "SIGNUSDT": {
+    "symbol": "SIGNUSDT",
+    "base": "SIGN",
+    "cmc_id": 35600,
+    "cmc_rank": 369,
+    "circulating_supply": 1640000000,
+    "market_cap": 64744957.145085506,
+    "price": 0.03947863240553994,
+    "resolved_via": "cmc"
+  },
+  "PUNDIXUSDT": {
+    "symbol": "PUNDIXUSDT",
+    "base": "PUNDIX",
+    "cmc_id": 9040,
+    "cmc_rank": 376,
+    "circulating_supply": 258386541.0999244,
+    "market_cap": 63171089.9292101,
+    "price": 0.24448289628514472,
+    "resolved_via": "cmc"
+  },
+  "CTKUSDT": {
+    "symbol": "CTKUSDT",
+    "base": "CTK",
+    "cmc_id": 4807,
+    "cmc_rank": 476,
+    "circulating_supply": 154334379,
+    "market_cap": 44319461.88831496,
+    "price": 0.28716519401237856,
+    "resolved_via": "cmc"
+  },
+  "AIOTUSDT": {
+    "symbol": "AIOTUSDT",
+    "base": "AIOT",
+    "cmc_id": 36319,
+    "cmc_rank": 976,
+    "circulating_supply": 102516666,
+    "market_cap": 11903732.119249454,
+    "price": 0.11611509214754852,
+    "resolved_via": "cmc"
+  },
+  "DOLOUSDT": {
+    "symbol": "DOLOUSDT",
+    "base": "DOLO",
+    "cmc_id": 35929,
+    "cmc_rank": 742,
+    "circulating_supply": 441621967,
+    "market_cap": 20996267.997072533,
+    "price": 0.047543531721719205,
+    "resolved_via": "cmc"
+  },
+  "HAEDALUSDT": {
+    "symbol": "HAEDALUSDT",
+    "base": "HAEDAL",
+    "cmc_id": 36369,
+    "cmc_rank": 925,
+    "circulating_supply": 302500000,
+    "market_cap": 13498924.631919246,
+    "price": 0.04462454423774957,
+    "resolved_via": "cmc"
+  },
+  "SXTUSDT": {
+    "symbol": "SXTUSDT",
+    "base": "SXT",
+    "cmc_id": 36405,
+    "cmc_rank": 521,
+    "circulating_supply": 1400000000,
+    "market_cap": 37922580.18451486,
+    "price": 0.027087557274653472,
+    "resolved_via": "cmc"
+  },
+  "ASRUSDT": {
+    "symbol": "ASRUSDT",
+    "base": "ASR",
+    "cmc_id": 5229,
+    "cmc_rank": 956,
+    "circulating_supply": 8044312,
+    "market_cap": 12420568.105619678,
+    "price": 1.5440186936582865,
+    "resolved_via": "cmc"
+  },
+  "ALPINEUSDT": {
+    "symbol": "ALPINEUSDT",
+    "base": "ALPINE",
+    "cmc_id": 18112,
+    "cmc_rank": 995,
+    "circulating_supply": 18775459.22168,
+    "market_cap": 11407671.566284819,
+    "price": 0.6075841571487314,
+    "resolved_via": "cmc"
+  },
+  "B2USDT": {
+    "symbol": "B2USDT",
+    "base": "B2",
+    "cmc_id": 36352,
+    "cmc_rank": 444,
+    "circulating_supply": 67353370,
+    "market_cap": 48757779.22765735,
+    "price": 0.7239100170883409,
+    "resolved_via": "cmc"
+  },
+  "SYRUPUSDT": {
+    "symbol": "SYRUPUSDT",
+    "base": "SYRUP",
+    "cmc_id": 33824,
+    "cmc_rank": 106,
+    "circulating_supply": 1149658330.258532,
+    "market_cap": 414224078.5539032,
+    "price": 0.36030189809589225,
+    "resolved_via": "cmc"
+  },
+  "DOODUSDT": {
+    "symbol": "DOODUSDT",
+    "base": "DOOD",
+    "cmc_id": 35747,
+    "cmc_rank": 445,
+    "circulating_supply": 7800000000,
+    "market_cap": 48659499.247802205,
+    "price": 0.006238397339461821,
+    "resolved_via": "cmc"
+  },
+  "OGUSDT": {
+    "symbol": "OGUSDT",
+    "base": "OG",
+    "cmc_id": 5309,
+    "cmc_rank": 728,
+    "circulating_supply": 4516536,
+    "market_cap": 21791092.736565795,
+    "price": 4.824735756908789,
+    "resolved_via": "cmc"
+  },
+  "ZKJUSDT": {
+    "symbol": "ZKJUSDT",
+    "base": "ZKJ",
+    "cmc_id": 29779,
+    "cmc_rank": 659,
+    "circulating_supply": 569114933.8113599,
+    "market_cap": 25653101.56279615,
+    "price": 0.04507543211174842,
+    "resolved_via": "cmc"
+  },
+  "SKYAIUSDT": {
+    "symbol": "SKYAIUSDT",
+    "base": "SKYAI",
+    "cmc_id": 36300,
+    "cmc_rank": 529,
+    "circulating_supply": 1000000000,
+    "market_cap": 37469390.70786389,
+    "price": 0.03746939070786389,
+    "resolved_via": "cmc"
+  },
+  "NXPCUSDT": {
+    "symbol": "NXPCUSDT",
+    "base": "NXPC",
+    "cmc_id": 36044,
+    "cmc_rank": 299,
+    "circulating_supply": 232574763.60978127,
+    "market_cap": 90087782.22626403,
+    "price": 0.3873497744467889,
+    "resolved_via": "cmc"
+  },
+  "CVCUSDT": {
+    "symbol": "CVCUSDT",
+    "base": "CVC",
+    "cmc_id": 1816,
+    "cmc_rank": 475,
+    "circulating_supply": 1000000000,
+    "market_cap": 44508322.300589256,
+    "price": 0.04450832230058926,
+    "resolved_via": "cmc"
+  },
+  "AWEUSDT": {
+    "symbol": "AWEUSDT",
+    "base": "AWE",
+    "cmc_id": 4006,
+    "cmc_rank": 257,
+    "circulating_supply": 1942420283.0270672,
+    "market_cap": 110686714.304002,
+    "price": 0.05698391603052449,
+    "resolved_via": "cmc"
+  },
+  "BUSDT": {
+    "symbol": "BUSDT",
+    "base": "B",
+    "cmc_id": 36532,
+    "cmc_rank": 159,
+    "circulating_supply": 1000000000,
+    "market_cap": 208526972.00504044,
+    "price": 0.20852697200504045,
+    "resolved_via": "cmc"
+  },
+  "SOONUSDT": {
+    "symbol": "SOONUSDT",
+    "base": "SOON",
+    "cmc_id": 36542,
+    "cmc_rank": 244,
+    "circulating_supply": 315695074.6109604,
+    "market_cap": 126575588.51768081,
+    "price": 0.40094255088921904,
+    "resolved_via": "cmc"
+  },
+  "HUMAUSDT": {
+    "symbol": "HUMAUSDT",
+    "base": "HUMA",
+    "cmc_id": 36576,
+    "cmc_rank": 328,
+    "circulating_supply": 2591133333,
+    "market_cap": 77358025.22840685,
+    "price": 0.02985489949250977,
+    "resolved_via": "cmc"
+  },
+  "AUSDT": {
+    "symbol": "AUSDT",
+    "base": "A",
+    "cmc_id": 36462,
+    "cmc_rank": 137,
+    "circulating_supply": 1614273615.6682,
+    "market_cap": 285512945.85774666,
+    "price": 0.1768677522116123,
+    "resolved_via": "cmc"
+  },
+  "SOPHUSDT": {
+    "symbol": "SOPHUSDT",
+    "base": "SOPH",
+    "cmc_id": 32087,
+    "cmc_rank": 650,
+    "circulating_supply": 2000000000,
+    "market_cap": 26361803.680574097,
+    "price": 0.013180901840287048,
+    "resolved_via": "cmc"
+  },
+  "MERLUSDT": {
+    "symbol": "MERLUSDT",
+    "base": "MERL",
+    "cmc_id": 30712,
+    "cmc_rank": 139,
+    "circulating_supply": 1088486883,
+    "market_cap": 272848720.077706,
+    "price": 0.2506678990248392,
+    "resolved_via": "cmc"
+  },
+  "HYPEUSDT": {
+    "symbol": "HYPEUSDT",
+    "base": "HYPE",
+    "cmc_id": 32196,
+    "cmc_rank": 13,
+    "circulating_supply": 339347639,
+    "market_cap": 8997459826.254078,
+    "price": 26.513989762145002,
+    "resolved_via": "cmc"
+  },
+  "PUFFERUSDT": {
+    "symbol": "PUFFERUSDT",
+    "base": "PUFFER",
+    "cmc_id": 32325,
+    "cmc_rank": 750,
+    "circulating_supply": 347187891,
+    "market_cap": 20676505.408648834,
+    "price": 0.0595542239364818,
+    "resolved_via": "cmc"
+  },
+  "LAUSDT": {
+    "symbol": "LAUSDT",
+    "base": "LA",
+    "cmc_id": 36510,
+    "cmc_rank": 374,
+    "circulating_supply": 193000000,
+    "market_cap": 63874175.57428335,
+    "price": 0.33095427758696033,
+    "resolved_via": "cmc"
+  },
+  "HOMEUSDT": {
+    "symbol": "HOMEUSDT",
+    "base": "HOME",
+    "cmc_id": 36133,
+    "cmc_rank": 327,
+    "circulating_supply": 3178055555.57,
+    "market_cap": 77716939.79856297,
+    "price": 0.02445424204820864,
+    "resolved_via": "cmc"
+  },
+  "RESOLVUSDT": {
+    "symbol": "RESOLVUSDT",
+    "base": "RESOLV",
+    "cmc_id": 36713,
+    "cmc_rank": 629,
+    "circulating_supply": 343221468.025251,
+    "market_cap": 28094213.87492598,
+    "price": 0.08185447733374031,
+    "resolved_via": "cmc"
+  },
+  "TAIKOUSDT": {
+    "symbol": "TAIKOUSDT",
+    "base": "TAIKO",
+    "cmc_id": 31525,
+    "cmc_rank": 523,
+    "circulating_supply": 211941637.02428818,
+    "market_cap": 37816214.53709487,
+    "price": 0.17842749102084735,
+    "resolved_via": "cmc"
+  },
+  "SQDUSDT": {
+    "symbol": "SQDUSDT",
+    "base": "SQD",
+    "cmc_id": 12894,
+    "cmc_rank": 330,
+    "circulating_supply": 974859320.05436,
+    "market_cap": 76601298.34987332,
+    "price": 0.07857677182139663,
+    "resolved_via": "cmc"
+  },
+  "SPKUSDT": {
+    "symbol": "SPKUSDT",
+    "base": "SPK",
+    "cmc_id": 36569,
+    "cmc_rank": 429,
+    "circulating_supply": 2234124218.982005,
+    "market_cap": 50803608.79955593,
+    "price": 0.022739831728203975,
+    "resolved_via": "cmc"
+  },
+  "MYXUSDT": {
+    "symbol": "MYXUSDT",
+    "base": "MYX",
+    "cmc_id": 36410,
+    "cmc_rank": 54,
+    "circulating_supply": 251473423.7,
+    "market_cap": 1409880639.4034555,
+    "price": 5.60647967749228,
+    "resolved_via": "cmc"
+  },
+  "FUSDT": {
+    "symbol": "FUSDT",
+    "base": "F",
+    "cmc_id": 34297,
+    "cmc_rank": 711,
+    "circulating_supply": 3105496457,
+    "market_cap": 22575233.952103093,
+    "price": 0.007269444439782561,
+    "resolved_via": "cmc"
+  },
+  "NEWTUSDT": {
+    "symbol": "NEWTUSDT",
+    "base": "NEWT",
+    "cmc_id": 36861,
+    "cmc_rank": 715,
+    "circulating_supply": 215000000,
+    "market_cap": 22393900.75502326,
+    "price": 0.10415767793034074,
+    "resolved_via": "cmc"
+  },
+  "HUSDT": {
+    "symbol": "HUSDT",
+    "base": "H",
+    "cmc_id": 36922,
+    "cmc_rank": 119,
+    "circulating_supply": 2305357143,
+    "market_cap": 379275141.09278655,
+    "price": 0.1645190387287366,
+    "resolved_via": "cmc"
+  },
+  "OLUSDT": {
+    "symbol": "OLUSDT",
+    "base": "OL",
+    "cmc_id": 34034,
+    "cmc_rank": 892,
+    "circulating_supply": 781958824.1140146,
+    "market_cap": 14312058.360526493,
+    "price": 0.018302828639017575,
+    "resolved_via": "cmc"
+  },
+  "SAHARAUSDT": {
+    "symbol": "SAHARAUSDT",
+    "base": "SAHARA",
+    "cmc_id": 36671,
+    "cmc_rank": 335,
+    "circulating_supply": 2643958334,
+    "market_cap": 74777700.80421586,
+    "price": 0.028282480795030512,
+    "resolved_via": "cmc"
+  },
+  "ICNTUSDT": {
+    "symbol": "ICNTUSDT",
+    "base": "ICNT",
+    "cmc_id": 37070,
+    "cmc_rank": 351,
+    "circulating_supply": 167226162,
+    "market_cap": 70777266.86848736,
+    "price": 0.423242787025677,
+    "resolved_via": "cmc"
+  },
+  "BULLAUSDT": {
+    "symbol": "BULLAUSDT",
+    "base": "BULLA",
+    "cmc_id": 36769,
+    "cmc_rank": 981,
+    "circulating_supply": 280000000,
+    "market_cap": 11813221.63857582,
+    "price": 0.04219007728062793,
+    "resolved_via": "cmc"
+  },
+  "IDOLUSDT": {
+    "symbol": "IDOLUSDT",
+    "base": "IDOL",
+    "cmc_id": 36775,
+    "cmc_rank": 584,
+    "circulating_supply": 1046400000,
+    "market_cap": 31498005.979449414,
+    "price": 0.030101305408495236,
+    "resolved_via": "cmc"
+  },
+  "MUSDT": {
+    "symbol": "MUSDT",
+    "base": "M",
+    "cmc_id": 35491,
+    "cmc_rank": 41,
+    "circulating_supply": 1253386740.727265,
+    "market_cap": 1994547633.3144994,
+    "price": 1.5913265782253156,
+    "resolved_via": "cmc"
+  },
+  "PUMPUSDT": {
+    "symbol": "PUMPUSDT",
+    "base": "PUMP",
+    "cmc_id": 36507,
+    "cmc_rank": 73,
+    "circulating_supply": 354000000000,
+    "market_cap": 797566793.6382041,
+    "price": 0.002253013541350859,
+    "resolved_via": "cmc"
+  },
+  "CROSSUSDT": {
+    "symbol": "CROSSUSDT",
+    "base": "CROSS",
+    "cmc_id": 37166,
+    "cmc_rank": 460,
+    "circulating_supply": 335222890,
+    "market_cap": 46214662.71779719,
+    "price": 0.13786249118548316,
+    "resolved_via": "cmc"
+  },
+  "AINUSDT": {
+    "symbol": "AINUSDT",
+    "base": "AIN",
+    "cmc_id": 36770,
+    "cmc_rank": 918,
+    "circulating_supply": 256812149.4163337,
+    "market_cap": 13619799.3487311,
+    "price": 0.053034092739324495,
+    "resolved_via": "cmc"
+  },
+  "CUSDT": {
+    "symbol": "CUSDT",
+    "base": "C",
+    "cmc_id": 37340,
+    "cmc_rank": 685,
+    "circulating_supply": 245714285,
+    "market_cap": 24117248.810520165,
+    "price": 0.0981515942816274,
+    "resolved_via": "cmc"
+  },
+  "VELVETUSDT": {
+    "symbol": "VELVETUSDT",
+    "base": "VELVET",
+    "cmc_id": 37298,
+    "cmc_rank": 610,
+    "circulating_supply": 186686605.58252248,
+    "market_cap": 29432738.003056813,
+    "price": 0.15765854176424263,
+    "resolved_via": "cmc"
+  },
+  "TACUSDT": {
+    "symbol": "TACUSDT",
+    "base": "TAC",
+    "cmc_id": 37338,
+    "cmc_rank": 955,
+    "circulating_supply": 2663015691,
+    "market_cap": 12430453.50262581,
+    "price": 0.004667810837403665,
+    "resolved_via": "cmc"
+  },
+  "ERAUSDT": {
+    "symbol": "ERAUSDT",
+    "base": "ERA",
+    "cmc_id": 37374,
+    "cmc_rank": 595,
+    "circulating_supply": 148500000,
+    "market_cap": 30637591.01654956,
+    "price": 0.20631374421918897,
+    "resolved_via": "cmc"
+  },
+  "CVXUSDT": {
+    "symbol": "CVXUSDT",
+    "base": "CVX",
+    "cmc_id": 9903,
+    "cmc_rank": 161,
+    "circulating_supply": 98884653.32522126,
+    "market_cap": 200631972.75092465,
+    "price": 2.0289495488351172,
+    "resolved_via": "cmc"
+  },
+  "SLPUSDT": {
+    "symbol": "SLPUSDT",
+    "base": "SLP",
+    "cmc_id": 5824,
+    "cmc_rank": 589,
+    "circulating_supply": 36421628450,
+    "market_cap": 31101330.20639147,
+    "price": 0.000853924756524484,
+    "resolved_via": "cmc"
+  },
+  "ZORAUSDT": {
+    "symbol": "ZORAUSDT",
+    "base": "ZORA",
+    "cmc_id": 35931,
+    "cmc_rank": 164,
+    "circulating_supply": 4469999999,
+    "market_cap": 196831082.55647853,
+    "price": 0.04403379923948822,
+    "resolved_via": "cmc"
+  },
+  "TAGUSDT": {
+    "symbol": "TAGUSDT",
+    "base": "TAG",
+    "cmc_id": 34958,
+    "cmc_rank": 425,
+    "circulating_supply": 108404572594,
+    "market_cap": 52100677.037453346,
+    "price": 0.00048061327848763667,
+    "resolved_via": "cmc"
+  },
+  "ESPORTSUSDT": {
+    "symbol": "ESPORTSUSDT",
+    "base": "ESPORTS",
+    "cmc_id": 37414,
+    "cmc_rank": 250,
+    "circulating_supply": 270752165.99999917,
+    "market_cap": 118078600.27292712,
+    "price": 0.4361132249369613,
+    "resolved_via": "cmc"
+  },
+  "TREEUSDT": {
+    "symbol": "TREEUSDT",
+    "base": "TREE",
+    "cmc_id": 37495,
+    "cmc_rank": 812,
+    "circulating_supply": 156122449,
+    "market_cap": 17325251.62917963,
+    "price": 0.11097219996324571,
+    "resolved_via": "cmc"
+  },
+  "A2ZUSDT": {
+    "symbol": "A2ZUSDT",
+    "base": "A2Z",
+    "cmc_id": 37357,
+    "cmc_rank": 961,
+    "circulating_supply": 7721861343.893354,
+    "market_cap": 12262635.694278918,
+    "price": 0.0015880414252680832,
+    "resolved_via": "cmc"
+  },
+  "PLAYUSDT": {
+    "symbol": "PLAYUSDT",
+    "base": "PLAY",
+    "cmc_id": 37534,
+    "cmc_rank": 580,
+    "circulating_supply": 694541667,
+    "market_cap": 31610010.548278254,
+    "price": 0.04551204348158748,
+    "resolved_via": "cmc"
+  },
+  "NAORISUSDT": {
+    "symbol": "NAORISUSDT",
+    "base": "NAORIS",
+    "cmc_id": 35114,
+    "cmc_rank": 736,
+    "circulating_supply": 599260000,
+    "market_cap": 21369445.96782483,
+    "price": 0.03565972360548816,
+    "resolved_via": "cmc"
+  },
+  "TOWNSUSDT": {
+    "symbol": "TOWNSUSDT",
+    "base": "TOWNS",
+    "cmc_id": 37571,
+    "cmc_rank": 810,
+    "circulating_supply": 2715018588,
+    "market_cap": 17367361.58764321,
+    "price": 0.006396774469392035,
+    "resolved_via": "cmc"
+  },
+  "PROVEUSDT": {
+    "symbol": "PROVEUSDT",
+    "base": "PROVE",
+    "cmc_id": 37593,
+    "cmc_rank": 307,
+    "circulating_supply": 195000000,
+    "market_cap": 86954814.81665199,
+    "price": 0.44592212726488195,
+    "resolved_via": "cmc"
+  },
+  "INUSDT": {
+    "symbol": "INUSDT",
+    "base": "IN",
+    "cmc_id": 37609,
+    "cmc_rank": 768,
+    "circulating_supply": 278805555,
+    "market_cap": 19926176.830623645,
+    "price": 0.07146979847881312,
+    "resolved_via": "cmc"
+  },
+  "CARVUSDT": {
+    "symbol": "CARVUSDT",
+    "base": "CARV",
+    "cmc_id": 33372,
+    "cmc_rank": 402,
+    "circulating_supply": 460546310,
+    "market_cap": 57705104.17368464,
+    "price": 0.12529707202232201,
+    "resolved_via": "cmc"
+  },
+  "AIOUSDT": {
+    "symbol": "AIOUSDT",
+    "base": "AIO",
+    "cmc_id": 37562,
+    "cmc_rank": 680,
+    "circulating_supply": 230250000,
+    "market_cap": 24356531.415795766,
+    "price": 0.10578298117609453,
+    "resolved_via": "cmc"
+  },
+  "USELESSUSDT": {
+    "symbol": "USELESSUSDT",
+    "base": "USELESS",
+    "cmc_id": 36828,
+    "cmc_rank": 252,
+    "circulating_supply": 999090037.084383,
+    "market_cap": 116706434.0297078,
+    "price": 0.11681272928142591,
+    "resolved_via": "cmc"
+  },
+  "SAPIENUSDT": {
+    "symbol": "SAPIENUSDT",
+    "base": "SAPIEN",
+    "cmc_id": 38117,
+    "cmc_rank": 505,
+    "circulating_supply": 250000000,
+    "market_cap": 39277221.154917374,
+    "price": 0.1571088846196695,
+    "resolved_via": "cmc"
+  },
+  "XPLUSDT": {
+    "symbol": "XPLUSDT",
+    "base": "XPL",
+    "cmc_id": 36645,
+    "cmc_rank": 124,
+    "circulating_supply": 1800000000,
+    "market_cap": 346551863.90146106,
+    "price": 0.19252881327858948,
+    "resolved_via": "cmc"
+  },
+  "WLFIUSDT": {
+    "symbol": "WLFIUSDT",
+    "base": "WLFI",
+    "cmc_id": 33251,
+    "cmc_rank": 26,
+    "circulating_supply": 26737597974,
+    "market_cap": 4629156713.406975,
+    "price": 0.17313285650821847,
+    "resolved_via": "cmc"
+  },
+  "SOMIUSDT": {
+    "symbol": "SOMIUSDT",
+    "base": "SOMI",
+    "cmc_id": 37637,
+    "cmc_rank": 434,
+    "circulating_supply": 194839192.47,
+    "market_cap": 50072498.61540963,
+    "price": 0.2569939752912877,
+    "resolved_via": "cmc"
+  },
+  "BASUSDT": {
+    "symbol": "BASUSDT",
+    "base": "BAS",
+    "cmc_id": 37387,
+    "cmc_rank": 869,
+    "circulating_supply": 2500000000,
+    "market_cap": 14984682.95397582,
+    "price": 0.005993873181590328,
+    "resolved_via": "cmc"
+  },
+  "MITOUSDT": {
+    "symbol": "MITOUSDT",
+    "base": "MITO",
+    "cmc_id": 38204,
+    "cmc_rank": 954,
+    "circulating_supply": 181273082,
+    "market_cap": 12457271.631055443,
+    "price": 0.06872102296498409,
+    "resolved_via": "cmc"
+  },
+  "HEMIUSDT": {
+    "symbol": "HEMIUSDT",
+    "base": "HEMI",
+    "cmc_id": 38159,
+    "cmc_rank": 795,
+    "circulating_supply": 977500000,
+    "market_cap": 18186759.01826324,
+    "price": 0.018605380069834514,
+    "resolved_via": "cmc"
+  },
+  "LINEAUSDT": {
+    "symbol": "LINEAUSDT",
+    "base": "LINEA",
+    "cmc_id": 27657,
+    "cmc_rank": 255,
+    "circulating_supply": 15482147850,
+    "market_cap": 112953255.11452273,
+    "price": 0.007295709626912181,
+    "resolved_via": "cmc"
+  },
+  "QUSDT": {
+    "symbol": "QUSDT",
+    "base": "Q",
+    "cmc_id": 38236,
+    "cmc_rank": 421,
+    "circulating_supply": 3033499894.9,
+    "market_cap": 53236217.881643206,
+    "price": 0.017549437852674838,
+    "resolved_via": "cmc"
+  },
+  "ARIAUSDT": {
+    "symbol": "ARIAUSDT",
+    "base": "ARIA",
+    "cmc_id": 38102,
+    "cmc_rank": 772,
+    "circulating_supply": 265444444.56,
+    "market_cap": 19726507.26415076,
+    "price": 0.07431501268316,
+    "resolved_via": "cmc"
+  },
+  "TAKEUSDT": {
+    "symbol": "TAKEUSDT",
+    "base": "TAKE",
+    "cmc_id": 38175,
+    "cmc_rank": 817,
+    "circulating_supply": 191617424,
+    "market_cap": 17123311.864526764,
+    "price": 0.08936197714737447,
+    "resolved_via": "cmc"
+  },
+  "OPENUSDT": {
+    "symbol": "OPENUSDT",
+    "base": "OPEN",
+    "cmc_id": 37456,
+    "cmc_rank": 538,
+    "circulating_supply": 215500000,
+    "market_cap": 36522149.24902845,
+    "price": 0.16947633062194178,
+    "resolved_via": "cmc"
+  },
+  "FLOCKUSDT": {
+    "symbol": "FLOCKUSDT",
+    "base": "FLOCK",
+    "cmc_id": 34987,
+    "cmc_rank": 687,
+    "circulating_supply": 262206306.1344211,
+    "market_cap": 24029361.46790855,
+    "price": 0.09164295787603904,
+    "resolved_via": "cmc"
+  },
+  "SKYUSDT": {
+    "symbol": "SKYUSDT",
+    "base": "SKY",
+    "cmc_id": 33038,
+    "cmc_rank": 53,
+    "circulating_supply": 22936795183.588078,
+    "market_cap": 1439292708.5008783,
+    "price": 0.0627503841308542,
+    "resolved_via": "cmc"
+  },
+  "AVNTUSDT": {
+    "symbol": "AVNTUSDT",
+    "base": "AVNT",
+    "cmc_id": 38299,
+    "cmc_rank": 301,
+    "circulating_supply": 258205903.14667922,
+    "market_cap": 89470224.22746477,
+    "price": 0.346507276313661,
+    "resolved_via": "cmc"
+  },
+  "HOLOUSDT": {
+    "symbol": "HOLOUSDT",
+    "base": "HOLO",
+    "cmc_id": 38309,
+    "cmc_rank": 572,
+    "circulating_supply": 404791056.8399394,
+    "market_cap": 32088240.679977376,
+    "price": 0.07927112058867831,
+    "resolved_via": "cmc"
+  },
+  "XPINUSDT": {
+    "symbol": "XPINUSDT",
+    "base": "XPIN",
+    "cmc_id": 36238,
+    "cmc_rank": 467,
+    "circulating_supply": 17705013257,
+    "market_cap": 45629345.34220478,
+    "price": 0.0025771991627379543,
+    "resolved_via": "cmc"
+  },
+  "UBUSDT": {
+    "symbol": "UBUSDT",
+    "base": "UB",
+    "cmc_id": 38339,
+    "cmc_rank": 304,
+    "circulating_supply": 2500000000,
+    "market_cap": 87862428.85515733,
+    "price": 0.03514497154206293,
+    "resolved_via": "cmc"
+  },
+  "ZKCUSDT": {
+    "symbol": "ZKCUSDT",
+    "base": "ZKC",
+    "cmc_id": 38371,
+    "cmc_rank": 642,
+    "circulating_supply": 224922561,
+    "market_cap": 27057585.23550269,
+    "price": 0.12029733751565584,
+    "resolved_via": "cmc"
+  },
+  "TOSHIUSDT": {
+    "symbol": "TOSHIUSDT",
+    "base": "TOSHI",
+    "cmc_id": 27750,
+    "cmc_rank": 187,
+    "circulating_supply": 420673883042.9862,
+    "market_cap": 150862272.2442423,
+    "price": 0.0003586204856668665,
+    "resolved_via": "cmc"
+  },
+  "STBLUSDT": {
+    "symbol": "STBLUSDT",
+    "base": "STBL",
+    "cmc_id": 38359,
+    "cmc_rank": 542,
+    "circulating_supply": 500000000,
+    "market_cap": 35834508.79010802,
+    "price": 0.07166901758021603,
+    "resolved_via": "cmc"
+  },
+  "0GUSDT": {
+    "symbol": "0GUSDT",
+    "base": "0G",
+    "cmc_id": 38337,
+    "cmc_rank": 160,
+    "circulating_supply": 213243998,
+    "market_cap": 208423326.11782828,
+    "price": 0.9773936339245913,
+    "resolved_via": "cmc"
+  },
+  "BARDUSDT": {
+    "symbol": "BARDUSDT",
+    "base": "BARD",
+    "cmc_id": 38408,
+    "cmc_rank": 169,
+    "circulating_supply": 225000000,
+    "market_cap": 183466762.02980432,
+    "price": 0.8154078312435747,
+    "resolved_via": "cmc"
+  },
+  "ASTERUSDT": {
+    "symbol": "ASTERUSDT",
+    "base": "ASTER",
+    "cmc_id": 36341,
+    "cmc_rank": 43,
+    "circulating_supply": 2495479180.108494,
+    "market_cap": 1898634994.3959744,
+    "price": 0.7608298276058665,
+    "resolved_via": "cmc"
+  },
+  "TRADOORUSDT": {
+    "symbol": "TRADOORUSDT",
+    "base": "TRADOOR",
+    "cmc_id": 36737,
+    "cmc_rank": 686,
+    "circulating_supply": 14349000,
+    "market_cap": 24068006.472656686,
+    "price": 1.6773298817099926,
+    "resolved_via": "cmc"
+  },
+  "BLESSUSDT": {
+    "symbol": "BLESSUSDT",
+    "base": "BLESS",
+    "cmc_id": 38466,
+    "cmc_rank": 683,
+    "circulating_supply": 1841663768.3456028,
+    "market_cap": 24217363.773986064,
+    "price": 0.01314972048113914,
+    "resolved_via": "cmc"
+  },
+  "FLUIDUSDT": {
+    "symbol": "FLUIDUSDT",
+    "base": "FLUID",
+    "cmc_id": 10508,
+    "cmc_rank": 150,
+    "circulating_supply": 77249827.8672596,
+    "market_cap": 234756796.2266631,
+    "price": 3.0389297000124302,
+    "resolved_via": "cmc"
+  },
+  "COAIUSDT": {
+    "symbol": "COAIUSDT",
+    "base": "COAI",
+    "cmc_id": 38489,
+    "cmc_rank": 317,
+    "circulating_supply": 188000098,
+    "market_cap": 81178207.32410309,
+    "price": 0.43179875004162543,
+    "resolved_via": "cmc"
+  },
+  "MIRAUSDT": {
+    "symbol": "MIRAUSDT",
+    "base": "MIRA",
+    "cmc_id": 38495,
+    "cmc_rank": 565,
+    "circulating_supply": 223913466,
+    "market_cap": 33227824.437534552,
+    "price": 0.14839582911701502,
+    "resolved_via": "cmc"
+  },
+  "ORDERUSDT": {
+    "symbol": "ORDERUSDT",
+    "base": "ORDER",
+    "cmc_id": 32809,
+    "cmc_rank": 530,
+    "circulating_supply": 355908992.87999445,
+    "market_cap": 37289098.2094156,
+    "price": 0.10477144145101372,
+    "resolved_via": "cmc"
+  },
+  "LIGHTUSDT": {
+    "symbol": "LIGHTUSDT",
+    "base": "LIGHT",
+    "cmc_id": 38506,
+    "cmc_rank": 617,
+    "circulating_supply": 43056972,
+    "market_cap": 29006959.295012694,
+    "price": 0.6736878593091195,
+    "resolved_via": "cmc"
+  },
+  "XANUSDT": {
+    "symbol": "XANUSDT",
+    "base": "XAN",
+    "cmc_id": 38481,
+    "cmc_rank": 461,
+    "circulating_supply": 2500000000,
+    "market_cap": 46114434.87880103,
+    "price": 0.018445773951520413,
+    "resolved_via": "cmc"
+  },
+  "FFUSDT": {
+    "symbol": "FFUSDT",
+    "base": "FF",
+    "cmc_id": 38482,
+    "cmc_rank": 153,
+    "circulating_supply": 2340000000,
+    "market_cap": 220862803.67026076,
+    "price": 0.09438581353429946,
+    "resolved_via": "cmc"
+  },
+  "EDENUSDT": {
+    "symbol": "EDENUSDT",
+    "base": "EDEN",
+    "cmc_id": 38513,
+    "cmc_rank": 948,
+    "circulating_supply": 183870000,
+    "market_cap": 12564457.629818706,
+    "price": 0.06833337482905698,
+    "resolved_via": "cmc"
+  },
+  "NOMUSDT": {
+    "symbol": "NOMUSDT",
+    "base": "NOM",
+    "cmc_id": 38464,
+    "cmc_rank": 697,
+    "circulating_supply": 2900000000,
+    "market_cap": 23727523.691271532,
+    "price": 0.008181904721128114,
+    "resolved_via": "cmc"
+  },
+  "TRUTHUSDT": {
+    "symbol": "TRUTHUSDT",
+    "base": "TRUTH",
+    "cmc_id": 38178,
+    "cmc_rank": 774,
+    "circulating_supply": 2085305300,
+    "market_cap": 19531048.2957015,
+    "price": 0.009366037815039122,
+    "resolved_via": "cmc"
+  },
+  "2ZUSDT": {
+    "symbol": "2ZUSDT",
+    "base": "2Z",
+    "cmc_id": 38515,
+    "cmc_rank": 100,
+    "circulating_supply": 3471417500,
+    "market_cap": 436315463.6124431,
+    "price": 0.12568798296731612,
+    "resolved_via": "cmc"
+  },
+  "LYNUSDT": {
+    "symbol": "LYNUSDT",
+    "base": "LYN",
+    "cmc_id": 38561,
+    "cmc_rank": 491,
+    "circulating_supply": 255638570,
+    "market_cap": 41705874.16694709,
+    "price": 0.1631439033904277,
+    "resolved_via": "cmc"
+  },
+  "KGENUSDT": {
+    "symbol": "KGENUSDT",
+    "base": "KGEN",
+    "cmc_id": 38554,
+    "cmc_rank": 501,
+    "circulating_supply": 198677778,
+    "market_cap": 40062231.75948748,
+    "price": 0.20164425112247572,
+    "resolved_via": "cmc"
+  },
+  "4USDT": {
+    "symbol": "4USDT",
+    "base": "4",
+    "cmc_id": 38557,
+    "cmc_rank": 618,
+    "circulating_supply": 1000000000,
+    "market_cap": 28964788.01061359,
+    "price": 0.02896478801061359,
+    "resolved_via": "cmc"
+  },
+  "GIGGLEUSDT": {
+    "symbol": "GIGGLEUSDT",
+    "base": "GIGGLE",
+    "cmc_id": 38470,
+    "cmc_rank": 345,
+    "circulating_supply": 994905.83313335,
+    "market_cap": 73259194.85516633,
+    "price": 73.63430026783972,
+    "resolved_via": "cmc"
+  },
+  "MONUSDT": {
+    "symbol": "MONUSDT",
+    "base": "MON",
+    "cmc_id": 30495,
+    "cmc_rank": 133,
+    "circulating_supply": 10830583396,
+    "market_cap": 303328763.20366216,
+    "price": 0.028006687369739373,
+    "resolved_via": "cmc"
+  },
+  "YBUSDT": {
+    "symbol": "YBUSDT",
+    "base": "YB",
+    "cmc_id": 38651,
+    "cmc_rank": 504,
+    "circulating_supply": 87916667,
+    "market_cap": 39333208.23491844,
+    "price": 0.4473919403122782,
+    "resolved_via": "cmc"
+  },
+  "METUSDT": {
+    "symbol": "METUSDT",
+    "base": "MET",
+    "cmc_id": 38353,
+    "cmc_rank": 197,
+    "circulating_supply": 492180442.684584,
+    "market_cap": 136488458.38023648,
+    "price": 0.2773138600058225,
+    "resolved_via": "cmc"
+  },
+  "EULUSDT": {
+    "symbol": "EULUSDT",
+    "base": "EUL",
+    "cmc_id": 14280,
+    "cmc_rank": 348,
+    "circulating_supply": 24232636.98735444,
+    "market_cap": 72605513.59711032,
+    "price": 2.9961870693230286,
+    "resolved_via": "cmc"
+  },
+  "ENSOUSDT": {
+    "symbol": "ENSOUSDT",
+    "base": "ENSO",
+    "cmc_id": 38668,
+    "cmc_rank": 889,
+    "circulating_supply": 20590000,
+    "market_cap": 14424259.17085268,
+    "price": 0.7005468271419466,
+    "resolved_via": "cmc"
+  },
+  "CLOUSDT": {
+    "symbol": "CLOUSDT",
+    "base": "CLO",
+    "cmc_id": 38634,
+    "cmc_rank": 428,
+    "circulating_supply": 129100000,
+    "market_cap": 51323386.18849943,
+    "price": 0.3975475305073542,
+    "resolved_via": "cmc"
+  },
+  "RECALLUSDT": {
+    "symbol": "RECALLUSDT",
+    "base": "RECALL",
+    "cmc_id": 38669,
+    "cmc_rank": 716,
+    "circulating_supply": 201071820,
+    "market_cap": 22399482.589826334,
+    "price": 0.11140040702782883,
+    "resolved_via": "cmc"
+  },
+  "ZBTUSDT": {
+    "symbol": "ZBTUSDT",
+    "base": "ZBT",
+    "cmc_id": 38427,
+    "cmc_rank": 605,
+    "circulating_supply": 220000000,
+    "market_cap": 29870122.29537675,
+    "price": 0.13577328316080342,
+    "resolved_via": "cmc"
+  },
+  "LABUSDT": {
+    "symbol": "LABUSDT",
+    "base": "LAB",
+    "cmc_id": 33223,
+    "cmc_rank": 588,
+    "circulating_supply": 230400000,
+    "market_cap": 31129670.67031635,
+    "price": 0.1351114178399147,
+    "resolved_via": "cmc"
+  },
+  "RIVERUSDT": {
+    "symbol": "RIVERUSDT",
+    "base": "RIVER",
+    "cmc_id": 38417,
+    "cmc_rank": 211,
+    "circulating_supply": 19600000,
+    "market_cap": 297551098.28545326,
+    "price": 15.181178483951696,
+    "resolved_via": "cmc"
+  },
+  "币安人生USDT": {
+    "symbol": "币安人生USDT",
+    "base": "币安人生",
+    "cmc_id": 38590,
+    "cmc_rank": 235,
+    "circulating_supply": 1000000000,
+    "market_cap": 132966586.80250011,
+    "price": 0.13296658680250012,
+    "resolved_via": "cmc"
+  },
+  "APRUSDT": {
+    "symbol": "APRUSDT",
+    "base": "APR",
+    "cmc_id": 38569,
+    "cmc_rank": 653,
+    "circulating_supply": 185000000,
+    "market_cap": 26177784.45241084,
+    "price": 0.14150153758059913,
+    "resolved_via": "cmc"
+  },
+  "ONUSDT": {
+    "symbol": "ONUSDT",
+    "base": "ON",
+    "cmc_id": 38750,
+    "cmc_rank": 852,
+    "circulating_supply": 144275000,
+    "market_cap": 15509297.6985222,
+    "price": 0.10749816460594144,
+    "resolved_via": "cmc"
+  },
+  "KITEUSDT": {
+    "symbol": "KITEUSDT",
+    "base": "KITE",
+    "cmc_id": 38828,
+    "cmc_rank": 178,
+    "circulating_supply": 1800000000,
+    "market_cap": 166995911.98160735,
+    "price": 0.09277550665644853,
+    "resolved_via": "cmc"
+  },
+  "ATUSDT": {
+    "symbol": "ATUSDT",
+    "base": "AT",
+    "cmc_id": 38757,
+    "cmc_rank": 478,
+    "circulating_supply": 250000000,
+    "market_cap": 43976651.955386564,
+    "price": 0.17590660782154627,
+    "resolved_via": "cmc"
+  },
+  "CCUSDT": {
+    "symbol": "CCUSDT",
+    "base": "CC",
+    "cmc_id": 37263,
+    "cmc_rank": 24,
+    "circulating_supply": 36991946687.15558,
+    "market_cap": 5303108490.5144615,
+    "price": 0.14335845948750295,
+    "resolved_via": "cmc"
+  },
+  "MMTUSDT": {
+    "symbol": "MMTUSDT",
+    "base": "MMT",
+    "cmc_id": 38231,
+    "cmc_rank": 448,
+    "circulating_supply": 204095424,
+    "market_cap": 47893778.45249869,
+    "price": 0.23466365641053613,
+    "resolved_via": "cmc"
+  },
+  "TRUSTUSDT": {
+    "symbol": "TRUSTUSDT",
+    "base": "TRUST",
+    "cmc_id": 38863,
+    "cmc_rank": 752,
+    "circulating_supply": 179647832,
+    "market_cap": 20531597.34036992,
+    "price": 0.11428803293529265,
+    "resolved_via": "cmc"
+  },
+  "UAIUSDT": {
+    "symbol": "UAIUSDT",
+    "base": "UAI",
+    "cmc_id": 38841,
+    "cmc_rank": 519,
+    "circulating_supply": 239000000,
+    "market_cap": 38126972.376753435,
+    "price": 0.15952708107428215,
+    "resolved_via": "cmc"
+  },
+  "FOLKSUSDT": {
+    "symbol": "FOLKSUSDT",
+    "base": "FOLKS",
+    "cmc_id": 38864,
+    "cmc_rank": 447,
+    "circulating_supply": 12198406.999994,
+    "market_cap": 48130487.607047155,
+    "price": 3.945637131723087,
+    "resolved_via": "cmc"
+  },
+  "STABLEUSDT": {
+    "symbol": "STABLEUSDT",
+    "base": "STABLE",
+    "cmc_id": 38892,
+    "cmc_rank": 141,
+    "circulating_supply": 17600000000,
+    "market_cap": 272182128.58100265,
+    "price": 0.015464893669375151,
+    "resolved_via": "cmc"
+  },
+  "JCTUSDT": {
+    "symbol": "JCTUSDT",
+    "base": "JCT",
+    "cmc_id": 38909,
+    "cmc_rank": 692,
+    "circulating_supply": 11493687500,
+    "market_cap": 23916396.5110604,
+    "price": 0.0020808288472311783,
+    "resolved_via": "cmc"
+  },
+  "ALLOUSDT": {
+    "symbol": "ALLOUSDT",
+    "base": "ALLO",
+    "cmc_id": 38908,
+    "cmc_rank": 688,
+    "circulating_supply": 200500000,
+    "market_cap": 24010739.48695655,
+    "price": 0.11975431165564365,
+    "resolved_via": "cmc"
+  },
+  "CLANKERUSDT": {
+    "symbol": "CLANKERUSDT",
+    "base": "CLANKER",
+    "cmc_id": 34285,
+    "cmc_rank": 556,
+    "circulating_supply": 986277.25689814,
+    "market_cap": 34482819.72541635,
+    "price": 34.96260253822079,
+    "resolved_via": "cmc"
+  },
+  "BEATUSDT": {
+    "symbol": "BEATUSDT",
+    "base": "BEAT",
+    "cmc_id": 38837,
+    "cmc_rank": 194,
+    "circulating_supply": 181766666,
+    "market_cap": 139293561.39436373,
+    "price": 0.7663317177989265,
+    "resolved_via": "cmc"
+  },
+  "PIEVERSEUSDT": {
+    "symbol": "PIEVERSEUSDT",
+    "base": "PIEVERSE",
+    "cmc_id": 38849,
+    "cmc_rank": 233,
+    "circulating_supply": 175000000,
+    "market_cap": 134098309.87600797,
+    "price": 0.7662760564343313,
+    "resolved_via": "cmc"
+  },
+  "BOBUSDT": {
+    "symbol": "BOBUSDT",
+    "base": "BOB",
+    "cmc_id": 38970,
+    "cmc_rank": 649,
+    "circulating_supply": 2220000000,
+    "market_cap": 26370735.203636564,
+    "price": 0.011878709551187642,
+    "resolved_via": "cmc"
+  },
+  "IRYSUSDT": {
+    "symbol": "IRYSUSDT",
+    "base": "IRYS",
+    "cmc_id": 38978,
+    "cmc_rank": 342,
+    "circulating_supply": 2095124245,
+    "market_cap": 73706591.38363098,
+    "price": 0.03518005748801355,
+    "resolved_via": "cmc"
+  },
+  "RLSUSDT": {
+    "symbol": "RLSUSDT",
+    "base": "RLS",
+    "cmc_id": 38701,
+    "cmc_rank": 838,
+    "circulating_supply": 1500000000,
+    "market_cap": 16502310.3859281,
+    "price": 0.0110015402572854,
+    "resolved_via": "cmc"
+  },
+  "POWERUSDT": {
+    "symbol": "POWERUSDT",
+    "base": "POWER",
+    "cmc_id": 39042,
+    "cmc_rank": 400,
+    "circulating_supply": 210000000,
+    "market_cap": 57988311.24919889,
+    "price": 0.27613481547237567,
+    "resolved_via": "cmc"
+  },
+  "WETUSDT": {
+    "symbol": "WETUSDT",
+    "base": "WET",
+    "cmc_id": 39049,
+    "cmc_rank": 484,
+    "circulating_supply": 230000000,
+    "market_cap": 42833776.18875691,
+    "price": 0.18623380951633442,
+    "resolved_via": "cmc"
+  },
+  "NIGHTUSDT": {
+    "symbol": "NIGHTUSDT",
+    "base": "NIGHT",
+    "cmc_id": 39064,
+    "cmc_rank": 51,
+    "circulating_supply": 16607399401,
+    "market_cap": 1465914639.7516873,
+    "price": 0.08826876528684066,
+    "resolved_via": "cmc"
+  },
+  "USUSDT": {
+    "symbol": "USUSDT",
+    "base": "US",
+    "cmc_id": 38869,
+    "cmc_rank": 893,
+    "circulating_supply": 2200000000,
+    "market_cap": 14322531.883407416,
+    "price": 0.006510241765185189,
+    "resolved_via": "cmc"
+  },
+  "CYSUSDT": {
+    "symbol": "CYSUSDT",
+    "base": "CYS",
+    "cmc_id": 39071,
+    "cmc_rank": 382,
+    "circulating_supply": 160800000,
+    "market_cap": 61473568.312869094,
+    "price": 0.3822983104034148,
+    "resolved_via": "cmc"
+  },
+  "RAVEUSDT": {
+    "symbol": "RAVEUSDT",
+    "base": "RAVE",
+    "cmc_id": 38967,
+    "cmc_rank": 291,
+    "circulating_supply": 230300000,
+    "market_cap": 92485461.91798088,
+    "price": 0.4015868949977459,
+    "resolved_via": "cmc"
+  },
+  "ZKPUSDT": {
+    "symbol": "ZKPUSDT",
+    "base": "ZKP",
+    "cmc_id": 39035,
+    "cmc_rank": 646,
+    "circulating_supply": 201666667,
+    "market_cap": 26740589.54325556,
+    "price": 0.1325979644581301,
+    "resolved_via": "cmc"
+  },
+  "GUAUSDT": {
+    "symbol": "GUAUSDT",
+    "base": "GUA",
+    "cmc_id": 38984,
+    "cmc_rank": 866,
+    "circulating_supply": 125000000,
+    "market_cap": 15175267.178117296,
+    "price": 0.12140213742493837,
+    "resolved_via": "cmc"
+  },
+  "IRUSDT": {
+    "symbol": "IRUSDT",
+    "base": "IR",
+    "cmc_id": 39113,
+    "cmc_rank": 915,
+    "circulating_supply": 205000000,
+    "market_cap": 13753423.353323784,
+    "price": 0.06708987001621358,
+    "resolved_via": "cmc"
+  },
+  "LITUSDT": {
+    "symbol": "LITUSDT",
+    "base": "LIT",
+    "cmc_id": 39125,
+    "cmc_rank": 80,
+    "circulating_supply": 250000000,
+    "market_cap": 659515379.3540858,
+    "price": 2.638061517416343,
+    "resolved_via": "cmc"
+  },
+  "BREVUSDT": {
+    "symbol": "BREVUSDT",
+    "base": "BREV",
+    "cmc_id": 39159,
+    "cmc_rank": 267,
+    "circulating_supply": 250000000,
+    "market_cap": 103925507.79368672,
+    "price": 0.41570203117474686,
+    "resolved_via": "cmc"
+  },
+  "COLLECTUSDT": {
+    "symbol": "COLLECTUSDT",
+    "base": "COLLECT",
+    "cmc_id": 39170,
+    "cmc_rank": 513,
+    "circulating_supply": 537000000,
+    "market_cap": 38954548.47635853,
+    "price": 0.0725410586151928,
+    "resolved_via": "cmc"
+  },
+  "MAGMAUSDT": {
+    "symbol": "MAGMAUSDT",
+    "base": "MAGMA",
+    "cmc_id": 39121,
+    "cmc_rank": 634,
+    "circulating_supply": 190000000,
+    "market_cap": 27682004.552615363,
+    "price": 0.14569476080323876,
+    "resolved_via": "cmc"
+  }
+}

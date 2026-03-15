@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+
+<body>
+    <h3>WS Test</h3>
+    <button id="sub">Subscribe EUR_USD 1m</button>
+    <pre id="out"></pre>
+    <script>
+        const out = document.getElementById('out');
+        const ws = new WebSocket('ws://' + location.hostname + ':3000');
+        ws.onopen = () => out.innerText += 'ws open\n';
+        ws.onmessage = (ev) => out.innerText += ev.data + '\n';
+        document.getElementById('sub').onclick = () => {
+            ws.send(JSON.stringify({ type: 'subscribe', instrument: 'EUR_USD', tf: 60 }));
+            out.innerText += 'subscribe sent\n';
+        };
+    </script>
+</body>
+
+</html>

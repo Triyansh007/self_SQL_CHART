@@ -1,0 +1,254 @@
+[
+  {
+    "pair": "BELUSDT",
+    "base": "BEL"
+  },
+  {
+    "pair": "NKNUSDT",
+    "base": "NKN"
+  },
+  {
+    "pair": "1000SHIBUSDT",
+    "base": "1000SHIB"
+  },
+  {
+    "pair": "BTCDOMUSDT",
+    "base": "BTCDOM"
+  },
+  {
+    "pair": "1000XECUSDT",
+    "base": "1000XEC"
+  },
+  {
+    "pair": "1000LUNCUSDT",
+    "base": "1000LUNC"
+  },
+  {
+    "pair": "LUNA2USDT",
+    "base": "LUNA2"
+  },
+  {
+    "pair": "FXSUSDT",
+    "base": "FXS"
+  },
+  {
+    "pair": "HOOKUSDT",
+    "base": "HOOK"
+  },
+  {
+    "pair": "1000PEPEUSDT",
+    "base": "1000PEPE"
+  },
+  {
+    "pair": "1000FLOKIUSDT",
+    "base": "1000FLOKI"
+  },
+  {
+    "pair": "DODOXUSDT",
+    "base": "DODOX"
+  },
+  {
+    "pair": "BEAMXUSDT",
+    "base": "BEAMX"
+  },
+  {
+    "pair": "1000BONKUSDT",
+    "base": "1000BONK"
+  },
+  {
+    "pair": "1000SATSUSDT",
+    "base": "1000SATS"
+  },
+  {
+    "pair": "1000RATSUSDT",
+    "base": "1000RATS"
+  },
+  {
+    "pair": "RONINUSDT",
+    "base": "RONIN"
+  },
+  {
+    "pair": "SYNUSDT",
+    "base": "SYN"
+  },
+  {
+    "pair": "CHESSUSDT",
+    "base": "CHESS"
+  },
+  {
+    "pair": "1MBABYDOGEUSDT",
+    "base": "1MBABYDOGE"
+  },
+  {
+    "pair": "FIOUSDT",
+    "base": "FIO"
+  },
+  {
+    "pair": "GHSTUSDT",
+    "base": "GHST"
+  },
+  {
+    "pair": "COSUSDT",
+    "base": "COS"
+  },
+  {
+    "pair": "1000CATUSDT",
+    "base": "1000CAT"
+  },
+  {
+    "pair": "1000000MOGUSDT",
+    "base": "1000000MOG"
+  },
+  {
+    "pair": "1000CHEEMSUSDT",
+    "base": "1000CHEEMS"
+  },
+  {
+    "pair": "1000WHYUSDT",
+    "base": "1000WHY"
+  },
+  {
+    "pair": "RAYSOLUSDT",
+    "base": "RAYSOL"
+  },
+  {
+    "pair": "KOMAUSDT",
+    "base": "KOMA"
+  },
+  {
+    "pair": "DEGOUSDT",
+    "base": "DEGO"
+  },
+  {
+    "pair": "VELODROMEUSDT",
+    "base": "VELODROME"
+  },
+  {
+    "pair": "DUSDT",
+    "base": "D"
+  },
+  {
+    "pair": "AVAAIUSDT",
+    "base": "AVAAI"
+  },
+  {
+    "pair": "HEIUSDT",
+    "base": "HEI"
+  },
+  {
+    "pair": "BIDUSDT",
+    "base": "BID"
+  },
+  {
+    "pair": "BROCCOLI714USDT",
+    "base": "BROCCOLI714"
+  },
+  {
+    "pair": "BROCCOLIF3BUSDT",
+    "base": "BROCCOLIF3B"
+  },
+  {
+    "pair": "EPTUSDT",
+    "base": "EPT"
+  },
+  {
+    "pair": "AGTUSDT",
+    "base": "AGT"
+  },
+  {
+    "pair": "BDXNUSDT",
+    "base": "BDXN"
+  },
+  {
+    "pair": "1000000BOBUSDT",
+    "base": "1000000BOB"
+  },
+  {
+    "pair": "PUMPBTCUSDT",
+    "base": "PUMPBTC"
+  },
+  {
+    "pair": "DMCUSDT",
+    "base": "DMC"
+  },
+  {
+    "pair": "TANSSIUSDT",
+    "base": "TANSSI"
+  },
+  {
+    "pair": "TAUSDT",
+    "base": "TA"
+  },
+  {
+    "pair": "ZRCUSDT",
+    "base": "ZRC"
+  },
+  {
+    "pair": "ALLUSDT",
+    "base": "ALL"
+  },
+  {
+    "pair": "YALAUSDT",
+    "base": "YALA"
+  },
+  {
+    "pair": "XNYUSDT",
+    "base": "XNY"
+  },
+  {
+    "pair": "DAMUSDT",
+    "base": "DAM"
+  },
+  {
+    "pair": "CUDISUSDT",
+    "base": "CUDIS"
+  },
+  {
+    "pair": "BTRUSDT",
+    "base": "BTR"
+  },
+  {
+    "pair": "PTBUSDT",
+    "base": "PTB"
+  },
+  {
+    "pair": "HANAUSDT",
+    "base": "HANA"
+  },
+  {
+    "pair": "AKEUSDT",
+    "base": "AKE"
+  },
+  {
+    "pair": "VFYUSDT",
+    "base": "VFY"
+  },
+  {
+    "pair": "EVAAUSDT",
+    "base": "EVAA"
+  },
+  {
+    "pair": "RVVUSDT",
+    "base": "RVV"
+  },
+  {
+    "pair": "BLUAIUSDT",
+    "base": "BLUAI"
+  },
+  {
+    "pair": "TURTLEUSDT",
+    "base": "TURTLE"
+  },
+  {
+    "pair": "42USDT",
+    "base": "42"
+  },
+  {
+    "pair": "COMMONUSDT",
+    "base": "COMMON"
+  },
+  {
+    "pair": "SENTUSDT",
+    "base": "SENT"
+  }
+]

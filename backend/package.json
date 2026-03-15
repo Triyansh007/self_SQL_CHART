@@ -1,0 +1,21 @@
+{
+  "name": "mcx-live-chart",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon --watch src --exec \"node src/index.js\""
+  },
+  "dependencies": {
+    "axios": "^1.13.4",
+    "chokidar": "^5.0.0",
+    "cors": "^2.8.6",
+    "dayjs": "^1.11.19",
+    "dotenv": "^17.2.4",
+    "express": "^4.22.1",
+    "fetch": "^1.1.0",
+    "node": "^25.6.0",
+    "p-limit": "^7.3.0",
+    "ws": "^8.19.0"
+  }
+}
